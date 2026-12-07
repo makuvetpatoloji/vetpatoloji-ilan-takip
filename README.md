@@ -1,7 +1,7 @@
 # Veteriner Patoloji İlan Takibi
 
 Türkiye'deki üniversitelerin **veteriner patoloji** ile ilgili öğretim üyesi ve öğretim elemanı ilanlarını
-**her saat** tarar. İlan bulduğu anda **Telegram'a bildirim** gönderir. GitHub üzerinde çalıştığı için
+**saatte iki kez** (her saatin 17. ve 47. dakikasında) tarar. İlan bulduğu anda **Telegram'a bildirim** gönderir. GitHub üzerinde çalıştığı için
 bilgisayarın kapalıyken de devam eder.
 
 ## Nasıl çalışır?
@@ -57,7 +57,7 @@ Yanlış alarm çıkmadı. Biyoloji mezunu isteyen "Patoloji Laboratuvar Teknikl
 
 ### Kaçırmamak için alınan önlemler
 - Her taramada son 3 gün yeniden kontrol edilir. GitHub birkaç saat çalışmasa bile aradaki günler sonradan taranır.
-- Telegram o an çalışmıyorsa mesaj kaybolmaz; bekletilir ve bir sonraki saatte tekrar gönderilir.
+- Telegram o an çalışmıyorsa mesaj kaybolmaz; bekletilir ve bir sonraki taramada tekrar gönderilir.
 - Okunamayan belge sessizce atlanmaz, sana bağlantısı gönderilir.
 - Kaynak arızası, tarama hatası ve olağandışı durumlar için ayrıca uyarı gelir.
 - İstersen healthchecks.io eklenebilir: GitHub tamamen durursa haber verir (aşağıda).
@@ -72,7 +72,7 @@ Yanlış alarm çıkmadı. Biyoloji mezunu isteyen "Patoloji Laboratuvar Teknikl
 3. **Dene:** **Actions** sekmesi → soldan **"Veteriner patoloji ilan taraması"** → **Run workflow** →
    işlem: `test-bildirim` → **Run workflow**. Bir dakika içinde Telegram'a "✅ Test bildirimi" gelmeli.
 
-Kurulum bu kadar. Sistem her saat kendiliğinden çalışır. İlk tarama son 30 günü tarar ve
+Kurulum bu kadar. Sistem saatte iki kez kendiliğinden çalışır. İlk tarama son 30 günü tarar ve
 "🎉 kuruldu" özetini gönderir. Token eklenmeden önce oluşan mesajlar bekletilir, token eklenince gelir.
 
 ## Bildirimleri başkalarıyla paylaşmak (parola)
@@ -81,7 +81,7 @@ Kurulum bu kadar. Sistem her saat kendiliğinden çalışır. İlk tarama son 30
 2. Eklemek istediğin kişi:
    - **Tek kişi:** Telegram'da botu açar, **Başlat**'a basar ve parolayı yazar.
    - **Grup:** botu gruba eklersin, gruptan biri `/start@BOT_ADIN PAROLA` yazar (bot adı `@` ile başlayan kullanıcı adıdır).
-3. Bir saat içinde "✅ Kaydedildi" mesajı gelir; sana da "👤 Yeni alıcı eklendi" bildirimi düşer.
+3. En geç yarım saat içinde "✅ Kaydedildi" mesajı gelir; sana da "👤 Yeni alıcı eklendi" bildirimi düşer.
 
 Komutlar: `/dur` (o sohbet bildirim almayı bırakır). Yalnızca sen: `/liste` (alıcıları gösterir), `/cikar 2` (2. sıradakini çıkarır).
 Parolayı bilmeyenler bota yazsa da eklenmez. Alıcı listesi durum dosyasında şifreli tutulur.
@@ -105,7 +105,7 @@ Bütün ayarlar `ayarlar.toml` dosyasında ve açıklamalı. GitHub'da dosyayı 
 ## Elle çalıştırma
 
 **Actions → Run workflow** seçenekleri:
-- `tara`: normal tarama (saatlik çalışan da budur)
+- `tara`: normal tarama (zamanlanmış çalışan da budur)
 - `test-bildirim`: bildirim kanallarını dener
 - `ilk-kurulum`: geriye dönük tarar ve özet gönderir ("gün" kutusuna örneğin 30 yaz)
 - `kuru-deneme`: hiçbir şey göndermeden ve kaydetmeden dener. Sonuç çalıştırma kaydında görünür.
