@@ -76,8 +76,12 @@ def main(argv: list[str] | None = None) -> int:
         if "telegram" in ch and not n.telegram_chats():
             print("Telegram sohbeti bulunamadı: Telegram'da botuna bir mesaj yaz (ör. 'merhaba') ve tekrar dene.")
         ok = n.send(test_message())
-        state.save()
         print(("Gönderildi: " if ok else "GÖNDERİLEMEDİ: ") + ", ".join(ch))
+        if ok:
+            sent, pending = n.flush()  # kanal yeni kurulduysa bekleyen mesajları da ilet
+            if sent or pending:
+                print(f"Bekleyen bildirimler: {sent} gönderildi, {pending} bekliyor")
+        state.save()
         return 0 if ok else 1
 
     if args.komut == "analiz":
