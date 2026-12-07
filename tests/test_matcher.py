@@ -201,3 +201,19 @@ def test_real_rg_cukurova_medical_soft_tissue_is_not_olasi():
         "12 Tıp Fakültesi Dahili Tıp Bilimleri Acil Tıp Profesör 1 1",
     ])
     assert classify(text).level is None
+
+
+def test_real_pathology_row_comes_before_histopathology_mention():
+    # MAKÜ 18.11.2026 ilanındaki gibi: histoloji kadrosunun şartında "histopatolojik" geçiyor
+    rows = [
+        [],
+        ["21", "Veteriner Fakültesi", "Temel Bilimler", "Histoloji ve Embriyoloji", "Arş. Gör.", "1",
+         "Histoloji ve Embriyoloji alanında doktora yapıyor olmak; histopatolojik hasar modelleri üzerine çalışmış olmak."],
+        ["57", "Veteriner Fakültesi", "Klinik Öncesi Bilimler", "Veterinerlik Patolojisi", "Dr. Öğr. Üyesi", "1",
+         "Veterinerlik Patolojisi alanında doktora yapmış olmak."],
+    ]
+    r = classify("Burdur Mehmet Akif Ersoy Üniversitesi Rektörlüğünden:", rows)
+    assert r.level == KESIN
+    assert "Veterinerlik Patolojisi" in r.hits[0].snippet
+    assert r.titles == ["Dr. Öğretim Üyesi"]  # histoloji satırındaki Arş. Gör. karışmaz
+    assert r.unit == "Veteriner Fakültesi — Veterinerlik Patolojisi"

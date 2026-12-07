@@ -75,6 +75,7 @@ class Hit:
     snippet: str
     titles: list[str] = field(default_factory=list)
     unit: str = ""
+    strong: bool = True  # "patoloji" kendi başına geçiyor (yalnızca "histopatolojik" değil)
 
 
 @dataclass
@@ -88,14 +89,18 @@ class Result:
     def matched(self) -> bool:
         return self.level is not None
 
+    def _main_hits(self) -> list[Hit]:
+        strong = [h for h in self.hits if h.strong]
+        return strong or self.hits
+
     @property
     def unit(self) -> str:
-        return next((h.unit for h in self.hits if h.unit), "")
+        return next((h.unit for h in self._main_hits() if h.unit), "")
 
     @property
     def titles(self) -> list[str]:
         out: list[str] = []
-        for h in self.hits:
+        for h in self._main_hits():
             for t in h.titles:
                 if t not in out:
                     out.append(t)
@@ -126,6 +131,14 @@ def pato_spans(text: str) -> list[tuple[int, int]]:
             continue
         keep.append((s, e))
     return keep
+
+
+_HISTO_BEFORE = re.compile(r"histo[\s-]*$")
+
+
+def strong_pato(folded: str) -> bool:
+    """Patoloji kendi başına geçiyor mu? ("histopatolojik değerlendirme" gibi geçişler zayıf sayılır.)"""
+    return any(not _HISTO_BEFORE.search(folded[max(0, s - 8) : s]) for s, _e in pato_spans(folded))
 
 
 def vet_spans(text: str) -> list[tuple[int, int]]:
@@ -354,7 +367,7 @@ def classify(raw_text: str, rows: list[list[str]] | None = None, *, olasi: bool 
             titles, unit = titles_from_cells(cells), unit_from_cells(cells, section)
         else:
             titles, unit = kadro_titles(fold_line(snippet)), unit_from_text(snippet)
-        hits.append(Hit(level, snippet, titles, unit))
+        hits.append(Hit(level, snippet, titles, unit, strong=strong_pato(fold_line(snippet))))
 
     # 1) Tablo satırları
     for row_raw, row_f, sec_raw, sec_f, cells in _rows_with_context(rows):
@@ -382,6 +395,7 @@ def classify(raw_text: str, rows: list[list[str]] | None = None, *, olasi: bool 
 
     if hits:
         res.level = KESIN
+        hits.sort(key=lambda h: not h.strong)  # asıl patoloji satırları önce (sıra korunur)
         res.hits = hits[:6]
         return res
 
