@@ -1,7 +1,87 @@
 # Veteriner Patoloji İlan Takibi
 
 Türkiye'deki üniversitelerin **veteriner patoloji** ile ilgili öğretim üyesi ve öğretim elemanı ilanlarını
-**her saat** tarar. Bir ilan bulduğu anda **Telegram'dan bildirim** gönderir. Bilgisayarın kapalı olsa da
-GitHub üzerinde çalışmaya devam eder.
+**her saat** tarar. İlan bulduğu anda **Telegram'a bildirim** gönderir. GitHub üzerinde çalıştığı için
+bilgisayarın kapalıyken de devam eder.
 
-(Kurulum adımları aşağıda.)
+## Nasıl çalışır?
+
+Üç bağımsız kaynak birlikte taranır. Biri bozulsa diğerleri ilanı yakalar.
+
+| Katman | Kaynak | Ne kapsar |
+|---|---|---|
+| **Ana** | Resmî Gazete — İlan Bölümü / Çeşitli İlânlar | Devlet ve vakıf üniversitelerinin **bütün** akademik ilanları burada yayımlanmak zorunda. Gazete her gece 00:00'da çıkar. Sistem o günün **her ilan PDF'ini** açıp satır satır okur. Belli bir üniversite listesine bakmadığı için hiçbir üniversite ya da MYO atlanmaz. |
+| Yedek | memurlar.net — Akademik İlanlar (devlet + vakıf) | Gazete sitesine erişilemezse ya da sayfa yapısı değişirse devreye girer. Tablolar resim olarak yayımlandığı için OCR ile okunur. |
+| Ek | 71 üniversitenin kendi sitesi | Veteriner fakültesi olan 30 üniversite ve "Laborant ve Veteriner Sağlık" MYO programı olan 41 üniversite. İlan sayfaları (Akademik İlanlar, Personel Daire Başkanlığı...) menülerden otomatik bulunur. Yeni ilan bağlantısı çıkınca açılıp okunur. |
+
+### Bildirim türleri
+
+| Mesaj | Anlamı |
+|---|---|
+| 🚨 **VETERİNER PATOLOJİ İLANI** | Aynı satırda "veteriner" ve "patoloji" geçiyor (ör. *Veteriner Fakültesi › Patoloji › Dr. Öğr. Üyesi*). Birleşik tablo hücreleri de çözülür. |
+| 🟣 **MYO PATOLOJİ KADROSU** | Meslek yüksekokulunda "veteriner" yazmayan ama tıbbi de olmayan bir patoloji kadrosu (ör. "Patoloji alanında doktora yapmış olmak"). |
+| ⚠️ **OLASI** | Aynı ilanda ikisi de geçiyor ama ayrı yerlerde. İlanı açıp kontrol et. |
+| 🔁 Teyit | Bildirilmiş bir ilan başka bir kaynakta da görüldü. Sessiz gelir. |
+| 📄 Okunamayan belge | Bir ilan belgesi birkaç denemede okunamadı. Elle kontrol etmen için bağlantısı gelir. |
+| 🔴 / 🟢 | Bir kaynak art arda okunamıyor / tekrar okunuyor. |
+| 🟠 Olağandışı durum | Örneğin Resmî Gazete'de günlerce hiç üniversite ilanı görünmedi (sayfa yapısı değişmiş olabilir). |
+| ✅ Günlük durum | Her sabah 09:00'da sessiz özet gelir: sistem çalışıyor, ne kadar ilan incelendi, sorun var mı. **Bu mesaj gelmiyorsa sistem durmuş demektir.** |
+
+Bildirim tetiklemeyenler: "Tıbbi patoloji", "fitopatoloji", "oral/dil-konuşma patolojisi" ve ilanların çoğunda
+geçen *"tıpta, diş hekimliğinde, veteriner hekimlikte ve eczacılıkta uzmanlık…"* muafiyet cümlesi.
+
+### Kaçırmamak için alınan önlemler
+- Her taramada son 3 gün yeniden kontrol edilir. GitHub birkaç saat çalışmasa bile aradaki günler sonradan taranır.
+- Telegram o an çalışmıyorsa mesaj kaybolmaz; bekletilir ve bir sonraki saatte tekrar gönderilir.
+- Okunamayan belge sessizce atlanmaz, sana bağlantısı gönderilir.
+- Kaynak arızası, tarama hatası ve olağandışı durumlar için ayrıca uyarı gelir.
+- İstersen healthchecks.io eklenebilir: GitHub tamamen durursa haber verir (aşağıda).
+
+## Kurulum (5 dakika)
+
+1. **Telegram botu oluştur:** Telegram'da **@BotFather**'a `/newbot` yaz, bota bir ad ver. Verdiği **token**'ı kopyala
+   (`123456789:AA...` biçiminde). Sonra kendi botunu aç ve ona **"merhaba"** yaz. Bu adım önemli: bot seni böyle tanır.
+2. **Token'ı GitHub'a ekle:** bu repoda **Settings → Secrets and variables → Actions → New repository secret**
+   - Name: `TELEGRAM_BOT_TOKEN`
+   - Secret: kopyaladığın token
+3. **Dene:** **Actions** sekmesi → soldan **"Veteriner patoloji ilan taraması"** → **Run workflow** →
+   işlem: `test-bildirim` → **Run workflow**. Bir dakika içinde Telegram'a "✅ Test bildirimi" gelmeli.
+
+Kurulum bu kadar. Sistem her saat kendiliğinden çalışır. İlk tarama son 14 günü tarar ve
+"🎉 kuruldu" özetini gönderir. Token eklenmeden önce oluşan mesajlar bekletilir, token eklenince gelir.
+
+## İsteğe bağlı ek güvenceler
+
+| Secret adı | Ne işe yarar |
+|---|---|
+| `HEALTHCHECK_URL` | [healthchecks.io](https://healthchecks.io)'da ücretsiz bir kontrol oluştur: *Period 1 hour, Grace 2 hours*. Ping adresini bu secret'a yaz ve healthchecks'te Telegram ya da e-posta bildirimini aç. GitHub tamamen durursa haber verir. |
+| `NTFY_TOPIC` | İkinci bildirim kanalı: telefona **ntfy** uygulamasını kur, tahmin edilmesi zor bir konu adı seç (ör. `vetpato-k3x9q`) ve uygulamada o konuya abone ol. |
+| `EMAIL_TO`, `SMTP_USER`, `SMTP_PASS` | E-posta kopyası. Gmail için "uygulama şifresi" kullan. |
+| `TELEGRAM_CHAT_ID` | Bildirimler birden fazla kişiye gitsin istersen sohbet kimliklerini virgülle yaz. Normalde gerek yok. |
+
+## Ayarlar
+
+Bütün ayarlar `ayarlar.toml` dosyasında ve açıklamalı. GitHub'da dosyayı açıp kalem simgesiyle düzenlemen yeterli. Örnekler:
+- Üniversite eklemek: dosyanın sonuna `[[universite]]`, `ad = "..."`, `url = "https://..."` satırlarını ekle.
+- Olası veya MYO bildirimlerini kapatmak: `[eslesme]` bölümündeki ilgili ayarı `false` yap.
+- Günlük özetin saatini değiştirmek: `gunluk_ozet_saati` (kapatmak için `-1`; önerilmez).
+
+## Elle çalıştırma
+
+**Actions → Run workflow** seçenekleri:
+- `tara`: normal tarama (saatlik çalışan da budur)
+- `test-bildirim`: bildirim kanallarını dener
+- `ilk-kurulum`: geriye dönük tarar ve özet gönderir ("gün" kutusuna örneğin 30 yaz)
+- `kuru-deneme`: hiçbir şey göndermeden ve kaydetmeden dener. Sonuç çalıştırma kaydında görünür.
+
+Kendi bilgisayarında bir ilan PDF'inin nasıl değerlendirildiğini görmek için (Python 3.11+):
+```
+pip install -r requirements.txt
+python -m vetpato analiz ilan.pdf
+```
+
+## Bilmen gerekenler
+- GitHub'ın zamanlanmış görevleri yoğun saatlerde 5–20 dakika gecikebilir. İlanlar genelde 15 gün açık kaldığı için bu pratikte sorun yaratmaz.
+- Resmî Gazete gece 00:00'da çıkar; o günün ilanları için bildirim genellikle 00:10–01:00 arasında gelir.
+- Bazı üniversite siteleri yurt dışından erişimi engelliyor ya da duyurularını JavaScript ile yüklüyor. Erişilemeyen siteler günlük özette görünür. Bu siteler için de ilan Resmî Gazete'den yakalanır.
+- `data/durum.json` sistemin hafızasıdır ve her taramadan sonra otomatik kaydedilir. Telegram sohbet kimliğin bu dosyada bot anahtarıyla şifrelenmiş olarak durur.

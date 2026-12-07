@@ -44,6 +44,8 @@ class Http:
             }
         )
         self._last: dict[str, float] = {}
+        self._host_fail: dict[str, int] = {}
+        self.breaker_threshold = 4  # bir site bu çalıştırmada art arda bu kadar yanıt vermezse atlanır
         self.requests_made = 0
 
     def _wait(self, host: str) -> None:
@@ -57,6 +59,8 @@ class Http:
             insecure_fallback: bool = False, retries: int | None = None, timeout: float | None = None) -> Fetched | None:
         """URL'yi indirir. 404 (allow_404=True ise) None döner; diğer hatalarda FetchError."""
         host = urlparse(url).netloc
+        if self._host_fail.get(host, 0) >= self.breaker_threshold:
+            raise FetchError(f"{host} bu çalıştırmada art arda yanıt vermedi, atlandı — {url}")
         tries = self.retries if retries is None else retries
         verify = True
         err: Exception | None = None
@@ -67,6 +71,7 @@ class Http:
                                         stream=True, verify=verify)
                 self.requests_made += 1
                 status = resp.status_code
+                self._host_fail[host] = 0
                 if status == 404 and allow_404:
                     resp.close()
                     return None
@@ -108,6 +113,7 @@ class Http:
                 pause = min(30.0, 2.0 * (3**attempt))
                 log.info("İstek başarısız (%s), %.0f sn sonra yeniden: %s", err, pause, url)
                 time.sleep(pause)
+        self._host_fail[host] = self._host_fail.get(host, 0) + 1
         raise FetchError(f"{_short(err)} — {url}")
 
 

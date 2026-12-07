@@ -39,3 +39,9 @@ class Context:
     ocr: "Ocr"
     log: logging.Logger
     warnings: list[str] = field(default_factory=list)
+    deadline: float = 0.0  # time.monotonic() sınırı; 0 = sınırsız
+
+    def out_of_time(self) -> bool:
+        import time
+
+        return bool(self.deadline) and time.monotonic() > self.deadline

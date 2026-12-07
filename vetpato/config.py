@@ -47,6 +47,8 @@ class Config:
     daily_summary_hour: int = 9  # -1: kapalı
     daily_summary_silent: bool = True
     http_delay: float = 0.6
+    run_minutes: float = 30.0  # normal çalıştırma süre sınırı
+    first_run_minutes: float = 42.0  # ilk kurulum süre sınırı
 
 
 def load(path: str | None = None) -> Config:

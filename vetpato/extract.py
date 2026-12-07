@@ -71,96 +71,130 @@ def decode_html(data: bytes, content_type: str = "") -> str:
 # PDF
 # ---------------------------------------------------------------------------
 
-def pdf_to_doc(data: bytes, ocr=None, want_tables: Callable[[str], bool] | None = None, max_pages: int = 80) -> Doc:
+def pdf_to_doc(data: bytes, ocr=None, want_tables: Callable[[str], bool] | None = None, max_pages: int = 120) -> Doc:
     """PDF'ten metin ve tablo satırları.
 
-    want_tables(katlanmış_metin) False dönerse pahalı tablo çıkarımı atlanır.
-    Metni olmayan (taranmış) sayfalar, OCR varsa okunur.
+    Metin hızlı çıkarılır (pdfium). Yavaş tablo çıkarımı (pdfplumber) yalnızca
+    "patoloji" geçen sayfalarda ve bir önceki sayfada yapılır; çünkü eşleşme
+    ancak bu satırlarda olabilir. Metni olmayan (taranmış) sayfalar OCR ile okunur.
+    want_tables(katlanmış_tam_metin) False dönerse tablo çıkarımı hiç yapılmaz.
     """
-    try:
-        import pdfplumber
-    except ImportError:  # pragma: no cover
-        pdfplumber = None
+    from .matcher import pato_spans  # döngüsel içe aktarmayı önlemek için burada
 
     texts: list[str] = []
-    rows: list[list[str]] = []
     ocr_images = 0
+    scanned = 0
     pages = 0
-    scanned_pages = 0
-    if pdfplumber is not None:
-        try:
-            with pdfplumber.open(io.BytesIO(data)) as pdf:
-                pages = len(pdf.pages)
-                plist = pdf.pages[:max_pages]
-                for page in plist:
-                    try:
-                        t = page.extract_text() or ""
-                    except Exception:  # noqa: BLE001
-                        t = ""
-                    if len(t.strip()) < 120 and page.images:
-                        scanned_pages += 1
-                        if ocr is not None and ocr.available():
-                            try:
-                                img = page.to_image(resolution=250).original
-                                t = (t + "\n" + ocr.image_to_text(img)).strip()
-                                ocr_images += 1
-                            except Exception as e:  # noqa: BLE001
-                                log.warning("PDF sayfası OCR yapılamadı: %s", e)
-                    texts.append(t)
-                full = "\n".join(texts)
-                if want_tables is None or want_tables(fold(full)):
-                    rows = _pdf_tables(plist)
-        except Exception as e:  # noqa: BLE001
-            log.warning("pdfplumber okuyamadı (%s); yedek yönteme geçiliyor.", e)
-            texts, rows = [], []
-    if not texts:
-        texts = [_pdfium_text(data)]
-    text = "\n".join(texts)
-    unreadable = len(re.sub(r"\s+", "", text)) < 40 or (scanned_pages and not ocr_images and scanned_pages >= max(1, pages // 2))
-    return Doc(text=text, rows=rows, kind="pdf", pages=pages, ocr_images=ocr_images, unreadable=bool(unreadable))
-
-
-def _pdf_tables(pages) -> list[list[str]]:
-    rows: list[list[str]] = []
-    prev: list[str] | None = None
-    prev_cols = -1
-    for page in pages:
-        try:
-            tables = page.extract_tables()
-        except Exception:  # noqa: BLE001
-            continue
-        for tb in tables:
-            if not tb:
-                continue
-            cols = max(len(r) for r in tb)
-            if cols != prev_cols:
-                rows.append([])  # yeni tablo: bölüm başlığı bağlamını sıfırla
-                prev = None
-            prev_cols = cols
-            for r in tb:
-                cells = list(r) + [None] * (cols - len(r))
-                if prev is not None:
-                    # Birleşik (dikey) hücreler pdfplumber'da None gelir: üstteki değerle doldur
-                    cells = [prev[i] if c is None else c for i, c in enumerate(cells)]
-                cells = ["" if c is None else str(c) for c in cells]
-                rows.append(cells)
-                prev = cells
-    return rows
-
-
-def _pdfium_text(data: bytes) -> str:
     try:
         import pypdfium2 as pdfium
 
         pdf = pdfium.PdfDocument(data)
-        out = []
-        for i in range(min(len(pdf), 80)):
-            tp = pdf[i].get_textpage()
-            out.append(tp.get_text_range())
-        return "\n".join(out)
+        try:
+            pages = len(pdf)
+            for i in range(min(pages, max_pages)):
+                page = pdf[i]
+                try:
+                    tp = page.get_textpage()
+                    t = tp.get_text_range() or ""
+                    tp.close()
+                    if len(t.strip()) < 120:
+                        if _big_image(page, pdfium):  # taranmış sayfa / resim olarak konmuş tablo
+                            scanned += 1
+                            if ocr is not None and ocr.available():
+                                try:
+                                    img = page.render(scale=250 / 72).to_pil()
+                                    t = (t + "\n" + ocr.image_to_text(img)).strip()
+                                    ocr_images += 1
+                                except Exception as e:  # noqa: BLE001
+                                    log.warning("PDF sayfası OCR yapılamadı: %s", e)
+                finally:
+                    page.close()
+                texts.append(t.replace("\r\n", "\n").replace("\r", "\n"))
+        finally:
+            pdf.close()
+    except Exception as e:  # noqa: BLE001
+        log.warning("pdfium okuyamadı (%s); pdfplumber deneniyor.", e)
+        texts = _pdfplumber_text(data, max_pages)
+        pages = pages or len(texts)
+
+    text = "\n".join(texts)
+    rows: list[list[str]] = []
+    if texts and (want_tables is None or want_tables(fold(text))):
+        sel: set[int] = set()
+        for i, t in enumerate(texts):
+            if pato_spans(fold(t)):
+                sel.update({i - 1, i} if i > 0 else {i})
+        if sel:
+            rows = _pdf_tables(data, sorted(sel))
+    unreadable = len(re.sub(r"\s+", "", text)) < 40 or (scanned and not ocr_images and scanned >= max(1, pages // 2))
+    return Doc(text=text, rows=rows, kind="pdf", pages=pages, ocr_images=ocr_images, unreadable=bool(unreadable))
+
+
+def _big_image(page, pdfium) -> bool:
+    """Sayfanın en az dörtte birini kaplayan bir resim var mı (logo/imza değil, taranmış içerik)?"""
+    try:
+        w, h = page.get_size()
+        area = max(1.0, w * h)
+        for obj in page.get_objects(filter=(pdfium.raw.FPDF_PAGEOBJ_IMAGE,)):
+            left, bottom, right, top = obj.get_bounds()
+            if (right - left) * (top - bottom) / area >= 0.25:
+                return True
+    except Exception:  # noqa: BLE001
+        return False
+    return False
+
+
+def _pdfplumber_text(data: bytes, max_pages: int) -> list[str]:
+    try:
+        import pdfplumber
+
+        with pdfplumber.open(io.BytesIO(data)) as pdf:
+            return [(p.extract_text() or "") for p in pdf.pages[:max_pages]]
     except Exception as e:  # noqa: BLE001
         log.warning("PDF metni çıkarılamadı: %s", e)
-        return ""
+        return []
+
+
+def _pdf_tables(data: bytes, page_indices: list[int]) -> list[list[str]]:
+    """Seçili sayfalardaki tablolar; dikey birleşik hücreler üstteki değerle doldurulur."""
+    try:
+        import pdfplumber
+    except ImportError:  # pragma: no cover
+        return []
+    rows: list[list[str]] = []
+    prev: list[str] | None = None
+    prev_cols = -1
+    last_idx = None
+    try:
+        with pdfplumber.open(io.BytesIO(data), pages=[i + 1 for i in page_indices]) as pdf:
+            for idx, page in zip(page_indices, pdf.pages):
+                if last_idx is not None and idx != last_idx + 1:
+                    rows.append([])
+                    prev, prev_cols = None, -1
+                last_idx = idx
+                try:
+                    tables = page.extract_tables()
+                except Exception:  # noqa: BLE001
+                    continue
+                for tb in tables:
+                    if not tb:
+                        continue
+                    cols = max(len(r) for r in tb)
+                    if cols != prev_cols:
+                        rows.append([])  # yeni tablo: bölüm başlığı bağlamını sıfırla
+                        prev = None
+                    prev_cols = cols
+                    for r in tb:
+                        cells = list(r) + [None] * (cols - len(r))
+                        if prev is not None:
+                            # Birleşik (dikey) hücreler pdfplumber'da None gelir: üstteki değerle doldur
+                            cells = [prev[i] if c is None else c for i, c in enumerate(cells)]
+                        cells = ["" if c is None else str(c) for c in cells]
+                        rows.append(cells)
+                        prev = cells
+    except Exception as e:  # noqa: BLE001
+        log.warning("PDF tabloları çıkarılamadı: %s", e)
+    return rows
 
 
 # ---------------------------------------------------------------------------

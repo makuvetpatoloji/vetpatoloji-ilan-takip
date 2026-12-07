@@ -65,6 +65,8 @@ class Runner:
         self.ocr = Ocr(enabled=cfg.ocr_enabled)
         self.notifier = Notifier(self.state, dry_run=dry_run)
         self.ctx = Context(now=self.now, first_run=self.first, cfg=cfg, state=self.state, http=self.http, ocr=self.ocr, log=log)
+        # Süre sınırı: GitHub işi 50 dakikada kesilir; durumun kaydedilmesine zaman kalsın
+        self.ctx.deadline = time.monotonic() + (cfg.first_run_minutes if self.first else cfg.run_minutes) * 60
         self.only = only
         self.found: list[dict] = []
         self.institutions: set[str] = set()
@@ -176,6 +178,8 @@ class Runner:
         st.inc("eslesme")
         st.mark_seen(c.key, res.level, c.source, now, extra={"kurum": (inst or "")[:80]})
         log.info("EŞLEŞME [%s] %s — %s", SEVIYE_ADI[res.level], inst, c.url)
+        for h in res.hits[:3]:
+            log.info("    » %s", h.snippet[:300])
 
     # ------------------------------------------------------------------ denetimler
     def rg_anomalies(self) -> None:
@@ -276,8 +280,15 @@ class Runner:
             if rec:
                 self.notifier.queue(source_recovered(name=src.display, since=rec.get("hata_baslangic")))
             new = [c for c in cands if not st.is_seen(c.key)]
+            done = 0
             for c in new:
+                if self.ctx.out_of_time():
+                    log.warning("Süre doldu: %s için %d belge bir sonraki çalıştırmaya kaldı.", src.display, len(new) - done)
+                    break
                 self.process(src, c)
+                done += 1
+                if done % 25 == 0:
+                    st.save()
             log.info("%s: %d aday, %d yeni incelendi (%.0f sn)", src.display, len(cands), len(new), time.monotonic() - t0)
             st.save()
 

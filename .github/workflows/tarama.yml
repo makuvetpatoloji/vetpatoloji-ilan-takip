@@ -15,8 +15,13 @@ on:
           - test-bildirim
           - ilk-kurulum
           - kuru-deneme
+          - analiz
       gun:
         description: "Resmî Gazete'de geriye kaç gün bakılsın (boş: ayardaki değer)"
+        required: false
+        default: ""
+      adres:
+        description: "analiz için: incelenecek ilan adres(ler)i, boşlukla ayrılmış"
         required: false
         default: ""
 
@@ -58,6 +63,7 @@ jobs:
         env:
           ISLEM: ${{ inputs.islem || 'tara' }}
           GUN: ${{ inputs.gun }}
+          ADRES: ${{ inputs.adres }}
         run: |
           case "$GUN" in ''|*[!0-9]*) GUN="" ;; esac
           EK=""
@@ -66,6 +72,7 @@ jobs:
             test-bildirim) python -m vetpato test-bildirim ;;
             ilk-kurulum)   python -m vetpato tara --ilk-kurulum $EK ;;
             kuru-deneme)   VETPATO_STATE=/tmp/kuru-durum.json python -m vetpato tara --kuru --ilk-kurulum $EK ;;
+            analiz)        python -m vetpato analiz $ADRES ;;
             *)             python -m vetpato tara $EK ;;
           esac
 
@@ -74,7 +81,7 @@ jobs:
         run: python -m vetpato hata-bildir --url "${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}" || true
 
       - name: Durumu kaydet
-        if: always() && inputs.islem != 'kuru-deneme'
+        if: always() && inputs.islem != 'kuru-deneme' && inputs.islem != 'analiz'
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"

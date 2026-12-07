@@ -119,6 +119,10 @@ class ResmiGazete:
         ctx.log.info("Resmî Gazete: %d gün kontrol ediliyor (%s → %s)", len(days), days[0], days[-1])
         for d in days:
             iso = d.isoformat()
+            if ctx.out_of_time():
+                pending.add(iso)  # süre doldu: bu gün bir sonraki çalıştırmada taranacak
+                errors.append(f"{iso}: süre doldu")
+                continue
             day_links = 0
             day_found_index = False
             day_error = None
@@ -163,7 +167,7 @@ class ResmiGazete:
 
     def _fetch(self, url: str) -> Doc:
         f = self.ctx.http.get(url)
-        doc = bytes_to_doc(f.data, url, self.ctx.ocr, content_type=f.content_type, want_tables=want_tables)
+        doc = bytes_to_doc(f.data, url, self.ctx.ocr, content_type=f.content_type)
         folded = fold_line(doc.text[:5000])
         if not looks_academic(folded) and not (pato_spans(fold_line(doc.text)) and has_vet(fold_line(doc.text))):
             doc.skipped = "akademik değil"

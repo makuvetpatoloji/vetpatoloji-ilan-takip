@@ -42,8 +42,8 @@ def main(argv: list[str] | None = None) -> int:
     t.add_argument("--sadece", default="", help="virgülle kaynaklar: resmigazete,memurlar,universiteler")
     t.add_argument("--ayrintili", action="store_true")
     sub.add_parser("test-bildirim", help="bütün kanallara deneme mesajı gönder")
-    a = sub.add_parser("analiz", help="tek bir dosyayı/URL'yi incele")
-    a.add_argument("kaynak")
+    a = sub.add_parser("analiz", help="dosyaları/URL'leri incele")
+    a.add_argument("kaynak", nargs="+")
     sub.add_parser("durum", help="sağlık durumunu göster")
     sub.add_parser("telegram-kimlik", help="bota yazan sohbetlerin kimlikleri")
     hb = sub.add_parser("hata-bildir", help="(GitHub Actions) çalıştırma hata verince haber ver")
@@ -81,23 +81,28 @@ def main(argv: list[str] | None = None) -> int:
         return 0 if ok else 1
 
     if args.komut == "analiz":
-        src = args.kaynak
-        if os.path.exists(src):
-            data = open(src, "rb").read()
-            url = src
-        else:
-            f = Http().get(src)
-            data, url = f.data, src
-        doc = bytes_to_doc(data, url, Ocr(enabled=cfg.ocr_enabled))
-        res = classify(doc.text, doc.rows, olasi=cfg.notify_olasi, myo=cfg.notify_myo)
-        dl, est = estimate_deadline(fold_line(doc.text), now_local(cfg).date())
-        print(json.dumps({
-            "tur": doc.kind, "sayfa": doc.pages, "tablo_satiri": len([r for r in doc.rows if r]),
-            "ocr_gorsel": doc.ocr_images, "okunamadi": doc.unreadable,
-            "kurum": institution_name(doc.text), "seviye": res.level,
-            "unvanlar": res.titles, "son_basvuru_bugun_yayimlandiysa": str(dl) + (" (tahmini)" if est else ""),
-            "eslesmeler": [{"seviye": h.level, "metin": h.snippet} for h in res.hits],
-        }, ensure_ascii=False, indent=2))
+        http = Http()
+        ocr = Ocr(enabled=cfg.ocr_enabled)
+        for src in args.kaynak:
+            try:
+                if os.path.exists(src):
+                    data, url = open(src, "rb").read(), src
+                else:
+                    f = http.get(src)
+                    data, url = f.data, src
+            except Exception as e:  # noqa: BLE001
+                print(json.dumps({"kaynak": src, "hata": str(e)}, ensure_ascii=False))
+                continue
+            doc = bytes_to_doc(data, url, ocr)
+            res = classify(doc.text, doc.rows, olasi=cfg.notify_olasi, myo=cfg.notify_myo)
+            dl, est = estimate_deadline(fold_line(doc.text), now_local(cfg).date())
+            print(json.dumps({
+                "kaynak": src, "tur": doc.kind, "sayfa": doc.pages, "tablo_satiri": len([r for r in doc.rows if r]),
+                "ocr_gorsel": doc.ocr_images, "okunamadi": doc.unreadable,
+                "kurum": institution_name(doc.text), "seviye": res.level,
+                "unvanlar": res.titles, "son_basvuru_bugun_yayimlandiysa": str(dl) + (" (tahmini)" if est else ""),
+                "eslesmeler": [{"seviye": h.level, "metin": h.snippet} for h in res.hits],
+            }, ensure_ascii=False, indent=2))
         return 0
 
     if args.komut == "durum":
