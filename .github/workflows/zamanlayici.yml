@@ -1,0 +1,46 @@
+name: Zamanlayıcı (yedek tetik)
+
+# GitHub'ın kendi zamanlayıcısı (cron) yeni hesaplarda/repolarda bazen hiç ya da saatlerce gecikmeli çalışır.
+# Bu iş akışı ona yedek bir saat kurar:
+#   1. "zamanlayici" ortamındaki bekleme süresi (Wait timer, 30 dk) dolana kadar bekler.
+#      Bu bekleme sırasında hiçbir sunucu çalışmaz.
+#   2. Taramayı başlatır ve kendini 30 dakika sonrası için yeniden kurar.
+# Kurulum (bir kez): Settings → Environments → zamanlayici → "Wait timer" kutusunu işaretle → 30 → Save.
+# Bekleme süresi ayarlı değilse döngü kendini durdurur (art arda çalışıp durmaz).
+
+on:
+  workflow_dispatch:
+    inputs:
+      gonderildi:
+        description: "iç kullanım: kurulduğu an (unix saniye)"
+        required: false
+        default: ""
+
+permissions:
+  actions: write
+
+concurrency:
+  group: zamanlayici
+  cancel-in-progress: false
+
+jobs:
+  tetikle:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    environment: zamanlayici
+    steps:
+      - name: Taramayı başlat ve bir sonrakini kur
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REPO: ${{ github.repository }}
+          GONDERILDI: ${{ inputs.gonderildi }}
+        run: |
+          simdi=$(date +%s)
+          case "$GONDERILDI" in ''|*[!0-9]*) GONDERILDI="" ;; esac
+          if [ -n "$GONDERILDI" ] && [ $((simdi - GONDERILDI)) -lt 1200 ]; then
+            echo "::warning title=Bekleme süresi ayarlı değil::Settings → Environments → zamanlayici → Wait timer: 30 dakika olarak ayarla. Döngü durduruldu; ayardan sonra Actions'tan bir kez 'tara' çalıştır."
+            exit 0
+          fi
+          gh workflow run tarama.yml --repo "$REPO" --ref main -f islem=tara
+          gh workflow run zamanlayici.yml --repo "$REPO" --ref main -f gonderildi="$simdi"
+          echo "Tarama başlatıldı; bir sonraki tetik 30 dakika sonra."

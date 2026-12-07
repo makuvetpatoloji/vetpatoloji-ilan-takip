@@ -86,6 +86,18 @@ Kurulum bu kadar. Sistem saatte iki kez kendiliğinden çalışır. İlk tarama 
 Komutlar: `/dur` (o sohbet bildirim almayı bırakır). Yalnızca sen: `/liste` (alıcıları gösterir), `/cikar 2` (2. sıradakini çıkarır).
 Parolayı bilmeyenler bota yazsa da eklenmez. Alıcı listesi durum dosyasında şifreli tutulur.
 
+## Yedek zamanlayıcı (bir kez ayarlanır)
+
+GitHub'ın kendi zamanlayıcısı yeni hesaplarda bazen hiç çalışmaz ya da saatlerce gecikir. Bunun için ikinci bir
+saat var: `zamanlayici` iş akışı 30 dakika bekleyip taramayı başlatır ve kendini yeniden kurar. Bekleme sırasında
+hiçbir sunucu çalışmaz, ücret ya da şifre gerektirmez. Ayarı:
+
+1. Repoda **Settings → Environments** sayfasını aç. `zamanlayici` yoksa **New environment** ile bu adla oluştur.
+2. `zamanlayici` ortamında **Wait timer** kutusunu işaretle, **30** yaz, **Save protection rules** de.
+3. **Actions → Veteriner patoloji ilan taraması → Run workflow** ile bir kez `tara` çalıştır. Döngü kendiliğinden başlar.
+
+Bekleme süresi ayarlı değilse zamanlayıcı kendini durdurur; art arda çalışıp durmaz.
+
 ## İsteğe bağlı ek güvenceler
 
 | Secret adı | Ne işe yarar |

@@ -33,6 +33,7 @@ on:
 
 permissions:
   contents: write
+  actions: write  # yedek zamanlayıcıyı kurabilmek için
 
 concurrency:
   group: tarama
@@ -101,3 +102,18 @@ jobs:
             sleep 5
           done
           echo "Durum kaydedilemedi" && exit 1
+
+      - name: Yedek zamanlayıcının kurulu olduğundan emin ol
+        if: always() && (github.event_name == 'schedule' || inputs.islem == 'tara' || inputs.islem == 'ilk-kurulum')
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REPO: ${{ github.repository }}
+        run: |
+          acik=$(gh run list --repo "$REPO" --workflow zamanlayici.yml --limit 20 --json status \
+                   --jq '[.[] | select(.status != "completed")] | length' 2>/dev/null || echo "?")
+          if [ "$acik" = "0" ]; then
+            gh workflow run zamanlayici.yml --repo "$REPO" --ref main -f gonderildi="$(date +%s)" \
+              && echo "Yedek zamanlayıcı kuruldu."
+          else
+            echo "Yedek zamanlayıcı zaten kurulu (açık çalıştırma: $acik)."
+          fi
