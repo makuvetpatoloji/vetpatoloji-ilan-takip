@@ -1,7 +1,7 @@
 # Veteriner Patoloji İlan Takibi
 
 Türkiye'deki üniversitelerin **veteriner patoloji** ile ilgili öğretim üyesi ve öğretim elemanı ilanlarını
-**saatte iki kez** (her saatin 17. ve 47. dakikasında) tarar. İlan bulduğu anda **Telegram'a bildirim** gönderir. GitHub üzerinde çalıştığı için
+**saatte iki kez** (her saatin 19. ve 49. dakikasında) tarar. İlan bulduğu anda **Telegram'a bildirim** gönderir. GitHub üzerinde çalıştığı için
 bilgisayarın kapalıyken de devam eder.
 
 ## Nasıl çalışır?

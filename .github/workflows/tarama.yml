@@ -2,13 +2,13 @@ name: Veteriner patoloji ilan taraması
 
 on:
   schedule:
-    # Saatte iki kez: her saatin 17. ve 47. dakikasında (UTC). GitHub'ın zamanlayıcısı saat başlarında
+    # Saatte iki kez: her saatin 19. ve 49. dakikasında (UTC). GitHub'ın zamanlayıcısı saat başlarında
     # yoğun olduğu için dakikalar kaydırıldı; biri gecikir ya da atlanırsa diğeri yakalar.
-    # Resmî Gazete gece 00:00'da (TR) çıkar; 00:17'deki tarama yakalar.
+    # Resmî Gazete gece 00:00'da (TR) çıkar; 00:19'daki tarama yakalar.
     # NOT: Zamanlanmış çalıştırmalar, bu cron satırını en son değiştiren GitHub hesabı adına başlar.
     # Satırı değiştirdikten sonra Actions → bu iş akışı → "..." menüsü → Disable workflow, ardından
     # Enable workflow yap (ya da satırı GitHub sitesinde kendi hesabınla düzenle).
-    - cron: "17,47 * * * *"
+    - cron: "19,49 * * * *"
   workflow_dispatch:
     inputs:
       islem:
