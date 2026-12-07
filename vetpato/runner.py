@@ -265,6 +265,8 @@ class Runner:
             self.notifier.queue(anomaly_alert(key="durum", text=f"Durum dosyası bozuktu; yedeklenip sıfırlandı ({st.load_error})."))
         channels = self.notifier.channels()
         log.info("Bildirim kanalları: %s", ", ".join(channels) if channels else "YOK (mesajlar bekletilecek)")
+        if "telegram" in channels and not self.notifier.dry:
+            self.notifier.telegram_chats()  # bota gelen katılma/ayrılma mesajlarını her saat işle
         self.notifier.flush()
         st.inc("calisma")
 

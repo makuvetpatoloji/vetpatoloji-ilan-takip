@@ -59,6 +59,17 @@ Yanlış alarm çıkmadı. Biyoloji mezunu isteyen "Patoloji Laboratuvar Teknikl
 Kurulum bu kadar. Sistem her saat kendiliğinden çalışır. İlk tarama son 30 günü tarar ve
 "🎉 kuruldu" özetini gönderir. Token eklenmeden önce oluşan mesajlar bekletilir, token eklenince gelir.
 
+## Bildirimleri başkalarıyla paylaşmak (parola)
+
+1. GitHub'da **Settings → Secrets and variables → Actions → New repository secret**: Name `TELEGRAM_PAROLA`, Secret: istediğin bir parola.
+2. Eklemek istediğin kişi:
+   - **Tek kişi:** Telegram'da botu açar, **Başlat**'a basar ve parolayı yazar.
+   - **Grup:** botu gruba eklersin, gruptan biri `/start@BOT_ADIN PAROLA` yazar (bot adı `@` ile başlayan kullanıcı adıdır).
+3. Bir saat içinde "✅ Kaydedildi" mesajı gelir; sana da "👤 Yeni alıcı eklendi" bildirimi düşer.
+
+Komutlar: `/dur` (o sohbet bildirim almayı bırakır). Yalnızca sen: `/liste` (alıcıları gösterir), `/cikar 2` (2. sıradakini çıkarır).
+Parolayı bilmeyenler bota yazsa da eklenmez. Alıcı listesi durum dosyasında şifreli tutulur.
+
 ## İsteğe bağlı ek güvenceler
 
 | Secret adı | Ne işe yarar |
@@ -66,7 +77,7 @@ Kurulum bu kadar. Sistem her saat kendiliğinden çalışır. İlk tarama son 30
 | `HEALTHCHECK_URL` | [healthchecks.io](https://healthchecks.io)'da ücretsiz bir kontrol oluştur: *Period 1 hour, Grace 2 hours*. Ping adresini bu secret'a yaz ve healthchecks'te Telegram ya da e-posta bildirimini aç. GitHub tamamen durursa haber verir. |
 | `NTFY_TOPIC` | İkinci bildirim kanalı: telefona **ntfy** uygulamasını kur, tahmin edilmesi zor bir konu adı seç (ör. `vetpato-k3x9q`) ve uygulamada o konuya abone ol. |
 | `EMAIL_TO`, `SMTP_USER`, `SMTP_PASS` | E-posta kopyası. Gmail için "uygulama şifresi" kullan. |
-| `TELEGRAM_CHAT_ID` | Bildirimler birden fazla kişiye gitsin istersen sohbet kimliklerini virgülle yaz. Normalde gerek yok. |
+| `TELEGRAM_CHAT_ID` | Alıcı listesini elle sabitlemek istersen sohbet kimliklerini virgülle yaz (parolalı katılımı devre dışı bırakır). Normalde gerek yok. |
 
 ## Ayarlar
 

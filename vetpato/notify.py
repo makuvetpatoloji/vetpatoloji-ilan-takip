@@ -23,7 +23,7 @@ from datetime import datetime, timedelta
 
 import requests
 
-from .messages import Message
+from .messages import Message, esc
 
 log = logging.getLogger(__name__)
 
@@ -82,26 +82,128 @@ class Notifier:
         return ch
 
     def telegram_chats(self) -> list[str]:
-        if self._tg_chats is not None:
-            return self._tg_chats
-        chats = list(self.tg_chats_env)
-        if not chats and self.tg_token:
-            sealed = self.state.data.get("telegram_sohbet")
-            if sealed:
-                try:
-                    chats = [c for c in unseal(sealed, self.tg_token).split(",") if c]
-                except ValueError:
-                    chats = []
-            found = self.discover_chats()
-            new = [c for c in found if c not in chats]
-            if new:
-                chats += new
-                self.state.data["telegram_sohbet"] = seal(",".join(chats), self.tg_token)
-                log.info("Telegram sohbeti bulundu ve kaydedildi (%d).", len(chats))
-            if not chats:
-                log.warning("Telegram sohbet kimliği yok: botuna Telegram'dan bir mesaj (ör. 'merhaba') yaz.")
-        self._tg_chats = chats
-        return chats
+        """Bildirim gidecek Telegram sohbetleri (gerekirse bota gelen mesajları işleyerek)."""
+        if self._tg_chats is None:
+            if self.tg_chats_env or not self.tg_token:
+                self._tg_chats = list(self.tg_chats_env)
+            else:
+                self.sync_telegram()
+        return self._tg_chats or []
+
+    # ---------------------------------------------------- alıcı listesi (parola)
+    def _load_recipients(self) -> list[dict]:
+        sealed = self.state.data.get("telegram_sohbet")
+        if not sealed:
+            return []
+        try:
+            raw = unseal(sealed, self.tg_token)
+        except ValueError:
+            return []
+        if raw.startswith("["):
+            try:
+                return [r for r in json.loads(raw) if r.get("id")]
+            except ValueError:
+                return []
+        return [{"id": c, "ad": ""} for c in raw.split(",") if c]
+
+    def _save_recipients(self, recs: list[dict]) -> None:
+        self.state.data["telegram_sohbet"] = seal(json.dumps(recs, ensure_ascii=False), self.tg_token)
+
+    def _get_updates(self, offset: int | None) -> list[dict]:
+        params = {"timeout": 0}
+        if offset:
+            params["offset"] = offset
+        try:
+            data = self.session.get(f"{self.tg_api}/bot{self.tg_token}/getUpdates", params=params, timeout=25).json()
+        except Exception as e:  # noqa: BLE001
+            log.warning("Telegram getUpdates başarısız: %s", type(e).__name__)
+            return []
+        if not data.get("ok"):
+            log.warning("Telegram getUpdates hatası: %s %s", data.get("error_code"), data.get("description"))
+            return []
+        return data.get("result") or []
+
+    def _say(self, chat: str, html_text: str) -> None:
+        self._telegram(chat, Message(id="tg", kind="bilgi", title="", html=html_text, text=html_text))
+
+    def sync_telegram(self) -> None:
+        """Bota gelen mesajları işler.
+
+        - Parolayı (TELEGRAM_PAROLA) yazan sohbet alıcı listesine eklenir; liste boşsa ve
+          parola tanımlı değilse ilk yazan sohbet (kurulum) eklenir.
+        - /dur : o sohbet bildirim almayı bırakır.
+        - /liste ve /cikar N : yalnızca ilk kaydolan sohbet (sahip) kullanabilir.
+        """
+        from .text import fold_line
+
+        recs = self._load_recipients()
+        prev_last = int(self.state.data.get("telegram_son_guncelleme") or 0)
+        last = prev_last
+        pw = fold_line(os.environ.get("TELEGRAM_PAROLA", "")).strip()
+        changed = False
+        updates = sorted(self._get_updates(prev_last + 1 if prev_last else None), key=lambda u: u.get("update_id", 0))
+        for u in updates:
+            uid = int(u.get("update_id", 0))
+            if uid <= prev_last:
+                continue
+            last = max(last, uid)
+            msg = u.get("message") or u.get("edited_message") or u.get("channel_post")
+            if not msg:
+                continue
+            chat = msg.get("chat") or {}
+            if chat.get("id") is None:
+                continue
+            cid = str(chat["id"])
+            text = fold_line(msg.get("text") or "").strip()
+            first = text.split()[0] if text else ""
+            cmd = first.split("@")[0] if first.startswith("/") else ""
+            name = chat.get("title") or " ".join(x for x in (chat.get("first_name"), chat.get("last_name")) if x)
+            if chat.get("username"):
+                name = f"{name} (@{chat['username']})".strip()
+            ids = [r["id"] for r in recs]
+            owner = ids[0] if ids else None
+
+            if cmd in ("/dur", "/stop"):
+                if cid in ids:
+                    recs = [r for r in recs if r["id"] != cid]
+                    changed = True
+                    self._say(cid, "⏹ Bildirimler durduruldu. Yeniden başlatmak için parolayı yaz.")
+                    if owner and owner != cid:
+                        self._say(owner, f"👤 Bir alıcı listeden ayrıldı: {esc(name or cid)}")
+                continue
+            if cmd == "/liste" and cid == owner:
+                lines = [f"{i}. {esc(r.get('ad') or '—')}" + (" (sen)" if i == 1 else "") for i, r in enumerate(recs, 1)]
+                self._say(cid, "<b>Bildirim alanlar</b>\n" + "\n".join(lines) + "\n\nÇıkarmak için: /cikar SIRA_NO")
+                continue
+            if cmd == "/cikar" and cid == owner:
+                parts = text.split()
+                n = int(parts[1]) if len(parts) > 1 and parts[1].isdigit() else 0
+                if 2 <= n <= len(recs):
+                    removed = recs.pop(n - 1)
+                    changed = True
+                    self._say(removed["id"], "Bu sohbet bildirim listesinden çıkarıldı.")
+                    self._say(cid, f"✅ Çıkarıldı: {esc(removed.get('ad') or removed['id'])}")
+                else:
+                    self._say(cid, "Sıra numarası geçersiz. Listeyi görmek için /liste yaz.")
+                continue
+            if cid in ids:
+                continue
+            if (pw and pw in text) or (not recs and not pw):
+                recs.append({"id": cid, "ad": name})
+                changed = True
+                log.info("Telegram alıcısı eklendi (%d kişi/grup).", len(recs))
+                self._say(cid, "✅ Kaydedildi: veteriner patoloji ilan bildirimleri artık bu sohbete de gelecek.\n"
+                               "Durdurmak için /dur yaz.")
+                if owner:
+                    self._say(owner, f"👤 Yeni alıcı eklendi: <b>{esc(name or cid)}</b>\n"
+                                     "Listeyi görmek için /liste, çıkarmak için /cikar SIRA_NO yaz.")
+        if last != prev_last:
+            self.state.data["telegram_son_guncelleme"] = last
+        if changed:
+            self._save_recipients(recs)
+        if not recs:
+            log.warning("Telegram alıcısı yok: botuna Telegram'dan mesaj yaz%s.", " (parolayla)" if pw else "")
+        self._tg_chats = [r["id"] for r in recs]
 
     def bot_info(self) -> tuple[bool, str]:
         """(token geçerli mi, bot kullanıcı adı ya da hata açıklaması)"""
