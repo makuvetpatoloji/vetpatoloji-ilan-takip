@@ -9,9 +9,29 @@ from concurrent.futures import ThreadPoolExecutor
 from dataclasses import dataclass
 from urllib.parse import urlparse
 
+import ssl
+
 import requests
+from requests.adapters import HTTPAdapter
 
 log = logging.getLogger(__name__)
+
+
+class _LegacyTLS(HTTPAdapter):
+    """Eski TLS ayarlı üniversite sunucuları için (yalnızca herkese açık duyuru okumada, son çare)."""
+
+    def init_poolmanager(self, *args, **kwargs):
+        ctx = ssl.create_default_context()
+        ctx.check_hostname = False
+        ctx.verify_mode = ssl.CERT_NONE
+        try:
+            ctx.set_ciphers("DEFAULT@SECLEVEL=0")
+            ctx.minimum_version = ssl.TLSVersion.TLSv1
+        except (ssl.SSLError, ValueError):
+            pass
+        ctx.options |= getattr(ssl, "OP_LEGACY_SERVER_CONNECT", 0x4)
+        kwargs["ssl_context"] = ctx
+        return super().init_poolmanager(*args, **kwargs)
 
 UA = (
     "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) "
@@ -59,6 +79,15 @@ class Http:
             time.sleep(self.delay - gap)
         self._last[host] = time.monotonic()
 
+    def _legacy_session(self) -> requests.Session:
+        s = getattr(self, "_legacy", None)
+        if s is None:
+            s = requests.Session()
+            s.headers.update(self.session.headers)
+            s.mount("https://", _LegacyTLS())
+            self._legacy = s
+        return s
+
     def prefetch(self, urls: list[str], workers: int = 3) -> None:
         """Belgeleri paralel indirip önbelleğe alır (yalnızca indirme; ayrıştırma sırayla yapılır)."""
         todo = [u for u in dict.fromkeys(urls) if u not in self._cache]
@@ -91,12 +120,14 @@ class Http:
             raise FetchError(f"{host} bu çalıştırmada art arda yanıt vermedi, atlandı — {url}")
         tries = self.retries if retries is None else retries
         verify = True
+        legacy = False
         err: Exception | None = None
         for attempt in range(tries):
             self._wait(host)
             try:
-                resp = self.session.get(url, timeout=timeout or self.timeout, allow_redirects=allow_redirects,
-                                        stream=True, verify=verify)
+                sess = self._legacy_session() if legacy else self.session
+                resp = sess.get(url, timeout=timeout or self.timeout, allow_redirects=allow_redirects,
+                                stream=True, verify=verify)
                 self.requests_made += 1
                 status = resp.status_code
                 self._host_fail[host] = 0
@@ -134,7 +165,10 @@ class Http:
 
                     urllib3.disable_warnings(urllib3.exceptions.InsecureRequestWarning)
                     continue
-                raise FetchError(f"SSL sertifika hatası — {url}") from None
+                if insecure_fallback and not legacy:
+                    legacy = True  # eski TLS sürümü/şifre takımı kullanan sunucular
+                    continue
+                raise FetchError(f"SSL/TLS bağlantı hatası — {url}") from None
             except (requests.exceptions.RequestException, FetchError) as e:
                 err = e
             if attempt < tries - 1:
