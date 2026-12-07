@@ -30,6 +30,15 @@ bilgisayarın kapalıyken de devam eder.
 Bildirim tetiklemeyenler: "Tıbbi patoloji", "fitopatoloji", "oral/dil-konuşma patolojisi" ve ilanların çoğunda
 geçen *"tıpta, diş hekimliğinde, veteriner hekimlikte ve eczacılıkta uzmanlık…"* muafiyet cümlesi.
 
+### Gerçek veriyle deneme (7 Aralık 2026)
+Kurulumdan önce son 30 günün Resmî Gazete ilanları tarandı: 396 ilan belgesi, 114 kurumun 185 akademik ilanı okundu.
+Bulunan veteriner patoloji ilanları:
+- Munzur Üniversitesi, 10.11.2026: Pertek MYO Öğr. Gör., "Veteriner Patoloji alanında tezli YL" şartlı
+- Atatürk Üniversitesi, 16.11.2026: Veterinerlik Patolojisi Profesör
+- Burdur Mehmet Akif Ersoy Üniversitesi, 18.11.2026: Veterinerlik Patolojisi Dr. Öğr. Üyesi (taranmış PDF; OCR ile okundu)
+
+Yanlış alarm çıkmadı. Biyoloji mezunu isteyen "Patoloji Laboratuvar Teknikleri" kadroları ve tıp fakültesi patoloji kadroları elendi.
+
 ### Kaçırmamak için alınan önlemler
 - Her taramada son 3 gün yeniden kontrol edilir. GitHub birkaç saat çalışmasa bile aradaki günler sonradan taranır.
 - Telegram o an çalışmıyorsa mesaj kaybolmaz; bekletilir ve bir sonraki saatte tekrar gönderilir.
@@ -73,6 +82,7 @@ Bütün ayarlar `ayarlar.toml` dosyasında ve açıklamalı. GitHub'da dosyayı 
 - `test-bildirim`: bildirim kanallarını dener
 - `ilk-kurulum`: geriye dönük tarar ve özet gönderir ("gün" kutusuna örneğin 30 yaz)
 - `kuru-deneme`: hiçbir şey göndermeden ve kaydetmeden dener. Sonuç çalıştırma kaydında görünür.
+- `analiz`: "adres" kutusuna yazdığın ilan PDF'ini ya da sayfasını inceler ve sistemin onu nasıl değerlendirdiğini kayda yazar.
 
 Kendi bilgisayarında bir ilan PDF'inin nasıl değerlendirildiğini görmek için (Python 3.11+):
 ```
