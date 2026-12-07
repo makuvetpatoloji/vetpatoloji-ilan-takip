@@ -103,12 +103,25 @@ class Notifier:
         self._tg_chats = chats
         return chats
 
+    def bot_info(self) -> tuple[bool, str]:
+        """(token geçerli mi, bot kullanıcı adı ya da hata açıklaması)"""
+        try:
+            data = self.session.get(f"{self.tg_api}/bot{self.tg_token}/getMe", timeout=20).json()
+        except Exception as e:  # noqa: BLE001
+            return False, f"Telegram'a bağlanılamadı ({type(e).__name__})"
+        if data.get("ok"):
+            return True, "@" + str((data.get("result") or {}).get("username", "?"))
+        return False, f"{data.get('error_code')} {data.get('description')}"
+
     def discover_chats(self) -> list[str]:
         try:
             r = self.session.get(f"{self.tg_api}/bot{self.tg_token}/getUpdates", timeout=20)
             data = r.json()
         except Exception as e:  # noqa: BLE001
             log.warning("Telegram getUpdates başarısız: %s", type(e).__name__)
+            return []
+        if not data.get("ok"):
+            log.warning("Telegram getUpdates hatası: %s %s", data.get("error_code"), data.get("description"))
             return []
         ids: list[str] = []
         for u in data.get("result", []) or []:

@@ -73,8 +73,25 @@ def main(argv: list[str] | None = None) -> int:
         if not ch:
             print("Hiçbir bildirim kanalı tanımlı değil (TELEGRAM_BOT_TOKEN, NTFY_TOPIC veya e-posta ayarları).")
             return 1
-        if "telegram" in ch and not n.telegram_chats():
-            print("Telegram sohbeti bulunamadı: Telegram'da botuna bir mesaj yaz (ör. 'merhaba') ve tekrar dene.")
+        if "telegram" in ch:
+            valid, info = n.bot_info()
+            if not valid:
+                print(f"Telegram anahtarı (TELEGRAM_BOT_TOKEN) geçersiz görünüyor: {info}")
+                print("BotFather'ın verdiği token'ı boşluksuz ve eksiksiz yapıştırdığından emin ol.")
+                return 1
+            print(f"Telegram anahtarı geçerli. Bot: {info}")
+            if not n.telegram_chats():
+                import time
+
+                print(f"Sohbet bulunamadı. {info} botuna Telegram'dan 'merhaba' yazmanı bekliyorum (en fazla 5 dakika)...")
+                for _ in range(30):
+                    time.sleep(10)
+                    n._tg_chats = None
+                    if n.telegram_chats():
+                        print("Sohbet bulundu.")
+                        break
+                else:
+                    print(f"5 dakikada mesaj gelmedi. Telegram'da {info} botunu açıp 'Başlat' de, 'merhaba' yaz ve tekrar dene.")
         ok = n.send(test_message())
         print(("Gönderildi: " if ok else "GÖNDERİLEMEDİ: ") + ", ".join(ch))
         if ok:
