@@ -22,19 +22,7 @@
    "t": "2026-12-07T15:05"
   }
  ],
- "giden_kutusu": [
-  {
-   "created": "2026-12-07T12:20",
-   "html": "<b>🎉 Veteriner patoloji ilan takibi kuruldu ve çalışıyor</b>\nResmî Gazete'nin son 30 günü tarandı: 396 ilan belgesi (185 akademik ilan) incelendi.\nmemurlar.net: 26 ilan incelendi.\nToplam 114 farklı kurumun akademik ilanı okundu.\nÜniversite siteleri: 67/71 siteye erişildi; mevcut duyurular temel alındı, bundan sonra yeni çıkanlar izlenecek.\nSon 30 günde bulunan veteriner patoloji ilanları (3):\n• [kesin] Munzur Üniversitesi — 10.11.2026 — https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/11/20261110-4-8.pdf\n• [kesin] Atatürk Üniversitesi — 16.11.2026 — https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/11/20261116-4-5.pdf\n• [kesin] Burdur Mehmet Akif Ersoy Üniversitesi — 18.11.2026 — https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/11/20261118-4-12.pdf\nBundan sonra her saat taranacak; ilan çıkınca anında mesaj gelecek. Her sabah kısa bir 'sistem çalışıyor' özeti gelecek.",
-   "id": "kurulum",
-   "kind": "kurulum",
-   "priority": "normal",
-   "silent": false,
-   "text": "🎉 Veteriner patoloji ilan takibi kuruldu ve çalışıyor\nResmî Gazete'nin son 30 günü tarandı: 396 ilan belgesi (185 akademik ilan) incelendi.\nmemurlar.net: 26 ilan incelendi.\nToplam 114 farklı kurumun akademik ilanı okundu.\nÜniversite siteleri: 67/71 siteye erişildi; mevcut duyurular temel alındı, bundan sonra yeni çıkanlar izlenecek.\nSon 30 günde bulunan veteriner patoloji ilanları (3):\n• [kesin] Munzur Üniversitesi — 10.11.2026 — https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/11/20261110-4-8.pdf\n• [kesin] Atatürk Üniversitesi — 16.11.2026 — https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/11/20261116-4-5.pdf\n• [kesin] Burdur Mehmet Akif Ersoy Üniversitesi — 18.11.2026 — https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/11/20261118-4-12.pdf\nBundan sonra her saat taranacak; ilan çıkınca anında mesaj gelecek. Her sabah kısa bir 'sistem çalışıyor' özeti gelecek.",
-   "title": "🎉 Veteriner patoloji ilan takibi kuruldu ve çalışıyor",
-   "url": null
-  }
- ],
+ "giden_kutusu": [],
  "goruldu": {
   "mem:87102": {
    "k": "memurlar.net (vakıf)",
@@ -5981,5 +5969,6 @@
   ]
  },
  "surum": 1,
- "telegram_chat_ids": []
+ "telegram_chat_ids": [],
+ "telegram_sohbet": "cca6051521122ed98ab6"
 }
