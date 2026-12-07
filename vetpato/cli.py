@@ -5,6 +5,7 @@
   python -m vetpato tara --kuru          # bildirim göndermeden dene (ekrana yazar)
   python -m vetpato test-bildirim        # kanalları dene
   python -m vetpato analiz DOSYA_VEYA_URL  # tek bir ilanı incele
+  python -m vetpato analiz --ornek-gonder [URL...]  # ÖRNEK bildirimi yalnızca sahibe gönder
   python -m vetpato durum                # kaynak sağlığı ve son bildirimler
   python -m vetpato telegram-kimlik      # bota yazan sohbetlerin kimliklerini göster
 """
@@ -15,18 +16,39 @@ import argparse
 import json
 import logging
 import os
+import re
 import sys
+from datetime import date
 
 from . import config as config_mod
 from .extract import bytes_to_doc
 from .matcher import classify, estimate_deadline, institution_name
-from .messages import test_message
+from .messages import match_message, sample_of, test_message
 from .net import Http
 from .notify import Notifier
 from .ocr import Ocr
 from .runner import Runner, now_local
 from .state import State
 from .text import fold_line
+
+
+# Son 30 günde bulunan gerçek ilanlar: ÖRNEK bildirimde yeni biçimi göstermek için
+ORNEK_ILANLAR = [
+    "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/11/20261116-4-5.pdf",  # Atatürk — Profesör
+    "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/11/20261118-4-12.pdf",  # MAKÜ — Dr. Öğr. Üyesi
+    "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/11/20261110-4-8.pdf",  # Munzur — Öğr. Gör. (MYO)
+]
+_RG_TARIH = re.compile(r"(20\d{2})(\d{2})(\d{2})-4(?:-\d+)?\.(?:pdf|htm)", re.I)
+
+
+def _rg_date(url: str) -> date | None:
+    m = _RG_TARIH.search(url)
+    if not m:
+        return None
+    try:
+        return date(int(m.group(1)), int(m.group(2)), int(m.group(3)))
+    except ValueError:
+        return None
 
 
 def main(argv: list[str] | None = None) -> int:
@@ -43,7 +65,9 @@ def main(argv: list[str] | None = None) -> int:
     t.add_argument("--ayrintili", action="store_true")
     sub.add_parser("test-bildirim", help="bütün kanallara deneme mesajı gönder")
     a = sub.add_parser("analiz", help="dosyaları/URL'leri incele")
-    a.add_argument("kaynak", nargs="+")
+    a.add_argument("kaynak", nargs="*")
+    a.add_argument("--ornek-gonder", action="store_true",
+                   help="eşleşenleri ÖRNEK bildirim olarak yalnızca ilk kayıtlı sohbete (sahip) gönder")
     sub.add_parser("durum", help="sağlık durumunu göster")
     sub.add_parser("telegram-kimlik", help="bota yazan sohbetlerin kimlikleri")
     hb = sub.add_parser("hata-bildir", help="(GitHub Actions) çalıştırma hata verince haber ver")
@@ -102,9 +126,21 @@ def main(argv: list[str] | None = None) -> int:
         return 0 if ok else 1
 
     if args.komut == "analiz":
+        kaynaklar = args.kaynak or (ORNEK_ILANLAR if args.ornek_gonder else [])
+        if not kaynaklar:
+            print("İncelenecek dosya ya da adres ver.")
+            return 1
         http = Http()
         ocr = Ocr(enabled=cfg.ocr_enabled)
-        for src in args.kaynak:
+        state = notifier = None
+        if args.ornek_gonder:
+            state = State(cfg.state_path)
+            notifier = Notifier(state)
+            if not notifier.channels():
+                print("Hiçbir bildirim kanalı tanımlı değil (TELEGRAM_BOT_TOKEN, NTFY_TOPIC veya e-posta ayarları).")
+                return 1
+        sent = 0
+        for src in kaynaklar:
             try:
                 if os.path.exists(src):
                     data, url = open(src, "rb").read(), src
@@ -121,9 +157,27 @@ def main(argv: list[str] | None = None) -> int:
                 "kaynak": src, "tur": doc.kind, "sayfa": doc.pages, "tablo_satiri": len([r for r in doc.rows if r]),
                 "ocr_gorsel": doc.ocr_images, "okunamadi": doc.unreadable,
                 "kurum": institution_name(doc.text), "seviye": res.level,
-                "unvanlar": res.titles, "son_basvuru_bugun_yayimlandiysa": str(dl) + (" (tahmini)" if est else ""),
+                "unvanlar": res.titles, "birim": res.unit,
+                "son_basvuru_bugun_yayimlandiysa": str(dl) + (" (tahmini)" if est else ""),
                 "eslesmeler": [{"seviye": h.level, "metin": h.snippet} for h in res.hits],
             }, ensure_ascii=False, indent=2))
+            if notifier is None:
+                continue
+            if not res.level:
+                print(f"Eşleşme yok, örnek gönderilmedi: {src}")
+                continue
+            pub = _rg_date(src)
+            if pub:
+                dl, est = estimate_deadline(fold_line(doc.text), pub)
+            msg = match_message(key=src, source="Resmî Gazete" if pub else "Analiz", url=src, result=res,
+                                institution=institution_name(doc.text), published=pub, deadline=dl,
+                                deadline_estimated=est)
+            ok = notifier.send_owner(sample_of(msg))
+            sent += ok
+            print(("Örnek bildirim gönderildi: " if ok else "Örnek bildirim GÖNDERİLEMEDİ: ") + src)
+        if state is not None:
+            state.save()  # Telegram güncelleme sırası (parola/komut) kaybolmasın
+            return 0 if sent else 1
         return 0
 
     if args.komut == "durum":

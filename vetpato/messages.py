@@ -3,10 +3,10 @@
 from __future__ import annotations
 
 import html
-from dataclasses import asdict, dataclass, field
+from dataclasses import asdict, dataclass, field, replace
 from datetime import date, datetime
 
-from .matcher import KESIN, MYO, OLASI, Result
+from .matcher import KESIN, MYO, OGRETIM_ELEMANI, OGRETIM_UYESI, OLASI, Result
 
 TG_LIMIT = 3900
 
@@ -49,6 +49,7 @@ def _d(x: date | None) -> str:
     return x.strftime("%d.%m.%Y") if x else ""
 
 
+EMOJI = {KESIN: "🚨", MYO: "🟣", OLASI: "⚠️"}
 HEADS = {
     KESIN: "🚨 VETERİNER PATOLOJİ İLANI",
     MYO: "🟣 MYO PATOLOJİ KADROSU",
@@ -58,6 +59,17 @@ NOTES = {
     MYO: "ℹ️ Meslek yüksekokulunda patoloji kadrosu; 'veteriner' şartı yazmıyor. Başvuru koşullarını kontrol et.",
     OLASI: "ℹ️ Belgede hem 'veteriner' hem 'patoloji' geçiyor ama aynı satırda değil. İlanı açıp kontrol et.",
 }
+
+
+def kadro_label(titles: list[str]) -> str:
+    uye = [t for t in titles if t in OGRETIM_UYESI]
+    elem = [t for t in titles if t in OGRETIM_ELEMANI]
+    parts = []
+    if uye:
+        parts.append(", ".join(uye) + " (öğretim üyesi)")
+    if elem:
+        parts.append(", ".join(elem) + " (öğretim elemanı)")
+    return " + ".join(parts)
 
 
 def match_message(*, key: str, source: str, url: str, result: Result, institution: str | None,
@@ -72,14 +84,21 @@ def match_message(*, key: str, source: str, url: str, result: Result, institutio
     ph = [f"<b>{esc(head)}</b>"]
     pt = [head]
     if inst:
-        ph.append(f"🏛 {esc(inst)}")
+        ph.append(f"🏛 <b>{esc(inst)}</b>")
         pt.append(f"Kurum: {inst}")
-    if result.titles:
-        ph.append(f"📌 Kadro: <b>{esc(', '.join(result.titles))}</b>")
-        pt.append(f"Kadro: {', '.join(result.titles)}")
-    src = source + (f" — {_d(published)}" if published else "")
-    ph.append(f"📄 Kaynak: {esc(src)}")
-    pt.append(f"Kaynak: {src}")
+    if result.unit:
+        ph.append(f"🏫 {esc(result.unit)}")
+        pt.append(f"Birim: {result.unit}")
+    kadro = kadro_label(result.titles) or "belirlenemedi, ilanı kontrol et"
+    ph.append(f"📌 Kadro: <b>{esc(kadro)}</b>")
+    pt.append(f"Kadro: {kadro}")
+    if published:
+        ph.append(f"📅 İlan tarihi: <b>{_d(published)}</b> ({esc(source)})")
+        pt.append(f"İlan tarihi: {_d(published)} ({source})")
+    else:
+        today = date.today()
+        ph.append(f"📅 Görüldüğü tarih: {_d(today)} ({esc(source)})")
+        pt.append(f"Görüldüğü tarih: {_d(today)} ({source})")
     if deadline:
         dl = _d(deadline) + (" (tahmini)" if deadline_estimated else "")
         ph.append(f"⏳ Son başvuru: <b>{esc(dl)}</b>")
@@ -99,6 +118,14 @@ def match_message(*, key: str, source: str, url: str, result: Result, institutio
     quiet = bool(duplicate_of) or expired
     return Message(id=f"m:{key}", kind="teyit" if duplicate_of else "eslesme", title=title_line[:180], html=h, text=t,
                    url=url, priority="low" if quiet else "high", silent=quiet)
+
+
+def sample_of(msg: Message) -> Message:
+    """Eski bir ilandan üretilen bildirimi açıkça ÖRNEK olarak işaretler."""
+    note = "🧪 <b>ÖRNEK BİLDİRİM</b> — yeni ilan değil; bildirim biçimini göstermek için eski bir ilandan üretildi."
+    return replace(msg, id="ornek:" + msg.id, kind="ornek", title=("ÖRNEK — " + msg.title)[:180],
+                   html=note + "\n\n" + msg.html, text="ÖRNEK BİLDİRİM (eski ilan)\n\n" + msg.text,
+                   priority="low", silent=True)
 
 
 def unreadable_message(*, key: str, source: str, url: str, title: str, reason: str) -> Message:
@@ -172,7 +199,8 @@ def setup_summary(*, days: int, found: list[dict], counters: dict, sites: dict |
     if found:
         lines.append(f"Son {days} günde bulunan veteriner patoloji ilanları ({len(found)}):")
         for f in found[:10]:
-            lines.append(f"• [{f['seviye']}] {f['kurum']} — {f['tarih']} — {f['url']}")
+            kadro = f" — {f['kadro']}" if f.get("kadro") else ""
+            lines.append(f"{EMOJI.get(f['seviye'], '•')} {f['kurum']}{kadro} — {f['tarih']} — {f['url']}")
     else:
         lines.append(f"Son {days} günde veteriner patoloji ilanı çıkmamış.")
     lines.append("Bundan sonra her saat taranacak; ilan çıkınca anında mesaj gelecek. Her sabah kısa bir 'sistem çalışıyor' özeti gelecek.")

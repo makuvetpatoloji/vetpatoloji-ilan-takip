@@ -19,8 +19,10 @@ from .matcher import (
     looks_academic,
 )
 from .messages import (
+    EMOJI,
     anomaly_alert,
     daily_summary,
+    kadro_label,
     match_message,
     setup_summary,
     source_alert,
@@ -174,13 +176,13 @@ class Runner:
                             deadline=deadline, deadline_estimated=est, duplicate_of=duplicate_of, title=c.title,
                             expired=not still_open and not est)
         if self.first:
-            self.found.append({"seviye": SEVIYE_ADI[res.level], "kurum": inst or c.title or "?",
+            self.found.append({"seviye": res.level, "kurum": inst or c.title or "?", "kadro": kadro_label(res.titles),
                                "tarih": published.strftime("%d.%m.%Y") if published else "?", "url": c.url})
             if still_open and not duplicate_of:
                 self.notifier.queue(msg)  # başvurusu hâlâ açık olanları ayrıca bildir
         else:
             self.notifier.queue(msg)
-        st.add_notified(ikey, c.key, c.source, res.level, now)
+        st.add_notified(ikey, c.key, c.source, res.level, now, name=inst or c.title or "")
         st.inc("eslesme")
         st.mark_seen(c.key, res.level, c.source, now, extra={"kurum": (inst or "")[:80]})
         log.info("EŞLEŞME [%s] %s — %s", SEVIYE_ADI[res.level], inst, c.url)
@@ -250,7 +252,7 @@ class Runner:
         for r in reversed(st.data["bildirilen"]):
             t = datetime.fromisoformat(r["t"])
             if now - t <= timedelta(days=30):
-                recent.append(f"{r.get('kurum') or '?'} ({SEVIYE_ADI.get(r.get('seviye'), '?')}, {t:%d.%m})")
+                recent.append(f"{EMOJI.get(r.get('seviye'), '•')} {r.get('ad') or (r.get('kurum') or '?').title()} ({t:%d.%m})")
         self.notifier.queue(daily_summary(day=now.date(), counters=dict(g["sayac"]), health=self.health_notes(),
                                           sites=st.data["sayfa"].get("son_ozet") if cfg.pages_enabled else None,
                                           recent=recent, silent=cfg.daily_summary_silent))

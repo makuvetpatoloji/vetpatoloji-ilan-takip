@@ -27,6 +27,23 @@ bilgisayarın kapalıyken de devam eder.
 | 🟠 Olağandışı durum | Örneğin Resmî Gazete'de günlerce hiç üniversite ilanı görünmedi (sayfa yapısı değişmiş olabilir). |
 | ✅ Günlük durum | Her sabah 09:00'da sessiz özet gelir: sistem çalışıyor, ne kadar ilan incelendi, sorun var mı. **Bu mesaj gelmiyorsa sistem durmuş demektir.** |
 
+Her ilan bildiriminde şunlar yazar:
+
+```
+🚨 VETERİNER PATOLOJİ İLANI
+🏛 Atatürk Üniversitesi
+🏫 Veteriner Fakültesi — Veterinerlik Patolojisi
+📌 Kadro: Profesör (öğretim üyesi)
+📅 İlan tarihi: 16.11.2026 (Resmî Gazete)
+⏳ Son başvuru: 30.11.2026
+🔎 ilandaki ilgili satır
+🔗 İlanı aç
+```
+
+Kadro satırı ilandaki unvana göre *Profesör*, *Doçent*, *Dr. Öğretim Üyesi* (öğretim üyesi) ya da
+*Öğretim Görevlisi*, *Araştırma Görevlisi* (öğretim elemanı) olur. Unvan çıkarılamazsa "belirlenemedi, ilanı kontrol et"
+yazar. Son başvuru tarihi ilanda gün sayısı olarak verilmişse hesaplanır, kesin değilse "(tahmini)" eklenir.
+
 Bildirim tetiklemeyenler: "Tıbbi patoloji", "fitopatoloji", "oral/dil-konuşma patolojisi" ve ilanların çoğunda
 geçen *"tıpta, diş hekimliğinde, veteriner hekimlikte ve eczacılıkta uzmanlık…"* muafiyet cümlesi.
 
@@ -94,6 +111,8 @@ Bütün ayarlar `ayarlar.toml` dosyasında ve açıklamalı. GitHub'da dosyayı 
 - `ilk-kurulum`: geriye dönük tarar ve özet gönderir ("gün" kutusuna örneğin 30 yaz)
 - `kuru-deneme`: hiçbir şey göndermeden ve kaydetmeden dener. Sonuç çalıştırma kaydında görünür.
 - `analiz`: "adres" kutusuna yazdığın ilan PDF'ini ya da sayfasını inceler ve sistemin onu nasıl değerlendirdiğini kayda yazar.
+- `ornek-bildirim`: eşleşen ilanı "🧪 ÖRNEK BİLDİRİM" etiketiyle **yalnızca sana** (ilk kaydolan sohbet) gönderir.
+  "adres" boş bırakılırsa son bulunan 3 gerçek ilan kullanılır. Bildirim biçimini görmek içindir.
 
 Kendi bilgisayarında bir ilan PDF'inin nasıl değerlendirildiğini görmek için (Python 3.11+):
 ```

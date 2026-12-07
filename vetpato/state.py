@@ -129,9 +129,10 @@ class State:
                 return rec
         return None
 
-    def add_notified(self, inst_key: str | None, key: str, source: str, level: str, now: datetime) -> None:
+    def add_notified(self, inst_key: str | None, key: str, source: str, level: str, now: datetime, name: str = "") -> None:
         self.data["bildirilen"].append(
-            {"kurum": inst_key, "anahtar": key, "kaynak": source, "seviye": level, "t": now.isoformat(timespec="minutes")}
+            {"kurum": inst_key, "ad": name, "anahtar": key, "kaynak": source, "seviye": level,
+             "t": now.isoformat(timespec="minutes")}
         )
 
     # --------------------------------------------------------------- sayaçlar

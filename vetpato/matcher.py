@@ -74,6 +74,7 @@ class Hit:
     level: str
     snippet: str
     titles: list[str] = field(default_factory=list)
+    unit: str = ""
 
 
 @dataclass
@@ -86,6 +87,10 @@ class Result:
     @property
     def matched(self) -> bool:
         return self.level is not None
+
+    @property
+    def unit(self) -> str:
+        return next((h.unit for h in self.hits if h.unit), "")
 
     @property
     def titles(self) -> list[str]:
@@ -159,17 +164,71 @@ def looks_academic(folded_text: str) -> bool:
 # Kadro unvanı, son başvuru, kurum adı
 # ---------------------------------------------------------------------------
 
+PROF, DOC, DR, OGRGOR, ARSGOR = "Profesör", "Doçent", "Dr. Öğretim Üyesi", "Öğretim Görevlisi", "Araştırma Görevlisi"
+OGRETIM_UYESI = (PROF, DOC, DR)
+OGRETIM_ELEMANI = (OGRGOR, ARSGOR)
+
 _TITLE_RULES = [
-    ("Profesör", re.compile(r"\bprof(?:esor|\b|\.)")),
-    ("Doçent", re.compile(r"\bdoc(?:ent\b|\.|\s+dr)")),
-    ("Dr. Öğr. Üyesi", re.compile(r"\bdr\.?\s*ogr\.?\s*u|\bdoktor\s*ogretim\s*uyes")),
-    ("Öğr. Gör.", re.compile(r"\bogr\.?\s*gor|\bogretim\s*gorevli")),
-    ("Arş. Gör.", re.compile(r"\bar(?:a?s)?\.?\s*gor|\barastirma\s*gorevli")),
+    (PROF, re.compile(r"\bprof(?:esor|\b|\.)")),
+    # "Doçent unvanı almış olmak" bir şarttır, kadro değil
+    (DOC, re.compile(r"\bdoc(?:ent\b(?!\s*(?:unvan|kadrosundaki))|\.(?!\s*unvan)|\s+dr)")),
+    (DR, re.compile(r"\b(?:dr|doktor)\.?\s*og(?:r|retim)\.?\s*u|\bogr\.?\s*uy")),
+    (OGRGOR, re.compile(r"\bogr\.?\s*gor|\bogretim\s*gorevli")),
+    (ARSGOR, re.compile(r"\bar(?:a?s)?\.?\s*gor|\barastirma\s*gorevli")),
 ]
+# OCR'da sütunlar karıştığında "Dr. Öğr. ... Üyesi" ayrık okunabilir (yalnızca başka unvan yoksa)
+_LOOSE_DR = re.compile(r"\bogr\.?\s[^|]{0,60}?\buyesi\b")
 
 
 def kadro_titles(folded: str) -> list[str]:
-    return [name for name, rx in _TITLE_RULES if rx.search(folded)]
+    found = [name for name, rx in _TITLE_RULES if rx.search(folded)]
+    if not found and _LOOSE_DR.search(folded):
+        found = [DR]
+    return found
+
+
+def titles_from_cells(cells: list[str]) -> list[str]:
+    """Tablo satırında önce kısa hücrelere bakılır (unvan sütunu); uzun açıklama hücresindeki
+    "Doçent unvanı almış olmak" gibi şartlar kadro sanılmasın."""
+    short = [fold_line(c) for c in cells if c and len(c) <= 45]
+    found: list[str] = []
+    for c in short:
+        for t in kadro_titles(c):
+            if t not in found:
+                found.append(t)
+    return found or kadro_titles(fold_line(" | ".join(cells)))
+
+
+_UNIT_CELL = re.compile(r"fakultesi|yuksekokul|\bmyo\b|enstitusu|konservatuvar")
+_UNIT_TEXT = re.compile(
+    r"((?:[0-9A-Za-zÇĞİÖŞÜçğıöşüÂâÎîÛû.'’\-]+\s+){0,5}?"
+    r"(?:Fakültesi|FAKÜLTESİ|Meslek\s+Yüksekokulu|MESLEK\s+YÜKSEKOKULU|Yüksekokulu|YÜKSEKOKULU|MYO))"
+)
+
+
+def tr_title(s: str) -> str:
+    """'VETERİNER FAKÜLTESİ' → 'Veteriner Fakültesi' (tamamı büyük harfse)."""
+    if s != s.upper():
+        return s
+    words = []
+    for w in s.split():
+        low = w.replace("I", "ı").replace("İ", "i").lower()
+        words.append(low[:1].replace("i", "İ").upper() + low[1:] if low[:1] in "iı" else low[:1].upper() + low[1:])
+    return " ".join(words)
+
+
+def unit_from_cells(cells: list[str], section: str = "") -> str:
+    fac = next((c for c in cells if len(c) <= 90 and _UNIT_CELL.search(fold_line(c))), "")
+    if not fac and section and _UNIT_CELL.search(fold_line(section)):
+        fac = section
+    abd = next((c for c in cells if len(c) <= 70 and pato_spans(fold_line(c))), "")
+    parts = [tr_title(collapse(x)) for x in (fac, abd) if x]
+    return " — ".join(dict.fromkeys(parts))
+
+
+def unit_from_text(raw: str) -> str:
+    m = _UNIT_TEXT.search(collapse(raw))
+    return tr_title(m.group(1).strip()) if m else ""
 
 
 _DATE = r"(\d{1,2})[./](\d{1,2})[./](\d{4})"
@@ -264,7 +323,7 @@ def _rows_with_context(rows: list[list[str]]):
         row_f = strip_boilerplate(fold_line(row_raw))
         if len(uniq) == 1 and len(row_raw) < 90:
             section_raw, section_f = row_raw, row_f
-        yield row_raw, row_f, section_raw, section_f
+        yield row_raw, row_f, section_raw, section_f, uniq
 
 
 def classify(raw_text: str, rows: list[list[str]] | None = None, *, olasi: bool = True, myo: bool = True,
@@ -285,22 +344,26 @@ def classify(raw_text: str, rows: list[list[str]] | None = None, *, olasi: bool 
     hits: list[Hit] = []
     seen: set[str] = set()
 
-    def add(level: str, snippet: str) -> None:
+    def add(level: str, snippet: str, cells: list[str] | None = None, section: str = "") -> None:
         snippet = collapse(snippet, 450)
         key = fold_line(snippet)[:160]
         if not snippet or key in seen:
             return
         seen.add(key)
-        hits.append(Hit(level, snippet, kadro_titles(fold_line(snippet))))
+        if cells:
+            titles, unit = titles_from_cells(cells), unit_from_cells(cells, section)
+        else:
+            titles, unit = kadro_titles(fold_line(snippet)), unit_from_text(snippet)
+        hits.append(Hit(level, snippet, titles, unit))
 
     # 1) Tablo satırları
-    for row_raw, row_f, sec_raw, sec_f in _rows_with_context(rows):
+    for row_raw, row_f, sec_raw, sec_f, cells in _rows_with_context(rows):
         if not pato_spans(row_f):
             continue
         if has_vet(row_f):
-            add(KESIN, row_raw)
+            add(KESIN, row_raw, cells, sec_raw)
         elif sec_f and has_vet(sec_f):
-            add(KESIN, f"{sec_raw} › {row_raw}")
+            add(KESIN, f"{sec_raw} › {row_raw}", cells, sec_raw)
 
     # 2) Metin pencereleri (±3 satır) — tablo satırı bulunduysa onlar daha temiz, pencereye gerek yok.
     #    Program adı ("Patoloji Laboratuvar Teknikleri") komşu satırdaki "veteriner" ile eşleşmesin.
@@ -324,10 +387,10 @@ def classify(raw_text: str, rows: list[list[str]] | None = None, *, olasi: bool 
 
     # 3) MYO'larda veteriner şartı yazmayan (ve tıbbi olmayan) patoloji kadroları
     if myo:
-        for row_raw, row_f, sec_raw, sec_f in _rows_with_context(rows):
+        for row_raw, row_f, sec_raw, sec_f, cells in _rows_with_context(rows):
             if (pato_spans(PROGRAM_NAME.sub(" ", row_f)) and MYO_CTX.search(row_f + " " + sec_f)
                     and not MEDICAL_REQ.search(row_f) and not NONVET_DEGREE.search(row_f)):
-                add(MYO, row_raw if not sec_raw or MYO_CTX.search(row_f) else f"{sec_raw} › {row_raw}")
+                add(MYO, row_raw if not sec_raw or MYO_CTX.search(row_f) else f"{sec_raw} › {row_raw}", cells, sec_raw)
         myo_lines: set[int] = set()
         for s, _e in pato if not hits else []:
             line = joined.line_of(s)
@@ -360,7 +423,7 @@ def classify(raw_text: str, rows: list[list[str]] | None = None, *, olasi: bool 
         if line not in qual_lines:
             qual_lines.append(line)
     row_qual = []
-    for row_raw, row_f, _sr, _sf in _rows_with_context(rows):
+    for row_raw, row_f, _sr, _sf, _c in _rows_with_context(rows):
         if pato_spans(PROGRAM_NAME.sub(" ", row_f)) and not MEDICAL_LINE.search(row_f):
             row_qual.append(row_raw)
     if not qual_lines and not row_qual:

@@ -47,7 +47,7 @@ def test_ankara_real_ilan_is_kesin():
     r = classify(ANKARA_RG)
     assert r.level == KESIN
     assert any("Veterinerlik Patolojisi" in h.snippet for h in r.hits)
-    assert "Arş. Gör." in r.titles
+    assert "Araştırma Görevlisi" in r.titles
 
 
 def test_tibbi_patoloji_with_muafiyet_is_ignored():
@@ -89,7 +89,7 @@ def test_section_header_row_gives_context():
     r = classify("tablo", rows)
     assert r.level == KESIN
     assert r.hits[0].snippet.startswith("VETERİNER FAKÜLTESİ ›")
-    assert "Dr. Öğr. Üyesi" in r.titles
+    assert "Dr. Öğretim Üyesi" in r.titles
 
 
 def test_ocr_noise_is_tolerated():
@@ -126,7 +126,7 @@ def test_far_apart_is_olasi():
 def test_myo_pathology_without_vet_word():
     myo = "Sağlık Hizmetleri Meslek Yüksekokulu Tıbbi Hizmetler ve Teknikler Patoloji Laboratuvar Teknikleri Pr. Öğr. Gör. 1 Patoloji alanında doktora yapmış olmak."
     r = classify(myo)
-    assert r.level == MYO and "Öğr. Gör." in r.titles
+    assert r.level == MYO and "Öğretim Görevlisi" in r.titles
     medical = "Sağlık Hizmetleri MYO Patoloji Laboratuvar Teknikleri Öğr. Gör. 1 Tıp Fakültesi mezunu olup Tıbbi Patoloji uzmanı olmak."
     assert classify(medical).level is None
     assert classify(myo, myo=False).level is None
@@ -166,7 +166,7 @@ def test_real_rg_rows_kesin():
                    "Öğretim Görevlisi (Ders Verecek)", "1", "3",
                    "Veteriner Fakültesi lisans mezunu olmak, Veteriner Patoloji alanında tezli yüksek lisans yapmış olmak."]]
     r = classify("Munzur Üniversitesi Rektörlüğünden:", munzur)
-    assert r.level == KESIN and "Öğr. Gör." in r.titles
+    assert r.level == KESIN and "Öğretim Görevlisi" in r.titles
     ataturk = [[], ["61", "Veteriner Fakültesi", "Klinik Öncesi Bilimleri", "Veterinerlik Patolojisi", "Profesör", "1",
                     "Veteriner Fakültesi mezunu olmak. Veterinerlik Patolojisi Bilim alanında Doçent ünvanı almış olmak."]]
     assert classify("Atatürk Üniversitesi Rektörlüğünden:", ataturk).level == KESIN

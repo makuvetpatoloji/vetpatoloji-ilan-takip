@@ -18,7 +18,7 @@ def test_pdf_merged_faculty_cell_gives_kesin():
     assert r.level == KESIN
     joined = " ".join(h.snippet for h in r.hits)
     assert "Veteriner" in joined and "Patoloji" in joined
-    assert "Dr. Öğr. Üyesi" in r.titles
+    assert "Dr. Öğretim Üyesi" in r.titles
 
 
 def test_pdf_without_vet_pathology_is_silent():

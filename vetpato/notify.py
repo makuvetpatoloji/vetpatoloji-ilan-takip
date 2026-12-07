@@ -255,6 +255,15 @@ class Notifier:
             self.sent += 1
         return ok
 
+    def send_owner(self, msg: Message) -> bool:
+        """Yalnızca ilk kayıtlı Telegram sohbetine (sahip) gönderir; Telegram yoksa diğer kanallara."""
+        if self.dry:
+            return self.send(msg)
+        chats = self.telegram_chats() if self.tg_token else []
+        if chats:
+            return self._telegram(chats[0], msg)
+        return self.send(msg)
+
     def _telegram(self, chat: str, msg: Message) -> bool:
         url = f"{self.tg_api}/bot{self.tg_token}/sendMessage"
         payload = {"chat_id": chat, "text": msg.html, "parse_mode": "HTML", "disable_web_page_preview": True,

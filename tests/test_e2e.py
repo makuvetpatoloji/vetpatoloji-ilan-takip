@@ -184,7 +184,7 @@ def test_full_flow(env):
     assert len(kurulum) == 1
     assert "Burdur Mehmet Akif Ersoy" in kurulum[0] and "Siirt" in kurulum[0]
     matches = [t for t in texts if "VETERİNER PATOLOJİ İLANI" in t]
-    assert any("Burdur Mehmet Akif Ersoy" in t and "Dr. Öğr. Üyesi" in t for t in matches)  # RG, birleşik hücre
+    assert any("Burdur Mehmet Akif Ersoy" in t and "Dr. Öğretim Üyesi" in t for t in matches)  # RG, birleşik hücre
     assert any("Siirt" in t for t in matches)  # memurlar.net, OCR
     assert not any("Kütahya" in t for t in texts)  # tıbbi patoloji + muafiyet: bildirim yok
     state = json.loads((tmp / "durum.json").read_text(encoding="utf-8"))

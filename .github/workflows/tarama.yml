@@ -16,12 +16,13 @@ on:
           - ilk-kurulum
           - kuru-deneme
           - analiz
+          - ornek-bildirim
       gun:
         description: "Resmî Gazete'de geriye kaç gün bakılsın (boş: ayardaki değer)"
         required: false
         default: ""
       adres:
-        description: "analiz için: incelenecek ilan adres(ler)i, boşlukla ayrılmış"
+        description: "analiz / ornek-bildirim için: ilan adres(ler)i, boşlukla ayrılmış (ornek-bildirim'de boş: son bulunan 3 ilan)"
         required: false
         default: ""
 
@@ -74,6 +75,7 @@ jobs:
             ilk-kurulum)   python -m vetpato tara --ilk-kurulum $EK ;;
             kuru-deneme)   VETPATO_STATE=/tmp/kuru-durum.json python -m vetpato tara --kuru --ilk-kurulum $EK ;;
             analiz)        python -m vetpato analiz $ADRES ;;
+            ornek-bildirim) python -m vetpato analiz --ornek-gonder $ADRES ;;
             *)             python -m vetpato tara $EK ;;
           esac
 
