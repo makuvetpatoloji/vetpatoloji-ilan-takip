@@ -43,6 +43,13 @@ EXCL_BEFORE = re.compile(
 )
 MEDICAL_LINE = re.compile(r"\btip\s*fak|\btibbi\b|dis\s*hekimligi\s*fak|eczacilik\s*fak|\btip\s*doktor")
 MYO_CTX = re.compile(r"meslek\s*yuksek\s*okul|\bm\.?\s?y\.?\s?o\b|laboratuvar\s*teknik|\blaborant")
+# MYO program adı ("Patoloji Laboratuvar Teknikleri") tek başına patoloji kadrosu sayılmaz
+PROGRAM_NAME = re.compile(r"patoloji\s*lab\w*\.?\s*(?:tek\w*\.?)?(?:\s*(?:pr\.|program\w*))?")
+# Veteriner dışı lisans şartı (biyoloji mezunu vb.) olan MYO kadroları veteriner patoloğa uygun değildir
+NONVET_DEGREE = re.compile(
+    r"(?:biyoloji|biyolog|kimya|hemsirelik|ebelik|eczacilik|biyoteknoloji|tibbi\s*laboratuvar)[^.;|]{0,40}?"
+    r"(?:lisans|mezun|tamamla)|lisans\w*[^.;|]{0,40}?(?:biyoloji|kimya|hemsirelik|eczacilik|biyoteknoloji)"
+)
 MEDICAL_REQ = re.compile(
     r"tip\s*fakultesi\s*(?:lisans\s*)?mezun|tipta\s*uzman|tibbi\s*patoloji\s*(?:uzman|alaninda)|"
     r"uzman\s*hekim|hekim\s*olmak|tip\s*doktoru|\btip\s*fak"
@@ -295,9 +302,13 @@ def classify(raw_text: str, rows: list[list[str]] | None = None, *, olasi: bool 
         elif sec_f and has_vet(sec_f):
             add(KESIN, f"{sec_raw} › {row_raw}")
 
-    # 2) Metin pencereleri (±3 satır) — tablo satırı bulunduysa onlar daha temiz, pencereye gerek yok
+    # 2) Metin pencereleri (±3 satır) — tablo satırı bulunduysa onlar daha temiz, pencereye gerek yok.
+    #    Program adı ("Patoloji Laboratuvar Teknikleri") komşu satırdaki "veteriner" ile eşleşmesin.
+    prog = [(m.start(), m.end()) for m in PROGRAM_NAME.finditer(clean)]
     used_lines: set[int] = set()
     for s, _e in pato if not hits else []:
+        if any(ps <= s < pe for ps, pe in prog):
+            continue
         line = joined.line_of(s)
         if line in used_lines:
             continue
@@ -314,7 +325,8 @@ def classify(raw_text: str, rows: list[list[str]] | None = None, *, olasi: bool 
     # 3) MYO'larda veteriner şartı yazmayan (ve tıbbi olmayan) patoloji kadroları
     if myo:
         for row_raw, row_f, sec_raw, sec_f in _rows_with_context(rows):
-            if pato_spans(row_f) and MYO_CTX.search(row_f + " " + sec_f) and not MEDICAL_REQ.search(row_f):
+            if (pato_spans(PROGRAM_NAME.sub(" ", row_f)) and MYO_CTX.search(row_f + " " + sec_f)
+                    and not MEDICAL_REQ.search(row_f) and not NONVET_DEGREE.search(row_f)):
                 add(MYO, row_raw if not sec_raw or MYO_CTX.search(row_f) else f"{sec_raw} › {row_raw}")
         myo_lines: set[int] = set()
         for s, _e in pato if not hits else []:
@@ -324,7 +336,9 @@ def classify(raw_text: str, rows: list[list[str]] | None = None, *, olasi: bool 
             ws, we = joined.span_of_lines(line - 3, line + 3)
             win = clean[ws:we]
             ls, le = joined.span_of_lines(line - 1, line + 1)
-            if MYO_CTX.search(win) and not MEDICAL_REQ.search(clean[ls:le]):
+            near = clean[ls:le]
+            if (MYO_CTX.search(win) and pato_spans(PROGRAM_NAME.sub(" ", near))
+                    and not MEDICAL_REQ.search(near) and not NONVET_DEGREE.search(near)):
                 myo_lines.update(range(line - 2, line + 3))
                 add(MYO, " ".join(raw_lines[max(0, line - 2) : line + 3]))
         if hits:
@@ -340,13 +354,13 @@ def classify(raw_text: str, rows: list[list[str]] | None = None, *, olasi: bool 
     for s, _e in pato:
         line = joined.line_of(s)
         ls, le = joined.span_of_lines(line, line)
-        if MEDICAL_LINE.search(clean[ls:le]):
+        if MEDICAL_LINE.search(clean[ls:le]) or not pato_spans(PROGRAM_NAME.sub(" ", clean[ls:le])):
             continue
         if line not in qual_lines:
             qual_lines.append(line)
     row_qual = []
     for row_raw, row_f, _sr, _sf in _rows_with_context(rows):
-        if pato_spans(row_f) and not MEDICAL_LINE.search(row_f):
+        if pato_spans(PROGRAM_NAME.sub(" ", row_f)) and not MEDICAL_LINE.search(row_f):
             row_qual.append(row_raw)
     if not qual_lines and not row_qual:
         return res

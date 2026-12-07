@@ -156,3 +156,34 @@ def test_deadline_and_institution():
     assert institution_name(t) == "Burdur Mehmet Akif Ersoy Üniversitesi"
     assert institution_key(t) == "burdur mehmet akif ersoy universitesi"
     assert institution_key("Burdur Mehmet Akif Ersoy Üniversitesi Öğretim Elemanı Alım İlanı") == "burdur mehmet akif ersoy universitesi"
+
+
+# --- Resmî Gazete Kasım 2026'dan gerçek ilan satırları (kısaltılmış) ---
+
+def test_real_rg_rows_kesin():
+    munzur = [[], ["2026/29", "Pertek Sakine Genç Meslek Yüksekokulu",
+                   "Tıbbı Hizmetler ve Teknikler Bölümü Tıbbı Dokümantasyon ve Sekreterlik Pr.",
+                   "Öğretim Görevlisi (Ders Verecek)", "1", "3",
+                   "Veteriner Fakültesi lisans mezunu olmak, Veteriner Patoloji alanında tezli yüksek lisans yapmış olmak."]]
+    r = classify("Munzur Üniversitesi Rektörlüğünden:", munzur)
+    assert r.level == KESIN and "Öğr. Gör." in r.titles
+    ataturk = [[], ["61", "Veteriner Fakültesi", "Klinik Öncesi Bilimleri", "Veterinerlik Patolojisi", "Profesör", "1",
+                    "Veteriner Fakültesi mezunu olmak. Veterinerlik Patolojisi Bilim alanında Doçent ünvanı almış olmak."]]
+    assert classify("Atatürk Üniversitesi Rektörlüğünden:", ataturk).level == KESIN
+    # MAKÜ ilanı taranmış PDF'ti; OCR çıktısı bozuk ama yakalanmalı
+    maku_ocr = ("Bilimler ve Toksikolojisi Üyesi arı sağlığı konularında çalışmalar yapmış olmak. NN N\n"
+                "Veterinerlik Patolojisi alanında doktora yapmış\n57 | Veteriner Fakültesi Klinik Öncesi Veterinerlik Patolojisi De Öğr.\n"
+                "olmak; deneysel onkoloji modelleri konusunda Bilimler Üyesi")
+    assert classify(maku_ocr).level == KESIN
+
+
+def test_real_rg_biology_lab_programs_are_not_myo():
+    rows = [[],
+            ["Tıbbi Hizmetler ve Teknikler Bölümü Patoloji Laboratuvar Teknikleri Programı", "Dr. Öğr. Üyesi", "1",
+             "Lisans ve yüksek lisans eğitimini biyoloji bölümünde tamamlamış olup, doktora çalışmasını kanser hücreleri üzerine yapmış olmak."],
+            ["Öğr. Gör.", "Sağlık Hizmetleri Meslek Yüksekokulu", "Patoloji Laboratuvar Teknikleri", "1",
+             "- Biyoloji alanında tezli yüksek lisans mezunu olmak, - Geçirimli ve taramalı elektron mikroskobu deneyimi."],
+            ["3.", "Şuhut Sağlık Hizmetleri Meslek Yüksekokulu", "Tıbbi Hizmetler ve Teknikler Bölümü", "Patoloji Laboratuvar Teknikleri Pr.",
+             "Öğretim Görevlisi (Ders Vermekle Görevli)", "Biyoloji lisans mezunu olmak. Biyoteknoloji alanında doktora yapmış olmak."]]
+    text = "\n".join(" ".join(r) for r in rows if r) + "\nVeteriner Fakültesi Anatomi Arş. Gör."
+    assert classify(text, rows).level is None
