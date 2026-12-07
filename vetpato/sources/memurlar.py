@@ -11,7 +11,7 @@ import re
 from datetime import date
 from functools import partial
 
-from ..extract import Doc, bytes_to_doc, decode_html, html_to_doc, merge_docs
+from ..extract import Doc, decode_html, html_to_doc, merge_docs, bytes_to_doc
 from ..matcher import looks_academic
 from ..net import FetchError
 from ..text import fold_line
@@ -109,15 +109,31 @@ class Memurlar:
         main = html_to_doc(html, clean_nav=True)
         docs = [main]
         unread = 0
+        published = None
+        m = _GIRIS.search(fold_line(main.text))
+        if m:
+            try:
+                published = date(int(m.group(3)), _AYLAR.index(m.group(2)) + 1, int(m.group(1)))
+            except ValueError:
+                published = None
+        covered = self._rg_covered(main.text, published)
+        if imgs and covered:
+            # Aynı kurumun aynı günkü ilanı Resmî Gazete'den zaten okundu; resimleri yeniden OCR'lamaya gerek yok
+            doc = merge_docs(docs, kind="memurlar")
+            doc.skipped = "Resmî Gazete'den okundu"
+            doc.published = published.isoformat() if published else None
+            return doc
         if imgs:
             if ctx.ocr.available():
+                blobs = []
                 for u in imgs[:40]:
                     try:
-                        fi = ctx.http.get(u)
-                        docs.append(bytes_to_doc(fi.data, u, ctx.ocr))
+                        blobs.append(ctx.http.get(u).data)
                     except FetchError as e:
                         ctx.log.warning("memurlar görseli indirilemedi: %s", e)
                         unread += 1
+                for txt in ctx.ocr.many(blobs):
+                    docs.append(Doc(text=txt, kind="image", ocr_images=1, unreadable=len(txt.strip()) < 20))
             else:
                 unread = len(imgs)
         for u in attachments[:4]:
@@ -128,11 +144,19 @@ class Memurlar:
                 ctx.log.warning("memurlar eki indirilemedi: %s", e)
         doc = merge_docs(docs, kind="memurlar")
         doc.unreadable = bool(imgs) and unread >= len(imgs)
-        m = _GIRIS.search(fold_line(main.text))
-        if m:
-            try:
-                doc.published = date(int(m.group(3)), _AYLAR.index(m.group(2)) + 1, int(m.group(1))).isoformat()
-            except ValueError:
-                pass
+        doc.published = published.isoformat() if published else None
         doc.note = f"{len(imgs)} görsel" if imgs else ""
         return doc
+
+    def _rg_covered(self, text: str, published: date | None) -> bool:
+        """Bu kurumun bu tarihli ilanı Resmî Gazete katmanında okundu mu?"""
+        from ..matcher import institution_key
+
+        if not published:
+            return False
+        rg_state = self.ctx.state.source("resmigazete")
+        if rg_state.get("ardisik_hata"):
+            return False
+        key = institution_key(text[:3000])
+        iz = self.ctx.state.data.get("kurum_izi_gun", {}).get("rg", {}).get(key or "", [])
+        return any(abs((date.fromisoformat(d) - published).days) <= 1 for d in iz)

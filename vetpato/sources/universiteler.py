@@ -44,7 +44,10 @@ LISTING = re.compile(
     r"\bilanlar\w*|akademik\s*(?:personel\s*)?(?:alim\s*)?ilan|personel\s*ilan|kadro\s*ilan|"
     r"personel\s*daire|\bpdb\b|is\s*ilan"
 )
-LISTING_NOT = re.compile(r"ihale|satis|kiralama|ogrenci|erasmus|staj|burs|kayit|mezun|basin|haber\b")
+LISTING_NOT = re.compile(
+    r"ihale|satis|kiralama|ogrenci|erasmus|staj|burs|kayit|mezun|basin|haber\b|edevlet|e-devlet|login|giris|"
+    r"\bauth\b|oturum|basvuru\s*sistemi|redirect"
+)
 ATTACH = re.compile(r"\.(?:pdf|docx|jpe?g|png)(?:\?|$)", re.I)
 
 _local = threading.local()

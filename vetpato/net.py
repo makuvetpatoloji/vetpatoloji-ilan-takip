@@ -3,7 +3,9 @@
 from __future__ import annotations
 
 import logging
+import threading
 import time
+from concurrent.futures import ThreadPoolExecutor
 from dataclasses import dataclass
 from urllib.parse import urlparse
 
@@ -47,6 +49,8 @@ class Http:
         self._host_fail: dict[str, int] = {}
         self.breaker_threshold = 4  # bir site bu çalıştırmada art arda bu kadar yanıt vermezse atlanır
         self.requests_made = 0
+        self._cache: dict[str, Fetched] = {}
+        self._tl = threading.local()
 
     def _wait(self, host: str) -> None:
         last = self._last.get(host, 0.0)
@@ -55,9 +59,33 @@ class Http:
             time.sleep(self.delay - gap)
         self._last[host] = time.monotonic()
 
+    def prefetch(self, urls: list[str], workers: int = 3) -> None:
+        """Belgeleri paralel indirip önbelleğe alır (yalnızca indirme; ayrıştırma sırayla yapılır)."""
+        todo = [u for u in dict.fromkeys(urls) if u not in self._cache]
+        if not todo:
+            return
+
+        def one(u: str) -> None:
+            h = getattr(self._tl, "http", None)
+            if h is None:
+                h = Http(delay=0, timeout=self.timeout, retries=self.retries, max_bytes=self.max_bytes)
+                self._tl.http = h
+            try:
+                f = h.get(u)
+            except Exception:  # noqa: BLE001  (hata, asıl get() çağrısında yeniden denenip raporlanır)
+                return
+            if f is not None:
+                self._cache[u] = f
+
+        with ThreadPoolExecutor(max_workers=workers) as ex:
+            list(ex.map(one, todo))
+
     def get(self, url: str, *, allow_404: bool = False, allow_redirects: bool = True,
             insecure_fallback: bool = False, retries: int | None = None, timeout: float | None = None) -> Fetched | None:
         """URL'yi indirir. 404 (allow_404=True ise) None döner; diğer hatalarda FetchError."""
+        cached = self._cache.pop(url, None)
+        if cached is not None:
+            return cached
         host = urlparse(url).netloc
         if self._host_fail.get(host, 0) >= self.breaker_threshold:
             raise FetchError(f"{host} bu çalıştırmada art arda yanıt vermedi, atlandı — {url}")

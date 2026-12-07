@@ -10,7 +10,7 @@ durum_dosyasi = "data/durum.json"
 # ANA KAYNAK: devlet ve vakıf üniversitelerinin bütün akademik ilanları burada yayımlanır.
 etkin = true
 her_taramada_geriye_gun = 3        # her saat bugün + önceki 2 gün yeniden kontrol edilir
-ilk_kurulumda_geriye_gun = 14      # ilk çalıştırmada geriye dönük taranacak gün
+ilk_kurulumda_geriye_gun = 30      # ilk çalıştırmada geriye dönük taranacak gün
 
 [memurlar]
 # YEDEK KAYNAK: memurlar.net akademik ilanlar (tablolar resim olduğu için OCR ile okunur)

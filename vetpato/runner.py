@@ -123,7 +123,7 @@ class Runner:
             st.inc("ocr_gorsel", doc.ocr_images)
 
         if doc.skipped:
-            st.mark_seen(c.key, "kapsam-disi", c.source, now)
+            st.mark_seen(c.key, "rg-kapsadi" if "Gazete" in doc.skipped else "kapsam-disi", c.source, now)
             return
 
         head = fold_line(doc.text[:6000])
@@ -134,6 +134,11 @@ class Runner:
             st.data.setdefault("kurum_izi", {}).setdefault("rg" if is_rg else ("mem" if is_mem else "site"), {})[ikey] = now.date().isoformat()
         if is_rg and academic and not c.meta.get("dizin"):
             st.inc("rg_akademik")
+            if ikey and c.published:
+                days = st.data.setdefault("kurum_izi_gun", {}).setdefault("rg", {}).setdefault(ikey, [])
+                if c.published not in days:
+                    days.append(c.published)
+                    del days[:-10]
             gun = c.meta.get("gun")
             if gun:
                 gd = st.data["rg"]["gun_durumu"].setdefault(gun, {})
@@ -164,9 +169,10 @@ class Runner:
         duplicate_of = None
         if prev and prev.get("kaynak") != c.source and SEVIYE_SIRASI.get(prev.get("seviye"), 0) >= SEVIYE_SIRASI[res.level]:
             duplicate_of = prev.get("kaynak")
-        msg = match_message(key=c.key, source=c.source, url=c.url, result=res, institution=inst, published=published,
-                            deadline=deadline, deadline_estimated=est, duplicate_of=duplicate_of, title=c.title)
         still_open = deadline is None or deadline >= now.date()
+        msg = match_message(key=c.key, source=c.source, url=c.url, result=res, institution=inst, published=published,
+                            deadline=deadline, deadline_estimated=est, duplicate_of=duplicate_of, title=c.title,
+                            expired=not still_open and not est)
         if self.first:
             self.found.append({"seviye": SEVIYE_ADI[res.level], "kurum": inst or c.title or "?",
                                "tarih": published.strftime("%d.%m.%Y") if published else "?", "url": c.url})
@@ -281,10 +287,13 @@ class Runner:
                 self.notifier.queue(source_recovered(name=src.display, since=rec.get("hata_baslangic")))
             new = [c for c in cands if not st.is_seen(c.key)]
             done = 0
-            for c in new:
+            for i, c in enumerate(new):
                 if self.ctx.out_of_time():
                     log.warning("Süre doldu: %s için %d belge bir sonraki çalıştırmaya kaldı.", src.display, len(new) - done)
                     break
+                if src.name == "resmigazete" and i % 30 == 0:
+                    # Sonraki 30 belgeyi paralel indir (ayrıştırma sırayla yapılır)
+                    self.http.prefetch([x.url for x in new[i : i + 30] if not x.meta.get("dizin")])
                 self.process(src, c)
                 done += 1
                 if done % 25 == 0:

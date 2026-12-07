@@ -354,7 +354,8 @@ def classify(raw_text: str, rows: list[list[str]] | None = None, *, olasi: bool 
     for s, _e in pato:
         line = joined.line_of(s)
         ls, le = joined.span_of_lines(line, line)
-        if MEDICAL_LINE.search(clean[ls:le]) or not pato_spans(PROGRAM_NAME.sub(" ", clean[ls:le])):
+        ws, we = joined.span_of_lines(line - 2, line + 2)  # yakınında tıp fakültesi/tıbbi geçiyorsa insan patolojisi
+        if MEDICAL_LINE.search(clean[ws:we]) or not pato_spans(PROGRAM_NAME.sub(" ", clean[ls:le])):
             continue
         if line not in qual_lines:
             qual_lines.append(line)

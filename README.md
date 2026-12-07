@@ -47,7 +47,7 @@ geçen *"tıpta, diş hekimliğinde, veteriner hekimlikte ve eczacılıkta uzman
 3. **Dene:** **Actions** sekmesi → soldan **"Veteriner patoloji ilan taraması"** → **Run workflow** →
    işlem: `test-bildirim` → **Run workflow**. Bir dakika içinde Telegram'a "✅ Test bildirimi" gelmeli.
 
-Kurulum bu kadar. Sistem her saat kendiliğinden çalışır. İlk tarama son 14 günü tarar ve
+Kurulum bu kadar. Sistem her saat kendiliğinden çalışır. İlk tarama son 30 günü tarar ve
 "🎉 kuruldu" özetini gönderir. Token eklenmeden önce oluşan mesajlar bekletilir, token eklenince gelir.
 
 ## İsteğe bağlı ek güvenceler

@@ -62,10 +62,12 @@ NOTES = {
 
 def match_message(*, key: str, source: str, url: str, result: Result, institution: str | None,
                   published: date | None, deadline: date | None, deadline_estimated: bool,
-                  duplicate_of: str | None = None, title: str = "") -> Message:
+                  duplicate_of: str | None = None, title: str = "", expired: bool = False) -> Message:
     head = HEADS.get(result.level or OLASI, HEADS[OLASI])
     if duplicate_of:
         head = f"🔁 Teyit ({source}): {head[2:].strip()}"
+    elif expired:
+        head = f"📦 Süresi dolmuş: {head[2:].strip()}"
     inst = institution or title or ""
     ph = [f"<b>{esc(head)}</b>"]
     pt = [head]
@@ -94,8 +96,9 @@ def match_message(*, key: str, source: str, url: str, result: Result, institutio
     pt.append(url)
     h, t = _fit(ph, pt)
     title_line = f"{head} — {inst}" if inst else head
+    quiet = bool(duplicate_of) or expired
     return Message(id=f"m:{key}", kind="teyit" if duplicate_of else "eslesme", title=title_line[:180], html=h, text=t,
-                   url=url, priority="low" if duplicate_of else "high", silent=bool(duplicate_of))
+                   url=url, priority="low" if quiet else "high", silent=quiet)
 
 
 def unreadable_message(*, key: str, source: str, url: str, title: str, reason: str) -> Message:

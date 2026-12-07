@@ -187,3 +187,17 @@ def test_real_rg_biology_lab_programs_are_not_myo():
              "Öğretim Görevlisi (Ders Vermekle Görevli)", "Biyoloji lisans mezunu olmak. Biyoteknoloji alanında doktora yapmış olmak."]]
     text = "\n".join(" ".join(r) for r in rows if r) + "\nVeteriner Fakültesi Anatomi Arş. Gör."
     assert classify(text, rows).level is None
+
+
+def test_real_rg_cukurova_medical_soft_tissue_is_not_olasi():
+    text = "\n".join([
+        "Çukurova Üniversitesi Rektörlüğünden:",
+        "1 Ceyhan Veteriner Fakültesi Klinik Bilimler Veterinerlik Doğum ve Jinekolojisi Profesör 1 1",
+        "Veterinerlik Doğum ve Jinekolojisi alanında doçent ünvanını almış olmak.",
+        *[f"{i} Mühendislik Fakültesi İnşaat Mühendisliği Doçent 1 1" for i in range(2, 11)],
+        "11 Tıp Fakültesi Cerrahi Tıp Bilimleri Tıbbi Patoloji Profesör 1 1",
+        "Tıbbi patoloji alanında doçent ünvanı almış olmak,",
+        "Kemik ve yumuşak doku patolojisi alanında deneyim sahibi olmak.",
+        "12 Tıp Fakültesi Dahili Tıp Bilimleri Acil Tıp Profesör 1 1",
+    ])
+    assert classify(text).level is None

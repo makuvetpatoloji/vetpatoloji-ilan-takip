@@ -28,7 +28,7 @@ class Config:
     rg_enabled: bool = True
     rg_base: str = "https://www.resmigazete.gov.tr"
     rg_lookback_days: int = 3
-    first_run_days: int = 14
+    first_run_days: int = 30
     # memurlar.net
     memurlar_enabled: bool = True
     memurlar_base: str = "https://ilan.memurlar.net"

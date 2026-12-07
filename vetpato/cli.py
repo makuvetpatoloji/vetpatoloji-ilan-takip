@@ -52,7 +52,7 @@ def main(argv: list[str] | None = None) -> int:
 
     logging.basicConfig(level=logging.DEBUG if getattr(args, "ayrintili", False) else logging.INFO,
                         format="%(asctime)s %(levelname)s %(message)s", datefmt="%H:%M:%S")
-    logging.getLogger("urllib3").setLevel(logging.WARNING)
+    logging.getLogger("urllib3").setLevel(logging.CRITICAL)
     logging.getLogger("pdfminer").setLevel(logging.ERROR)
     if args.komut == "hata-bildir":
         return _hata_bildir(args.url)

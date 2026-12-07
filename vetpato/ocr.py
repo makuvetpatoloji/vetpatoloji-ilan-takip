@@ -80,10 +80,29 @@ class Ocr:
         with tempfile.TemporaryDirectory() as td:
             path = os.path.join(td, "sayfa.png")
             img.save(path)
+            env = dict(os.environ, OMP_THREAD_LIMIT="1")  # paralel çalıştırmada çekirdekleri paylaş
             proc = subprocess.run(
                 ["tesseract", path, "stdout", "-l", self.langs, "--psm", "6"],
                 capture_output=True,
                 timeout=240,
+                env=env,
             )
         self.images_done += 1
         return proc.stdout.decode("utf-8", "replace")
+
+    def many(self, images: list, workers: int = 4) -> list[str]:
+        """Birden çok resmi paralel okur (tesseract ayrı süreçlerde çalışır)."""
+        from concurrent.futures import ThreadPoolExecutor
+
+        if not images:
+            return []
+
+        def one(img):
+            try:
+                return self.image_to_text(img)
+            except Exception as e:  # noqa: BLE001
+                log.warning("OCR hatası: %s", e)
+                return ""
+
+        with ThreadPoolExecutor(max_workers=workers) as ex:
+            return list(ex.map(one, images))

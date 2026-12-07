@@ -85,33 +85,39 @@ def pdf_to_doc(data: bytes, ocr=None, want_tables: Callable[[str], bool] | None 
     ocr_images = 0
     scanned = 0
     pages = 0
+    to_ocr: list[tuple[int, object]] = []
     try:
         import pypdfium2 as pdfium
 
         pdf = pdfium.PdfDocument(data)
         try:
             pages = len(pdf)
+            use_ocr = None  # OCR gerekirse ilk taranmış sayfada denetlenir (gereksiz kurulum olmasın)
             for i in range(min(pages, max_pages)):
                 page = pdf[i]
                 try:
                     tp = page.get_textpage()
                     t = tp.get_text_range() or ""
                     tp.close()
-                    if len(t.strip()) < 120:
-                        if _big_image(page, pdfium):  # taranmış sayfa / resim olarak konmuş tablo
-                            scanned += 1
-                            if ocr is not None and ocr.available():
-                                try:
-                                    img = page.render(scale=250 / 72).to_pil()
-                                    t = (t + "\n" + ocr.image_to_text(img)).strip()
-                                    ocr_images += 1
-                                except Exception as e:  # noqa: BLE001
-                                    log.warning("PDF sayfası OCR yapılamadı: %s", e)
+                    if len(t.strip()) < 120 and _big_image(page, pdfium):  # taranmış sayfa / resimli tablo
+                        scanned += 1
+                        if use_ocr is None:
+                            use_ocr = ocr is not None and ocr.available()
+                        if use_ocr:
+                            try:
+                                to_ocr.append((i, page.render(scale=220 / 72).to_pil()))
+                            except Exception as e:  # noqa: BLE001
+                                log.warning("PDF sayfası görüntüye çevrilemedi: %s", e)
                 finally:
                     page.close()
                 texts.append(t.replace("\r\n", "\n").replace("\r", "\n"))
         finally:
             pdf.close()
+        if to_ocr:
+            for (i, _img), txt in zip(to_ocr, ocr.many([img for _i, img in to_ocr])):
+                if txt.strip():
+                    texts[i] = (texts[i] + "\n" + txt).strip()
+                    ocr_images += 1
     except Exception as e:  # noqa: BLE001
         log.warning("pdfium okuyamadı (%s); pdfplumber deneniyor.", e)
         texts = _pdfplumber_text(data, max_pages)
