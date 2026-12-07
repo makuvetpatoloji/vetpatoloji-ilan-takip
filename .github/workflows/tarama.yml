@@ -1,0 +1,88 @@
+name: Veteriner patoloji ilan taraması
+
+on:
+  schedule:
+    # Her saat başını 7 geçe (UTC). Resmî Gazete gece 00:00'da (TR) çıkar; 00:07'deki tarama yakalar.
+    - cron: "7 * * * *"
+  workflow_dispatch:
+    inputs:
+      islem:
+        description: "Ne yapılsın?"
+        type: choice
+        default: tara
+        options:
+          - tara
+          - test-bildirim
+          - ilk-kurulum
+          - kuru-deneme
+      gun:
+        description: "Resmî Gazete'de geriye kaç gün bakılsın (boş: ayardaki değer)"
+        required: false
+        default: ""
+
+permissions:
+  contents: write
+
+concurrency:
+  group: tarama
+  cancel-in-progress: false
+
+jobs:
+  tara:
+    runs-on: ubuntu-latest
+    timeout-minutes: 50
+    env:
+      PYTHONUNBUFFERED: "1"
+      TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+      TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+      NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
+      EMAIL_TO: ${{ secrets.EMAIL_TO }}
+      SMTP_USER: ${{ secrets.SMTP_USER }}
+      SMTP_PASS: ${{ secrets.SMTP_PASS }}
+      SMTP_HOST: ${{ secrets.SMTP_HOST }}
+      SMTP_PORT: ${{ secrets.SMTP_PORT }}
+      HEALTHCHECK_URL: ${{ secrets.HEALTHCHECK_URL }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: Kütüphaneleri kur
+        run: pip install -q -r requirements.txt
+
+      - name: Çalıştır
+        id: calistir
+        env:
+          ISLEM: ${{ inputs.islem || 'tara' }}
+          GUN: ${{ inputs.gun }}
+        run: |
+          case "$GUN" in ''|*[!0-9]*) GUN="" ;; esac
+          EK=""
+          if [ -n "$GUN" ]; then EK="--gun $GUN"; fi
+          case "$ISLEM" in
+            test-bildirim) python -m vetpato test-bildirim ;;
+            ilk-kurulum)   python -m vetpato tara --ilk-kurulum $EK ;;
+            kuru-deneme)   VETPATO_STATE=/tmp/kuru-durum.json python -m vetpato tara --kuru --ilk-kurulum $EK ;;
+            *)             python -m vetpato tara $EK ;;
+          esac
+
+      - name: Hata olursa haber ver
+        if: failure() && steps.calistir.outcome == 'failure'
+        run: python -m vetpato hata-bildir --url "${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}" || true
+
+      - name: Durumu kaydet
+        if: always() && inputs.islem != 'kuru-deneme'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/
+          if git diff --cached --quiet; then echo "Durum değişmedi."; exit 0; fi
+          git commit -q -m "Durum: $(date -u +'%Y-%m-%d %H:%M') UTC [skip ci]"
+          for i in 1 2 3; do
+            git pull -q --rebase origin main && git push -q && exit 0
+            sleep 5
+          done
+          echo "Durum kaydedilemedi" && exit 1

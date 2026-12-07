@@ -1,0 +1,157 @@
+"""Komut satırı.
+
+  python -m vetpato tara                 # normal saatlik tarama
+  python -m vetpato tara --ilk-kurulum   # geriye dönük tarama + kurulum özeti
+  python -m vetpato tara --kuru          # bildirim göndermeden dene (ekrana yazar)
+  python -m vetpato test-bildirim        # kanalları dene
+  python -m vetpato analiz DOSYA_VEYA_URL  # tek bir ilanı incele
+  python -m vetpato durum                # kaynak sağlığı ve son bildirimler
+  python -m vetpato telegram-kimlik      # bota yazan sohbetlerin kimliklerini göster
+"""
+
+from __future__ import annotations
+
+import argparse
+import json
+import logging
+import os
+import sys
+
+from . import config as config_mod
+from .extract import bytes_to_doc
+from .matcher import classify, estimate_deadline, institution_name
+from .messages import test_message
+from .net import Http
+from .notify import Notifier
+from .ocr import Ocr
+from .runner import Runner, now_local
+from .state import State
+from .text import fold_line
+
+
+def main(argv: list[str] | None = None) -> int:
+    if hasattr(sys.stdout, "reconfigure"):
+        sys.stdout.reconfigure(encoding="utf-8")
+        sys.stderr.reconfigure(encoding="utf-8")
+    p = argparse.ArgumentParser(prog="vetpato", description="Veteriner patoloji akademik ilan takibi")
+    sub = p.add_subparsers(dest="komut", required=True)
+    t = sub.add_parser("tara", help="kaynakları tara ve bildir")
+    t.add_argument("--ilk-kurulum", action="store_true", help="kurulum taraması gibi geriye dönük tara")
+    t.add_argument("--gun", type=int, default=None, help="Resmî Gazete'de geriye kaç gün bakılacak")
+    t.add_argument("--kuru", action="store_true", help="bildirim gönderme, ekrana yaz")
+    t.add_argument("--sadece", default="", help="virgülle kaynaklar: resmigazete,memurlar,universiteler")
+    t.add_argument("--ayrintili", action="store_true")
+    sub.add_parser("test-bildirim", help="bütün kanallara deneme mesajı gönder")
+    a = sub.add_parser("analiz", help="tek bir dosyayı/URL'yi incele")
+    a.add_argument("kaynak")
+    sub.add_parser("durum", help="sağlık durumunu göster")
+    sub.add_parser("telegram-kimlik", help="bota yazan sohbetlerin kimlikleri")
+    hb = sub.add_parser("hata-bildir", help="(GitHub Actions) çalıştırma hata verince haber ver")
+    hb.add_argument("--url", default="")
+    args = p.parse_args(argv)
+
+    logging.basicConfig(level=logging.DEBUG if getattr(args, "ayrintili", False) else logging.INFO,
+                        format="%(asctime)s %(levelname)s %(message)s", datefmt="%H:%M:%S")
+    logging.getLogger("urllib3").setLevel(logging.WARNING)
+    logging.getLogger("pdfminer").setLevel(logging.ERROR)
+    if args.komut == "hata-bildir":
+        return _hata_bildir(args.url)
+    cfg = config_mod.load()
+
+    if args.komut == "tara":
+        if args.gun:
+            cfg.first_run_days = args.gun
+            if not args.ilk_kurulum:
+                cfg.rg_lookback_days = args.gun
+        only = {x.strip() for x in args.sadece.split(",") if x.strip()} or None
+        return Runner(cfg, dry_run=args.kuru, force_first=args.ilk_kurulum, only=only).run()
+
+    if args.komut == "test-bildirim":
+        state = State(cfg.state_path)
+        n = Notifier(state)
+        ch = n.channels()
+        if not ch:
+            print("Hiçbir bildirim kanalı tanımlı değil (TELEGRAM_BOT_TOKEN, NTFY_TOPIC veya e-posta ayarları).")
+            return 1
+        if "telegram" in ch and not n.telegram_chats():
+            print("Telegram sohbeti bulunamadı: Telegram'da botuna bir mesaj yaz (ör. 'merhaba') ve tekrar dene.")
+        ok = n.send(test_message())
+        state.save()
+        print(("Gönderildi: " if ok else "GÖNDERİLEMEDİ: ") + ", ".join(ch))
+        return 0 if ok else 1
+
+    if args.komut == "analiz":
+        src = args.kaynak
+        if os.path.exists(src):
+            data = open(src, "rb").read()
+            url = src
+        else:
+            f = Http().get(src)
+            data, url = f.data, src
+        doc = bytes_to_doc(data, url, Ocr(enabled=cfg.ocr_enabled))
+        res = classify(doc.text, doc.rows, olasi=cfg.notify_olasi, myo=cfg.notify_myo)
+        dl, est = estimate_deadline(fold_line(doc.text), now_local(cfg).date())
+        print(json.dumps({
+            "tur": doc.kind, "sayfa": doc.pages, "tablo_satiri": len([r for r in doc.rows if r]),
+            "ocr_gorsel": doc.ocr_images, "okunamadi": doc.unreadable,
+            "kurum": institution_name(doc.text), "seviye": res.level,
+            "unvanlar": res.titles, "son_basvuru_bugun_yayimlandiysa": str(dl) + (" (tahmini)" if est else ""),
+            "eslesmeler": [{"seviye": h.level, "metin": h.snippet} for h in res.hits],
+        }, ensure_ascii=False, indent=2))
+        return 0
+
+    if args.komut == "durum":
+        state = State(cfg.state_path)
+        d = state.data
+        print(json.dumps({
+            "kuruldu": d.get("kuruldu"), "kaynaklar": d.get("kaynak"),
+            "bekleyen_bildirim": len(d.get("giden_kutusu", [])),
+            "son_bildirilenler": d.get("bildirilen", [])[-10:],
+            "rg_son_gunler": dict(sorted(d["rg"]["gun_durumu"].items())[-7:]),
+            "universite_siteleri": d["sayfa"].get("son_ozet"),
+            "incelenen_belge": len(d.get("goruldu", {})),
+        }, ensure_ascii=False, indent=2))
+        return 0
+
+    if args.komut == "telegram-kimlik":
+        n = Notifier(State(cfg.state_path))
+        if not n.tg_token:
+            print("TELEGRAM_BOT_TOKEN tanımlı değil.")
+            return 1
+        ids = n.discover_chats()
+        print("Bulunan sohbet kimlikleri:", ", ".join(ids) if ids else "yok — önce bota Telegram'dan mesaj yaz.")
+        return 0
+    return 1
+
+
+def _hata_bildir(run_url: str) -> int:
+    """Ayar dosyası bozuk olsa bile çalışır; aynı uyarıyı 6 saatte bir en fazla bir kez gönderir."""
+    from datetime import datetime, timedelta
+
+    from .messages import Message, esc
+
+    try:
+        cfg = config_mod.load()
+        state = State(cfg.state_path)
+    except Exception as e:  # noqa: BLE001
+        print("Ayarlar okunamadı:", e)
+        state = State(os.environ.get("VETPATO_STATE", "data/durum.json"))
+    last = state.data.get("son_hata_bildirimi")
+    now = datetime.now()
+    if last and now - datetime.fromisoformat(last) < timedelta(hours=6):
+        print("Son 6 saatte zaten hata bildirimi gönderildi.")
+        return 0
+    head = "⚠️ Tarama çalıştırması hata verdi"
+    body = ("Saatlik tarama hata ile bitti. Sistem bir sonraki saatte yeniden deneyecek; sorun sürerse "
+            "6 saatte bir hatırlatılacak.")
+    html = f"<b>{head}</b>\n{esc(body)}" + (f'\n🔗 <a href="{esc(run_url)}">Çalıştırma kaydını aç</a>' if run_url else "")
+    msg = Message(id=f"h:{now.isoformat(timespec='minutes')}", kind="uyari", title=head, html=html,
+                  text=f"{head}\n{body}\n{run_url}", url=run_url or None, priority="high")
+    ok = Notifier(state).send(msg)
+    state.data["son_hata_bildirimi"] = now.isoformat(timespec="minutes")
+    try:
+        state.save()
+    except OSError:
+        pass
+    print("Hata bildirimi", "gönderildi" if ok else "GÖNDERİLEMEDİ")
+    return 0

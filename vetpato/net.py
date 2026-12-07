@@ -1,0 +1,126 @@
+"""Nazik ve dayanıklı HTTP istemcisi (yeniden deneme, zaman aşımı, boyut sınırı)."""
+
+from __future__ import annotations
+
+import logging
+import time
+from dataclasses import dataclass
+from urllib.parse import urlparse
+
+import requests
+
+log = logging.getLogger(__name__)
+
+UA = (
+    "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) "
+    "Chrome/126.0 Safari/537.36 VetPatolojiIlanTakip/1.0"
+)
+
+
+class FetchError(Exception):
+    """Ağ hatası, HTTP 4xx/5xx vb."""
+
+
+@dataclass
+class Fetched:
+    url: str
+    status: int
+    data: bytes
+    content_type: str
+
+
+class Http:
+    def __init__(self, delay: float = 0.6, timeout: float = 40.0, retries: int = 3, max_bytes: int = 60_000_000):
+        self.delay = delay
+        self.timeout = timeout
+        self.retries = retries
+        self.max_bytes = max_bytes
+        self.session = requests.Session()
+        self.session.headers.update(
+            {
+                "User-Agent": UA,
+                "Accept": "text/html,application/xhtml+xml,application/pdf;q=0.9,*/*;q=0.8",
+                "Accept-Language": "tr-TR,tr;q=0.9,en;q=0.5",
+            }
+        )
+        self._last: dict[str, float] = {}
+        self.requests_made = 0
+
+    def _wait(self, host: str) -> None:
+        last = self._last.get(host, 0.0)
+        gap = time.monotonic() - last
+        if gap < self.delay:
+            time.sleep(self.delay - gap)
+        self._last[host] = time.monotonic()
+
+    def get(self, url: str, *, allow_404: bool = False, allow_redirects: bool = True,
+            insecure_fallback: bool = False, retries: int | None = None, timeout: float | None = None) -> Fetched | None:
+        """URL'yi indirir. 404 (allow_404=True ise) None döner; diğer hatalarda FetchError."""
+        host = urlparse(url).netloc
+        tries = self.retries if retries is None else retries
+        verify = True
+        err: Exception | None = None
+        for attempt in range(tries):
+            self._wait(host)
+            try:
+                resp = self.session.get(url, timeout=timeout or self.timeout, allow_redirects=allow_redirects,
+                                        stream=True, verify=verify)
+                self.requests_made += 1
+                status = resp.status_code
+                if status == 404 and allow_404:
+                    resp.close()
+                    return None
+                if allow_redirects is False and 300 <= status < 400:
+                    resp.close()
+                    return Fetched(url, status, b"", resp.headers.get("Content-Type", ""))
+                if status == 429 or status >= 500:
+                    resp.close()
+                    raise FetchError(f"HTTP {status}")
+                if status >= 400:
+                    resp.close()
+                    raise _Permanent(f"HTTP {status}")
+                chunks = []
+                size = 0
+                for chunk in resp.iter_content(65536):
+                    chunks.append(chunk)
+                    size += len(chunk)
+                    if size > self.max_bytes:
+                        resp.close()
+                        raise _Permanent(f"dosya çok büyük (> {self.max_bytes // 1_000_000} MB)")
+                return Fetched(resp.url, status, b"".join(chunks), resp.headers.get("Content-Type", ""))
+            except _Permanent as e:
+                raise FetchError(f"{e} — {url}") from None
+            except requests.exceptions.SSLError as e:
+                err = e
+                if insecure_fallback and verify:
+                    # Bazı üniversite sitelerinin sertifika zinciri eksik; yalnızca herkese açık
+                    # duyuru sayfalarını okumak için doğrulamasız tekrar denenir.
+                    log.warning("SSL sertifikası doğrulanamadı, doğrulamasız deneniyor: %s", url)
+                    verify = False
+                    import urllib3
+
+                    urllib3.disable_warnings(urllib3.exceptions.InsecureRequestWarning)
+                    continue
+                raise FetchError(f"SSL sertifika hatası — {url}") from None
+            except (requests.exceptions.RequestException, FetchError) as e:
+                err = e
+            if attempt < tries - 1:
+                pause = min(30.0, 2.0 * (3**attempt))
+                log.info("İstek başarısız (%s), %.0f sn sonra yeniden: %s", err, pause, url)
+                time.sleep(pause)
+        raise FetchError(f"{_short(err)} — {url}")
+
+
+class _Permanent(Exception):
+    pass
+
+
+def _short(e: Exception | None) -> str:
+    s = str(e) if e else "bilinmeyen hata"
+    if "Max retries exceeded" in s or "NameResolutionError" in s or "ConnectTimeout" in s:
+        if "timed out" in s or "Timeout" in s:
+            return "zaman aşımı"
+        if "NameResolution" in s or "getaddrinfo" in s:
+            return "alan adı çözülemedi"
+        return "bağlantı kurulamadı"
+    return s[:200]

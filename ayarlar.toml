@@ -1,0 +1,399 @@
+# Veteriner Patoloji İlan Takibi — ayarlar
+# Değiştirdikten sonra GitHub'a kaydetmen yeterli; bir sonraki saatlik taramada geçerli olur.
+
+[genel]
+saat_dilimi_utc_farki = 3          # Türkiye
+istekler_arasi_bekleme_sn = 0.6    # aynı siteye art arda isteklerde nezaket beklemesi
+durum_dosyasi = "data/durum.json"
+
+[resmi_gazete]
+# ANA KAYNAK: devlet ve vakıf üniversitelerinin bütün akademik ilanları burada yayımlanır.
+etkin = true
+her_taramada_geriye_gun = 3        # her saat bugün + önceki 2 gün yeniden kontrol edilir
+ilk_kurulumda_geriye_gun = 14      # ilk çalıştırmada geriye dönük taranacak gün
+
+[memurlar]
+# YEDEK KAYNAK: memurlar.net akademik ilanlar (tablolar resim olduğu için OCR ile okunur)
+etkin = true
+kategoriler = ["akademik-ilanlar-devlet", "akademik-ilanlar-vakif"]
+ocr = true
+ilk_kurulumda_incelenecek_ilan = 15
+
+[universite_siteleri]
+# EK KAYNAK: aşağıdaki üniversitelerin siteleri. İlan sayfaları (Akademik İlanlar,
+# Personel Daire Başkanlığı vb.) ana sayfadaki menülerden otomatik bulunur.
+etkin = true
+kac_saatte_bir = 1
+
+[eslesme]
+olasi_eslesmeleri_bildir = true          # aynı belgede ama ayrı yerlerde geçen veteriner + patoloji
+myo_patoloji_kadrolarini_bildir = true   # MYO'da "veteriner" yazmayan ama tıbbi olmayan patoloji kadroları
+
+[bildirim]
+kac_hatada_uyar = 3          # bir kaynak art arda bu kadar okunamazsa uyarı gelir
+uyari_tekrar_saat = 12       # arıza sürerse uyarı kaç saatte bir tekrarlansın
+gunluk_ozet_saati = 9        # her sabah "sistem çalışıyor" özeti (kapatmak için -1)
+gunluk_ozet_sessiz = true    # özet sessiz bildirim olarak gelsin
+
+# ---------------------------------------------------------------------------
+# Üniversiteler: veteriner fakültesi olan 30 üniversite + "Laborant ve Veteriner
+# Sağlık" MYO programı olan 41 üniversite (toplam 71 devlet üniversitesi).
+# İstersen ekleyebilirsin:  [[universite]]  ad = "..."  url = "https://..."
+# Bir ilan sayfasını elle eklemek için: ilan_sayfalari = ["https://..."]
+# ---------------------------------------------------------------------------
+
+[[universite]]
+ad = "Ankara Üniversitesi"
+url = "https://www.ankara.edu.tr/"
+tur = "Veteriner Fakültesi"
+
+[[universite]]
+ad = "İstanbul Üniversitesi-Cerrahpaşa"
+url = "https://www.iuc.edu.tr/"
+tur = "Veteriner Fakültesi"
+
+[[universite]]
+ad = "Bursa Uludağ Üniversitesi"
+url = "https://www.uludag.edu.tr/"
+tur = "Veteriner Fakültesi + MYO"
+
+[[universite]]
+ad = "Ondokuz Mayıs Üniversitesi"
+url = "https://www.omu.edu.tr/"
+tur = "Veteriner Fakültesi"
+
+[[universite]]
+ad = "Aydın Adnan Menderes Üniversitesi"
+url = "https://www.adu.edu.tr/"
+tur = "Veteriner Fakültesi + MYO"
+
+[[universite]]
+ad = "Selçuk Üniversitesi"
+url = "https://www.selcuk.edu.tr/"
+tur = "Veteriner Fakültesi + MYO"
+
+[[universite]]
+ad = "Balıkesir Üniversitesi"
+url = "https://www.balikesir.edu.tr/"
+tur = "Veteriner Fakültesi + MYO"
+
+[[universite]]
+ad = "Dokuz Eylül Üniversitesi"
+url = "https://www.deu.edu.tr/"
+tur = "Veteriner Fakültesi + MYO"
+
+[[universite]]
+ad = "Erciyes Üniversitesi"
+url = "https://www.erciyes.edu.tr/"
+tur = "Veteriner Fakültesi"
+ilan_sayfalari = ["https://personeldb.erciyes.edu.tr/"]
+
+[[universite]]
+ad = "Burdur Mehmet Akif Ersoy Üniversitesi"
+url = "https://www.mehmetakif.edu.tr/"
+tur = "Veteriner Fakültesi + MYO"
+
+[[universite]]
+ad = "Tekirdağ Namık Kemal Üniversitesi"
+url = "https://www.nku.edu.tr/"
+tur = "Veteriner Fakültesi"
+
+[[universite]]
+ad = "Muğla Sıtkı Koçman Üniversitesi"
+url = "https://www.mu.edu.tr/"
+tur = "Milas Veteriner Fakültesi"
+
+[[universite]]
+ad = "Çukurova Üniversitesi"
+url = "https://www.cu.edu.tr/"
+tur = "Ceyhan Veteriner Fakültesi"
+
+[[universite]]
+ad = "Afyon Kocatepe Üniversitesi"
+url = "https://www.aku.edu.tr/"
+tur = "Veteriner Fakültesi + MYO"
+
+[[universite]]
+ad = "Kırıkkale Üniversitesi"
+url = "https://www.kku.edu.tr/"
+tur = "Veteriner Fakültesi + MYO"
+
+[[universite]]
+ad = "Atatürk Üniversitesi"
+url = "https://www.atauni.edu.tr/"
+tur = "Veteriner Fakültesi + MYO"
+
+[[universite]]
+ad = "Aksaray Üniversitesi"
+url = "https://www.aksaray.edu.tr/"
+tur = "Veteriner Fakültesi + MYO"
+
+[[universite]]
+ad = "Fırat Üniversitesi"
+url = "https://www.firat.edu.tr/"
+tur = "Veteriner Fakültesi + MYO"
+
+[[universite]]
+ad = "Sivas Cumhuriyet Üniversitesi"
+url = "https://www.cumhuriyet.edu.tr/"
+tur = "Veteriner Fakültesi + MYO"
+
+[[universite]]
+ad = "Necmettin Erbakan Üniversitesi"
+url = "https://www.erbakan.edu.tr/"
+tur = "Ereğli Veteriner Fakültesi"
+
+[[universite]]
+ad = "Kastamonu Üniversitesi"
+url = "https://www.kastamonu.edu.tr/"
+tur = "Veteriner Fakültesi + MYO"
+
+[[universite]]
+ad = "Hatay Mustafa Kemal Üniversitesi"
+url = "https://www.mku.edu.tr/"
+tur = "Veteriner Fakültesi + MYO"
+
+[[universite]]
+ad = "Yozgat Bozok Üniversitesi"
+url = "https://www.bozok.edu.tr/"
+tur = "Veteriner Fakültesi + MYO"
+
+[[universite]]
+ad = "Dicle Üniversitesi"
+url = "https://www.dicle.edu.tr/"
+tur = "Veteriner Fakültesi"
+
+[[universite]]
+ad = "Kafkas Üniversitesi"
+url = "https://www.kafkas.edu.tr/"
+tur = "Veteriner Fakültesi + MYO"
+
+[[universite]]
+ad = "Van Yüzüncü Yıl Üniversitesi"
+url = "https://www.yyu.edu.tr/"
+tur = "Veteriner Fakültesi + MYO"
+
+[[universite]]
+ad = "Harran Üniversitesi"
+url = "https://www.harran.edu.tr/"
+tur = "Veteriner Fakültesi + MYO"
+
+[[universite]]
+ad = "Bingöl Üniversitesi"
+url = "https://www.bingol.edu.tr/"
+tur = "Veteriner Fakültesi + MYO"
+
+[[universite]]
+ad = "Siirt Üniversitesi"
+url = "https://www.siirt.edu.tr/"
+tur = "Veteriner Fakültesi"
+
+[[universite]]
+ad = "Hitit Üniversitesi"
+url = "https://www.hitit.edu.tr/"
+tur = "Veteriner Fakültesi (kuruluş) + MYO"
+
+[[universite]]
+ad = "Ankara Yıldırım Beyazıt Üniversitesi"
+url = "https://aybu.edu.tr/"
+tur = "MYO (Laborant ve Veteriner Sağlık)"
+
+[[universite]]
+ad = "Mersin Üniversitesi"
+url = "https://www.mersin.edu.tr/"
+tur = "MYO (Laborant ve Veteriner Sağlık)"
+
+[[universite]]
+ad = "Ege Üniversitesi"
+url = "https://www.ege.edu.tr/"
+tur = "MYO (Laborant ve Veteriner Sağlık)"
+
+[[universite]]
+ad = "İzmir Bakırçay Üniversitesi"
+url = "https://www.bakircay.edu.tr/"
+tur = "MYO (Laborant ve Veteriner Sağlık)"
+
+[[universite]]
+ad = "Kayseri Üniversitesi"
+url = "https://www.kayseri.edu.tr/"
+tur = "MYO (Laborant ve Veteriner Sağlık)"
+
+[[universite]]
+ad = "Sakarya Uygulamalı Bilimler Üniversitesi"
+url = "https://www.subu.edu.tr/"
+tur = "MYO (Laborant ve Veteriner Sağlık)"
+
+[[universite]]
+ad = "Osmaniye Korkut Ata Üniversitesi"
+url = "https://www.osmaniye.edu.tr/"
+tur = "MYO (Laborant ve Veteriner Sağlık)"
+
+[[universite]]
+ad = "Bolu Abant İzzet Baysal Üniversitesi"
+url = "https://www.ibu.edu.tr/"
+tur = "MYO (Laborant ve Veteriner Sağlık)"
+
+[[universite]]
+ad = "Karadeniz Teknik Üniversitesi"
+url = "https://www.ktu.edu.tr/"
+tur = "MYO (Laborant ve Veteriner Sağlık)"
+
+[[universite]]
+ad = "Çanakkale Onsekiz Mart Üniversitesi"
+url = "https://www.comu.edu.tr/"
+tur = "MYO (Laborant ve Veteriner Sağlık)"
+
+[[universite]]
+ad = "Pamukkale Üniversitesi"
+url = "https://www.pau.edu.tr/"
+tur = "MYO (Laborant ve Veteriner Sağlık)"
+
+[[universite]]
+ad = "Trakya Üniversitesi"
+url = "https://www.trakya.edu.tr/"
+tur = "MYO (Laborant ve Veteriner Sağlık)"
+
+[[universite]]
+ad = "Düzce Üniversitesi"
+url = "https://www.duzce.edu.tr/"
+tur = "MYO (Laborant ve Veteriner Sağlık)"
+
+[[universite]]
+ad = "Isparta Uygulamalı Bilimler Üniversitesi"
+url = "https://www.isparta.edu.tr/"
+tur = "MYO (Laborant ve Veteriner Sağlık)"
+
+[[universite]]
+ad = "Batman Üniversitesi"
+url = "https://www.batman.edu.tr/"
+tur = "MYO (Laborant ve Veteriner Sağlık)"
+
+[[universite]]
+ad = "Zonguldak Bülent Ecevit Üniversitesi"
+url = "https://www.beun.edu.tr/"
+tur = "MYO (Laborant ve Veteriner Sağlık)"
+
+[[universite]]
+ad = "Niğde Ömer Halisdemir Üniversitesi"
+url = "https://www.ohu.edu.tr/"
+tur = "MYO (Laborant ve Veteriner Sağlık)"
+
+[[universite]]
+ad = "Ordu Üniversitesi"
+url = "https://www.odu.edu.tr/"
+tur = "MYO (Laborant ve Veteriner Sağlık)"
+
+[[universite]]
+ad = "Malatya Turgut Özal Üniversitesi"
+url = "https://www.ozal.edu.tr/"
+tur = "MYO (Laborant ve Veteriner Sağlık)"
+
+[[universite]]
+ad = "Uşak Üniversitesi"
+url = "https://www.usak.edu.tr/"
+tur = "MYO (Laborant ve Veteriner Sağlık)"
+
+[[universite]]
+ad = "Amasya Üniversitesi"
+url = "https://www.amasya.edu.tr/"
+tur = "MYO (Laborant ve Veteriner Sağlık)"
+
+[[universite]]
+ad = "Nevşehir Hacı Bektaş Veli Üniversitesi"
+url = "https://www.nevsehir.edu.tr/"
+tur = "MYO (Laborant ve Veteriner Sağlık)"
+
+[[universite]]
+ad = "Gaziantep Üniversitesi"
+url = "https://www.gantep.edu.tr/"
+tur = "MYO (Laborant ve Veteriner Sağlık)"
+
+[[universite]]
+ad = "Bandırma Onyedi Eylül Üniversitesi"
+url = "https://www.bandirma.edu.tr/"
+tur = "MYO (Laborant ve Veteriner Sağlık)"
+
+[[universite]]
+ad = "Kahramanmaraş İstiklal Üniversitesi"
+url = "https://www.istiklal.edu.tr/"
+tur = "MYO (Laborant ve Veteriner Sağlık)"
+
+[[universite]]
+ad = "Adıyaman Üniversitesi"
+url = "https://www.adiyaman.edu.tr/"
+tur = "MYO (Laborant ve Veteriner Sağlık)"
+
+[[universite]]
+ad = "Giresun Üniversitesi"
+url = "https://www.giresun.edu.tr/"
+tur = "MYO (Laborant ve Veteriner Sağlık)"
+
+[[universite]]
+ad = "Çankırı Karatekin Üniversitesi"
+url = "https://www.karatekin.edu.tr/"
+tur = "MYO (Laborant ve Veteriner Sağlık)"
+
+[[universite]]
+ad = "Kırşehir Ahi Evran Üniversitesi"
+url = "https://www.ahievran.edu.tr/"
+tur = "MYO (Laborant ve Veteriner Sağlık)"
+
+[[universite]]
+ad = "Tokat Gaziosmanpaşa Üniversitesi"
+url = "https://www.gop.edu.tr/"
+tur = "MYO (Laborant ve Veteriner Sağlık)"
+
+[[universite]]
+ad = "Gümüşhane Üniversitesi"
+url = "https://www.gumushane.edu.tr/"
+tur = "MYO (Laborant ve Veteriner Sağlık)"
+
+[[universite]]
+ad = "Bitlis Eren Üniversitesi"
+url = "https://www.beu.edu.tr/"
+tur = "MYO (Laborant ve Veteriner Sağlık)"
+
+[[universite]]
+ad = "Bayburt Üniversitesi"
+url = "https://www.bayburt.edu.tr/"
+tur = "MYO (Laborant ve Veteriner Sağlık)"
+
+[[universite]]
+ad = "Munzur Üniversitesi"
+url = "https://www.munzur.edu.tr/"
+tur = "MYO (Laborant ve Veteriner Sağlık)"
+
+[[universite]]
+ad = "Erzincan Binali Yıldırım Üniversitesi"
+url = "https://www.ebyu.edu.tr/"
+tur = "MYO (Laborant ve Veteriner Sağlık)"
+
+[[universite]]
+ad = "Iğdır Üniversitesi"
+url = "https://www.igdir.edu.tr/"
+tur = "MYO (Laborant ve Veteriner Sağlık)"
+
+[[universite]]
+ad = "Ardahan Üniversitesi"
+url = "https://www.ardahan.edu.tr/"
+tur = "MYO (Laborant ve Veteriner Sağlık)"
+
+[[universite]]
+ad = "Muş Alparslan Üniversitesi"
+url = "https://www.alparslan.edu.tr/"
+tur = "MYO (Laborant ve Veteriner Sağlık)"
+
+[[universite]]
+ad = "Ağrı İbrahim Çeçen Üniversitesi"
+url = "https://www.agri.edu.tr/"
+tur = "MYO (Laborant ve Veteriner Sağlık)"
+
+[[universite]]
+ad = "Şırnak Üniversitesi"
+url = "https://www.sirnak.edu.tr/"
+tur = "MYO (Laborant ve Veteriner Sağlık)"
+
+[[universite]]
+ad = "Hakkari Üniversitesi"
+url = "https://www.hakkari.edu.tr/"
+tur = "MYO (Laborant ve Veteriner Sağlık)"
