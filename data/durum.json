@@ -1,0 +1,5985 @@
+{
+ "bildirilen": [
+  {
+   "anahtar": "rg:20261110-4-8",
+   "kaynak": "Resmî Gazete",
+   "kurum": "munzur universitesi",
+   "seviye": "kesin",
+   "t": "2026-12-07T15:05"
+  },
+  {
+   "anahtar": "rg:20261116-4-5",
+   "kaynak": "Resmî Gazete",
+   "kurum": "ataturk universitesi",
+   "seviye": "kesin",
+   "t": "2026-12-07T15:05"
+  },
+  {
+   "anahtar": "rg:20261118-4-12",
+   "kaynak": "Resmî Gazete",
+   "kurum": "burdur mehmet akif ersoy universitesi",
+   "seviye": "kesin",
+   "t": "2026-12-07T15:05"
+  }
+ ],
+ "giden_kutusu": [
+  {
+   "created": "2026-12-07T12:20",
+   "html": "<b>🎉 Veteriner patoloji ilan takibi kuruldu ve çalışıyor</b>\nResmî Gazete'nin son 30 günü tarandı: 396 ilan belgesi (185 akademik ilan) incelendi.\nmemurlar.net: 26 ilan incelendi.\nToplam 114 farklı kurumun akademik ilanı okundu.\nÜniversite siteleri: 67/71 siteye erişildi; mevcut duyurular temel alındı, bundan sonra yeni çıkanlar izlenecek.\nSon 30 günde bulunan veteriner patoloji ilanları (3):\n• [kesin] Munzur Üniversitesi — 10.11.2026 — https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/11/20261110-4-8.pdf\n• [kesin] Atatürk Üniversitesi — 16.11.2026 — https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/11/20261116-4-5.pdf\n• [kesin] Burdur Mehmet Akif Ersoy Üniversitesi — 18.11.2026 — https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/11/20261118-4-12.pdf\nBundan sonra her saat taranacak; ilan çıkınca anında mesaj gelecek. Her sabah kısa bir 'sistem çalışıyor' özeti gelecek.",
+   "id": "kurulum",
+   "kind": "kurulum",
+   "priority": "normal",
+   "silent": false,
+   "text": "🎉 Veteriner patoloji ilan takibi kuruldu ve çalışıyor\nResmî Gazete'nin son 30 günü tarandı: 396 ilan belgesi (185 akademik ilan) incelendi.\nmemurlar.net: 26 ilan incelendi.\nToplam 114 farklı kurumun akademik ilanı okundu.\nÜniversite siteleri: 67/71 siteye erişildi; mevcut duyurular temel alındı, bundan sonra yeni çıkanlar izlenecek.\nSon 30 günde bulunan veteriner patoloji ilanları (3):\n• [kesin] Munzur Üniversitesi — 10.11.2026 — https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/11/20261110-4-8.pdf\n• [kesin] Atatürk Üniversitesi — 16.11.2026 — https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/11/20261116-4-5.pdf\n• [kesin] Burdur Mehmet Akif Ersoy Üniversitesi — 18.11.2026 — https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/11/20261118-4-12.pdf\nBundan sonra her saat taranacak; ilan çıkınca anında mesaj gelecek. Her sabah kısa bir 'sistem çalışıyor' özeti gelecek.",
+   "title": "🎉 Veteriner patoloji ilan takibi kuruldu ve çalışıyor",
+   "url": null
+  }
+ ],
+ "goruldu": {
+  "mem:87102": {
+   "k": "memurlar.net (vakıf)",
+   "s": "rg-kapsadi",
+   "t": "2026-12-07T15:05"
+  },
+  "mem:87104": {
+   "k": "memurlar.net (vakıf)",
+   "s": "rg-kapsadi",
+   "t": "2026-12-07T15:05"
+  },
+  "mem:87105": {
+   "k": "memurlar.net (vakıf)",
+   "s": "yok",
+   "t": "2026-12-07T15:05"
+  },
+  "mem:87110": {
+   "k": "memurlar.net (vakıf)",
+   "s": "rg-kapsadi",
+   "t": "2026-12-07T15:05"
+  },
+  "mem:87113": {
+   "k": "memurlar.net (vakıf)",
+   "s": "rg-kapsadi",
+   "t": "2026-12-07T15:05"
+  },
+  "mem:87144": {
+   "k": "memurlar.net (devlet)",
+   "s": "rg-kapsadi",
+   "t": "2026-12-07T15:05"
+  },
+  "mem:87145": {
+   "k": "memurlar.net (devlet)",
+   "s": "rg-kapsadi",
+   "t": "2026-12-07T15:05"
+  },
+  "mem:87146": {
+   "k": "memurlar.net (devlet)",
+   "s": "rg-kapsadi",
+   "t": "2026-12-07T15:05"
+  },
+  "mem:87151": {
+   "k": "memurlar.net (vakıf)",
+   "s": "rg-kapsadi",
+   "t": "2026-12-07T15:05"
+  },
+  "mem:87152": {
+   "k": "memurlar.net (vakıf)",
+   "s": "rg-kapsadi",
+   "t": "2026-12-07T15:05"
+  },
+  "mem:87153": {
+   "k": "memurlar.net (vakıf)",
+   "s": "rg-kapsadi",
+   "t": "2026-12-07T15:05"
+  },
+  "mem:87154": {
+   "k": "memurlar.net (devlet)",
+   "s": "rg-kapsadi",
+   "t": "2026-12-07T15:05"
+  },
+  "mem:87155": {
+   "k": "memurlar.net (devlet)",
+   "s": "rg-kapsadi",
+   "t": "2026-12-07T15:05"
+  },
+  "mem:87156": {
+   "k": "memurlar.net (devlet)",
+   "s": "rg-kapsadi",
+   "t": "2026-12-07T15:05"
+  },
+  "mem:87157": {
+   "k": "memurlar.net (devlet)",
+   "s": "rg-kapsadi",
+   "t": "2026-12-07T15:05"
+  },
+  "mem:87160": {
+   "k": "memurlar.net (vakıf)",
+   "s": "rg-kapsadi",
+   "t": "2026-12-07T15:05"
+  },
+  "mem:87161": {
+   "k": "memurlar.net (vakıf)",
+   "s": "rg-kapsadi",
+   "t": "2026-12-07T15:05"
+  },
+  "mem:87163": {
+   "k": "memurlar.net (vakıf)",
+   "s": "rg-kapsadi",
+   "t": "2026-12-07T15:05"
+  },
+  "mem:87164": {
+   "k": "memurlar.net (devlet)",
+   "s": "rg-kapsadi",
+   "t": "2026-12-07T15:05"
+  },
+  "mem:87165": {
+   "k": "memurlar.net (devlet)",
+   "s": "rg-kapsadi",
+   "t": "2026-12-07T15:05"
+  },
+  "mem:87166": {
+   "k": "memurlar.net (devlet)",
+   "s": "rg-kapsadi",
+   "t": "2026-12-07T15:05"
+  },
+  "mem:87167": {
+   "k": "memurlar.net (devlet)",
+   "s": "rg-kapsadi",
+   "t": "2026-12-07T15:05"
+  },
+  "mem:87177": {
+   "k": "memurlar.net (devlet)",
+   "s": "rg-kapsadi",
+   "t": "2026-12-07T15:05"
+  },
+  "mem:87178": {
+   "k": "memurlar.net (devlet)",
+   "s": "rg-kapsadi",
+   "t": "2026-12-07T15:05"
+  },
+  "mem:87179": {
+   "k": "memurlar.net (devlet)",
+   "s": "rg-kapsadi",
+   "t": "2026-12-07T15:05"
+  },
+  "mem:87180": {
+   "k": "memurlar.net (devlet)",
+   "s": "rg-kapsadi",
+   "t": "2026-12-07T15:05"
+  },
+  "rg:20261108-4#metin": {
+   "k": "Resmî Gazete",
+   "s": "yok",
+   "t": "2026-12-07T15:05"
+  },
+  "rg:20261108-4-1": {
+   "k": "Resmî Gazete",
+   "s": "kapsam-disi",
+   "t": "2026-12-07T15:05"
+  },
+  "rg:20261108-4-2": {
+   "k": "Resmî Gazete",
+   "s": "kapsam-disi",
+   "t": "2026-12-07T15:05"
+  },
+  "rg:20261108-4-3": {
+   "k": "Resmî Gazete",
+   "s": "kapsam-disi",
+   "t": "2026-12-07T15:05"
+  },
+  "rg:20261108-4-4": {
+   "k": "Resmî Gazete",
+   "s": "kapsam-disi",
+   "t": "2026-12-07T15:05"
+  },
+  "rg:20261108-4-5": {
+   "k": "Resmî Gazete",
+   "s": "kapsam-disi",
+   "t": "2026-12-07T15:05"
+  },
+  "rg:20261108-4-6": {
+   "k": "Resmî Gazete",
+   "s": "kapsam-disi",
+   "t": "2026-12-07T15:05"
+  },
+  "rg:20261108-4-7": {
+   "k": "Resmî Gazete",
+   "s": "kapsam-disi",
+   "t": "2026-12-07T15:05"
+  },
+  "rg:20261108-4-8": {
+   "k": "Resmî Gazete",
+   "s": "kapsam-disi",
+   "t": "2026-12-07T15:05"
+  },
+  "rg:20261108-4-9": {
+   "k": "Resmî Gazete",
+   "s": "kapsam-disi",
+   "t": "2026-12-07T15:05"
+  },
+  "rg:20261109-4#metin": {
+   "k": "Resmî Gazete",
+   "s": "yok",
+   "t": "2026-12-07T15:05"
+  },
+  "rg:20261109-4-0": {
+   "k": "Resmî Gazete",
+   "s": "kapsam-disi",
+   "t": "2026-12-07T15:05"
+  },
+  "rg:20261109-4-1": {
+   "k": "Resmî Gazete",
+   "s": "kapsam-disi",
+   "t": "2026-12-07T15:05"
+  },
+  "rg:20261109-4-10": {
+   "k": "Resmî Gazete",
+   "s": "yok",
+   "t": "2026-12-07T15:05"
+  },
+  "rg:20261109-4-11": {
+   "k": "Resmî Gazete",
+   "s": "yok",
+   "t": "2026-12-07T15:05"
+  },
+  "rg:20261109-4-12": {
+   "k": "Resmî Gazete",
+   "s": "yok",
+   "t": "2026-12-07T15:05"
+  },
+  "rg:20261109-4-2": {
+   "k": "Resmî Gazete",
+   "s": "kapsam-disi",
+   "t": "2026-12-07T15:05"
+  },
+  "rg:20261109-4-3": {
+   "k": "Resmî Gazete",
+   "s": "yok",
+   "t": "2026-12-07T15:05"
+  },
+  "rg:20261109-4-4": {
+   "k": "Resmî Gazete",
+   "s": "yok",
+   "t": "2026-12-07T15:05"
+  },
+  "rg:20261109-4-5": {
+   "k": "Resmî Gazete",
+   "s": "yok",
+   "t": "2026-12-07T15:05"
+  },
+  "rg:20261109-4-6": {
+   "k": "Resmî Gazete",
+   "s": "yok",
+   "t": "2026-12-07T15:05"
+  },
+  "rg:20261109-4-7": {
+   "k": "Resmî Gazete",
+   "s": "yok",
+   "t": "2026-12-07T15:05"
+  },
+  "rg:20261109-4-8": {
+   "k": "Resmî Gazete",
+   "s": "yok",
+   "t": "2026-12-07T15:05"
+  },
+  "rg:20261109-4-9": {
+   "k": "Resmî Gazete",
+   "s": "yok",
+   "t": "2026-12-07T15:05"
+  },
+  "rg:20261110-4#metin": {
+   "k": "Resmî Gazete",
+   "s": "yok",
+   "t": "2026-12-07T15:05"
+  },
+  "rg:20261110-4-1": {
+   "k": "Resmî Gazete",
+   "s": "yok",
+   "t": "2026-12-07T15:05"
+  },
+  "rg:20261110-4-10": {
+   "k": "Resmî Gazete",
+   "s": "kapsam-disi",
+   "t": "2026-12-07T15:05"
+  },
+  "rg:20261110-4-11": {
+   "k": "Resmî Gazete",
+   "s": "kapsam-disi",
+   "t": "2026-12-07T15:05"
+  },
+  "rg:20261110-4-12": {
+   "k": "Resmî Gazete",
+   "s": "yok",
+   "t": "2026-12-07T15:05"
+  },
+  "rg:20261110-4-13": {
+   "k": "Resmî Gazete",
+   "s": "kapsam-disi",
+   "t": "2026-12-07T15:05"
+  },
+  "rg:20261110-4-14": {
+   "k": "Resmî Gazete",
+   "s": "kapsam-disi",
+   "t": "2026-12-07T15:05"
+  },
+  "rg:20261110-4-15": {
+   "k": "Resmî Gazete",
+   "s": "yok",
+   "t": "2026-12-07T15:05"
+  },
+  "rg:20261110-4-16": {
+   "k": "Resmî Gazete",
+   "s": "yok",
+   "t": "2026-12-07T15:05"
+  },
+  "rg:20261110-4-17": {
+   "k": "Resmî Gazete",
+   "s": "yok",
+   "t": "2026-12-07T15:05"
+  },
+  "rg:20261110-4-18": {
+   "k": "Resmî Gazete",
+   "s": "yok",
+   "t": "2026-12-07T15:05"
+  },
+  "rg:20261110-4-19": {
+   "k": "Resmî Gazete",
+   "s": "yok",
+   "t": "2026-12-07T15:05"
+  },
+  "rg:20261110-4-2": {
+   "k": "Resmî Gazete",
+   "s": "kapsam-disi",
+   "t": "2026-12-07T15:05"
+  },
+  "rg:20261110-4-20": {
+   "k": "Resmî Gazete",
+   "s": "kapsam-disi",
+   "t": "2026-12-07T15:05"
+  },
+  "rg:20261110-4-3": {
+   "k": "Resmî Gazete",
+   "s": "kapsam-disi",
+   "t": "2026-12-07T15:05"
+  },
+  "rg:20261110-4-4": {
+   "k": "Resmî Gazete",
+   "s": "kapsam-disi",
+   "t": "2026-12-07T15:05"
+  },
+  "rg:20261110-4-5": {
+   "k": "Resmî Gazete",
+   "s": "yok",
+   "t": "2026-12-07T15:05"
+  },
+  "rg:20261110-4-6": {
+   "k": "Resmî Gazete",
+   "s": "kapsam-disi",
+   "t": "2026-12-07T15:05"
+  },
+  "rg:20261110-4-7": {
+   "k": "Resmî Gazete",
+   "s": "kapsam-disi",
+   "t": "2026-12-07T15:05"
+  },
+  "rg:20261110-4-8": {
+   "k": "Resmî Gazete",
+   "kurum": "Munzur Üniversitesi",
+   "s": "kesin",
+   "t": "2026-12-07T15:05"
+  },
+  "rg:20261110-4-9": {
+   "k": "Resmî Gazete",
+   "s": "kapsam-disi",
+   "t": "2026-12-07T15:05"
+  },
+  "rg:20261111-4#metin": {
+   "k": "Resmî Gazete",
+   "s": "yok",
+   "t": "2026-12-07T15:05"
+  },
+  "rg:20261111-4-1": {
+   "k": "Resmî Gazete",
+   "s": "kapsam-disi",
+   "t": "2026-12-07T15:05"
+  },
+  "rg:20261111-4-10": {
+   "k": "Resmî Gazete",
+   "s": "kapsam-disi",
+   "t": "2026-12-07T15:05"
+  },
+  "rg:20261111-4-2": {
+   "k": "Resmî Gazete",
+   "s": "kapsam-disi",
+   "t": "2026-12-07T15:05"
+  },
+  "rg:20261111-4-3": {
+   "k": "Resmî Gazete",
+   "s": "kapsam-disi",
+   "t": "2026-12-07T15:05"
+  },
+  "rg:20261111-4-4": {
+   "k": "Resmî Gazete",
+   "s": "kapsam-disi",
+   "t": "2026-12-07T15:05"
+  },
+  "rg:20261111-4-5": {
+   "k": "Resmî Gazete",
+   "s": "kapsam-disi",
+   "t": "2026-12-07T15:05"
+  },
+  "rg:20261111-4-6": {
+   "k": "Resmî Gazete",
+   "s": "yok",
+   "t": "2026-12-07T15:05"
+  },
+  "rg:20261111-4-7": {
+   "k": "Resmî Gazete",
+   "s": "yok",
+   "t": "2026-12-07T15:05"
+  },
+  "rg:20261111-4-8": {
+   "k": "Resmî Gazete",
+   "s": "kapsam-disi",
+   "t": "2026-12-07T15:05"
+  },
+  "rg:20261111-4-9": {
+   "k": "Resmî Gazete",
+   "s": "yok",
+   "t": "2026-12-07T15:05"
+  },
+  "rg:20261112-4#metin": {
+   "k": "Resmî Gazete",
+   "s": "yok",
+   "t": "2026-12-07T15:05"
+  },
+  "rg:20261112-4-1": {
+   "k": "Resmî Gazete",
+   "s": "kapsam-disi",
+   "t": "2026-12-07T15:05"
+  },
+  "rg:20261112-4-10": {
+   "k": "Resmî Gazete",
+   "s": "yok",
+   "t": "2026-12-07T15:05"
+  },
+  "rg:20261112-4-11": {
+   "k": "Resmî Gazete",
+   "s": "yok",
+   "t": "2026-12-07T15:05"
+  },
+  "rg:20261112-4-12": {
+   "k": "Resmî Gazete",
+   "s": "kapsam-disi",
+   "t": "2026-12-07T15:05"
+  },
+  "rg:20261112-4-2": {
+   "k": "Resmî Gazete",
+   "s": "kapsam-disi",
+   "t": "2026-12-07T15:05"
+  },
+  "rg:20261112-4-3": {
+   "k": "Resmî Gazete",
+   "s": "yok",
+   "t": "2026-12-07T15:05"
+  },
+  "rg:20261112-4-4": {
+   "k": "Resmî Gazete",
+   "s": "kapsam-disi",
+   "t": "2026-12-07T15:05"
+  },
+  "rg:20261112-4-5": {
+   "k": "Resmî Gazete",
+   "s": "kapsam-disi",
+   "t": "2026-12-07T15:05"
+  },
+  "rg:20261112-4-6": {
+   "k": "Resmî Gazete",
+   "s": "kapsam-disi",
+   "t": "2026-12-07T15:05"
+  },
+  "rg:20261112-4-7": {
+   "k": "Resmî Gazete",
+   "s": "kapsam-disi",
+   "t": "2026-12-07T15:05"
+  },
+  "rg:20261112-4-8": {
+   "k": "Resmî Gazete",
+   "s": "yok",
+   "t": "2026-12-07T15:05"
+  },
+  "rg:20261112-4-9": {
+   "k": "Resmî Gazete",
+   "s": "yok",
+   "t": "2026-12-07T15:05"
+  },
+  "rg:20261113-4#metin": {
+   "k": "Resmî Gazete",
+   "s": "yok",
+   "t": "2026-12-07T15:05"
+  },
+  "rg:20261113-4-1": {
+   "k": "Resmî Gazete",
+   "s": "kapsam-disi",
+   "t": "2026-12-07T15:05"
+  },
+  "rg:20261113-4-10": {
+   "k": "Resmî Gazete",
+   "s": "kapsam-disi",
+   "t": "2026-12-07T15:05"
+  },
+  "rg:20261113-4-11": {
+   "k": "Resmî Gazete",
+   "s": "kapsam-disi",
+   "t": "2026-12-07T15:05"
+  },
+  "rg:20261113-4-12": {
+   "k": "Resmî Gazete",
+   "s": "kapsam-disi",
+   "t": "2026-12-07T15:05"
+  },
+  "rg:20261113-4-13": {
+   "k": "Resmî Gazete",
+   "s": "yok",
+   "t": "2026-12-07T15:05"
+  },
+  "rg:20261113-4-14": {
+   "k": "Resmî Gazete",
+   "s": "yok",
+   "t": "2026-12-07T15:05"
+  },
+  "rg:20261113-4-15": {
+   "k": "Resmî Gazete",
+   "s": "yok",
+   "t": "2026-12-07T15:05"
+  },
+  "rg:20261113-4-16": {
+   "k": "Resmî Gazete",
+   "s": "yok",
+   "t": "2026-12-07T15:05"
+  },
+  "rg:20261113-4-17": {
+   "k": "Resmî Gazete",
+   "s": "yok",
+   "t": "2026-12-07T15:05"
+  },
+  "rg:20261113-4-18": {
+   "k": "Resmî Gazete",
+   "s": "yok",
+   "t": "2026-12-07T15:05"
+  },
+  "rg:20261113-4-19": {
+   "k": "Resmî Gazete",
+   "s": "kapsam-disi",
+   "t": "2026-12-07T15:05"
+  },
+  "rg:20261113-4-2": {
+   "k": "Resmî Gazete",
+   "s": "yok",
+   "t": "2026-12-07T15:05"
+  },
+  "rg:20261113-4-20": {
+   "k": "Resmî Gazete",
+   "s": "kapsam-disi",
+   "t": "2026-12-07T15:05"
+  },
+  "rg:20261113-4-3": {
+   "k": "Resmî Gazete",
+   "s": "kapsam-disi",
+   "t": "2026-12-07T15:05"
+  },
+  "rg:20261113-4-4": {
+   "k": "Resmî Gazete",
+   "s": "yok",
+   "t": "2026-12-07T15:05"
+  },
+  "rg:20261113-4-5": {
+   "k": "Resmî Gazete",
+   "s": "kapsam-disi",
+   "t": "2026-12-07T15:05"
+  },
+  "rg:20261113-4-6": {
+   "k": "Resmî Gazete",
+   "s": "yok",
+   "t": "2026-12-07T15:05"
+  },
+  "rg:20261113-4-7": {
+   "k": "Resmî Gazete",
+   "s": "kapsam-disi",
+   "t": "2026-12-07T15:05"
+  },
+  "rg:20261113-4-8": {
+   "k": "Resmî Gazete",
+   "s": "yok",
+   "t": "2026-12-07T15:05"
+  },
+  "rg:20261113-4-9": {
+   "k": "Resmî Gazete",
+   "s": "yok",
+   "t": "2026-12-07T15:05"
+  },
+  "rg:20261114-4#metin": {
+   "k": "Resmî Gazete",
+   "s": "yok",
+   "t": "2026-12-07T15:05"
+  },
+  "rg:20261114-4-1": {
+   "k": "Resmî Gazete",
+   "s": "yok",
+   "t": "2026-12-07T15:05"
+  },
+  "rg:20261114-4-10": {
+   "k": "Resmî Gazete",
+   "s": "kapsam-disi",
+   "t": "2026-12-07T15:05"
+  },
+  "rg:20261114-4-11": {
+   "k": "Resmî Gazete",
+   "s": "yok",
+   "t": "2026-12-07T15:05"
+  },
+  "rg:20261114-4-12": {
+   "k": "Resmî Gazete",
+   "s": "yok",
+   "t": "2026-12-07T15:05"
+  },
+  "rg:20261114-4-13": {
+   "k": "Resmî Gazete",
+   "s": "kapsam-disi",
+   "t": "2026-12-07T15:05"
+  },
+  "rg:20261114-4-14": {
+   "k": "Resmî Gazete",
+   "s": "yok",
+   "t": "2026-12-07T15:05"
+  },
+  "rg:20261114-4-15": {
+   "k": "Resmî Gazete",
+   "s": "yok",
+   "t": "2026-12-07T15:05"
+  },
+  "rg:20261114-4-16": {
+   "k": "Resmî Gazete",
+   "s": "kapsam-disi",
+   "t": "2026-12-07T15:05"
+  },
+  "rg:20261114-4-2": {
+   "k": "Resmî Gazete",
+   "s": "yok",
+   "t": "2026-12-07T15:05"
+  },
+  "rg:20261114-4-3": {
+   "k": "Resmî Gazete",
+   "s": "kapsam-disi",
+   "t": "2026-12-07T15:05"
+  },
+  "rg:20261114-4-4": {
+   "k": "Resmî Gazete",
+   "s": "kapsam-disi",
+   "t": "2026-12-07T15:05"
+  },
+  "rg:20261114-4-5": {
+   "k": "Resmî Gazete",
+   "s": "kapsam-disi",
+   "t": "2026-12-07T15:05"
+  },
+  "rg:20261114-4-6": {
+   "k": "Resmî Gazete",
+   "s": "kapsam-disi",
+   "t": "2026-12-07T15:05"
+  },
+  "rg:20261114-4-7": {
+   "k": "Resmî Gazete",
+   "s": "kapsam-disi",
+   "t": "2026-12-07T15:05"
+  },
+  "rg:20261114-4-8": {
+   "k": "Resmî Gazete",
+   "s": "yok",
+   "t": "2026-12-07T15:05"
+  },
+  "rg:20261114-4-9": {
+   "k": "Resmî Gazete",
+   "s": "kapsam-disi",
+   "t": "2026-12-07T15:05"
+  },
+  "rg:20261115-4#metin": {
+   "k": "Resmî Gazete",
+   "s": "yok",
+   "t": "2026-12-07T15:05"
+  },
+  "rg:20261115-4-1": {
+   "k": "Resmî Gazete",
+   "s": "kapsam-disi",
+   "t": "2026-12-07T15:05"
+  },
+  "rg:20261115-4-2": {
+   "k": "Resmî Gazete",
+   "s": "yok",
+   "t": "2026-12-07T15:05"
+  },
+  "rg:20261115-4-3": {
+   "k": "Resmî Gazete",
+   "s": "kapsam-disi",
+   "t": "2026-12-07T15:05"
+  },
+  "rg:20261116-4#metin": {
+   "k": "Resmî Gazete",
+   "s": "yok",
+   "t": "2026-12-07T15:05"
+  },
+  "rg:20261116-4-1": {
+   "k": "Resmî Gazete",
+   "s": "kapsam-disi",
+   "t": "2026-12-07T15:05"
+  },
+  "rg:20261116-4-10": {
+   "k": "Resmî Gazete",
+   "s": "yok",
+   "t": "2026-12-07T15:05"
+  },
+  "rg:20261116-4-11": {
+   "k": "Resmî Gazete",
+   "s": "yok",
+   "t": "2026-12-07T15:05"
+  },
+  "rg:20261116-4-2": {
+   "k": "Resmî Gazete",
+   "s": "kapsam-disi",
+   "t": "2026-12-07T15:05"
+  },
+  "rg:20261116-4-3": {
+   "k": "Resmî Gazete",
+   "s": "yok",
+   "t": "2026-12-07T15:05"
+  },
+  "rg:20261116-4-4": {
+   "k": "Resmî Gazete",
+   "s": "yok",
+   "t": "2026-12-07T15:05"
+  },
+  "rg:20261116-4-5": {
+   "k": "Resmî Gazete",
+   "kurum": "Atatürk Üniversitesi",
+   "s": "kesin",
+   "t": "2026-12-07T15:05"
+  },
+  "rg:20261116-4-6": {
+   "k": "Resmî Gazete",
+   "s": "yok",
+   "t": "2026-12-07T15:05"
+  },
+  "rg:20261116-4-7": {
+   "k": "Resmî Gazete",
+   "s": "yok",
+   "t": "2026-12-07T15:05"
+  },
+  "rg:20261116-4-8": {
+   "k": "Resmî Gazete",
+   "s": "yok",
+   "t": "2026-12-07T15:05"
+  },
+  "rg:20261116-4-9": {
+   "k": "Resmî Gazete",
+   "s": "yok",
+   "t": "2026-12-07T15:05"
+  },
+  "rg:20261117-4#metin": {
+   "k": "Resmî Gazete",
+   "s": "yok",
+   "t": "2026-12-07T15:05"
+  },
+  "rg:20261117-4-1": {
+   "k": "Resmî Gazete",
+   "s": "kapsam-disi",
+   "t": "2026-12-07T15:05"
+  },
+  "rg:20261117-4-10": {
+   "k": "Resmî Gazete",
+   "s": "yok",
+   "t": "2026-12-07T15:05"
+  },
+  "rg:20261117-4-11": {
+   "k": "Resmî Gazete",
+   "s": "yok",
+   "t": "2026-12-07T15:05"
+  },
+  "rg:20261117-4-12": {
+   "k": "Resmî Gazete",
+   "s": "kapsam-disi",
+   "t": "2026-12-07T15:05"
+  },
+  "rg:20261117-4-2": {
+   "k": "Resmî Gazete",
+   "s": "kapsam-disi",
+   "t": "2026-12-07T15:05"
+  },
+  "rg:20261117-4-3": {
+   "k": "Resmî Gazete",
+   "s": "kapsam-disi",
+   "t": "2026-12-07T15:05"
+  },
+  "rg:20261117-4-4": {
+   "k": "Resmî Gazete",
+   "s": "kapsam-disi",
+   "t": "2026-12-07T15:05"
+  },
+  "rg:20261117-4-5": {
+   "k": "Resmî Gazete",
+   "s": "kapsam-disi",
+   "t": "2026-12-07T15:05"
+  },
+  "rg:20261117-4-6": {
+   "k": "Resmî Gazete",
+   "s": "yok",
+   "t": "2026-12-07T15:05"
+  },
+  "rg:20261117-4-7": {
+   "k": "Resmî Gazete",
+   "s": "kapsam-disi",
+   "t": "2026-12-07T15:05"
+  },
+  "rg:20261117-4-8": {
+   "k": "Resmî Gazete",
+   "s": "kapsam-disi",
+   "t": "2026-12-07T15:05"
+  },
+  "rg:20261117-4-9": {
+   "k": "Resmî Gazete",
+   "s": "yok",
+   "t": "2026-12-07T15:05"
+  },
+  "rg:20261118-4#metin": {
+   "k": "Resmî Gazete",
+   "s": "yok",
+   "t": "2026-12-07T15:05"
+  },
+  "rg:20261118-4-1": {
+   "k": "Resmî Gazete",
+   "s": "yok",
+   "t": "2026-12-07T15:05"
+  },
+  "rg:20261118-4-10": {
+   "k": "Resmî Gazete",
+   "s": "yok",
+   "t": "2026-12-07T15:05"
+  },
+  "rg:20261118-4-11": {
+   "k": "Resmî Gazete",
+   "s": "yok",
+   "t": "2026-12-07T15:05"
+  },
+  "rg:20261118-4-12": {
+   "k": "Resmî Gazete",
+   "kurum": "Burdur Mehmet Akif Ersoy Üniversitesi",
+   "s": "kesin",
+   "t": "2026-12-07T15:05"
+  },
+  "rg:20261118-4-2": {
+   "k": "Resmî Gazete",
+   "s": "kapsam-disi",
+   "t": "2026-12-07T15:05"
+  },
+  "rg:20261118-4-3": {
+   "k": "Resmî Gazete",
+   "s": "kapsam-disi",
+   "t": "2026-12-07T15:05"
+  },
+  "rg:20261118-4-4": {
+   "k": "Resmî Gazete",
+   "s": "yok",
+   "t": "2026-12-07T15:05"
+  },
+  "rg:20261118-4-5": {
+   "k": "Resmî Gazete",
+   "s": "yok",
+   "t": "2026-12-07T15:05"
+  },
+  "rg:20261118-4-6": {
+   "k": "Resmî Gazete",
+   "s": "kapsam-disi",
+   "t": "2026-12-07T15:05"
+  },
+  "rg:20261118-4-7": {
+   "k": "Resmî Gazete",
+   "s": "yok",
+   "t": "2026-12-07T15:05"
+  },
+  "rg:20261118-4-8": {
+   "k": "Resmî Gazete",
+   "s": "kapsam-disi",
+   "t": "2026-12-07T15:05"
+  },
+  "rg:20261118-4-9": {
+   "k": "Resmî Gazete",
+   "s": "kapsam-disi",
+   "t": "2026-12-07T15:05"
+  },
+  "rg:20261119-4#metin": {
+   "k": "Resmî Gazete",
+   "s": "yok",
+   "t": "2026-12-07T15:05"
+  },
+  "rg:20261119-4-1": {
+   "k": "Resmî Gazete",
+   "s": "yok",
+   "t": "2026-12-07T15:05"
+  },
+  "rg:20261119-4-10": {
+   "k": "Resmî Gazete",
+   "s": "kapsam-disi",
+   "t": "2026-12-07T15:05"
+  },
+  "rg:20261119-4-11": {
+   "k": "Resmî Gazete",
+   "s": "yok",
+   "t": "2026-12-07T15:05"
+  },
+  "rg:20261119-4-12": {
+   "k": "Resmî Gazete",
+   "s": "yok",
+   "t": "2026-12-07T15:05"
+  },
+  "rg:20261119-4-13": {
+   "k": "Resmî Gazete",
+   "s": "yok",
+   "t": "2026-12-07T15:05"
+  },
+  "rg:20261119-4-14": {
+   "k": "Resmî Gazete",
+   "s": "yok",
+   "t": "2026-12-07T15:05"
+  },
+  "rg:20261119-4-15": {
+   "k": "Resmî Gazete",
+   "s": "kapsam-disi",
+   "t": "2026-12-07T15:05"
+  },
+  "rg:20261119-4-2": {
+   "k": "Resmî Gazete",
+   "s": "kapsam-disi",
+   "t": "2026-12-07T15:05"
+  },
+  "rg:20261119-4-3": {
+   "k": "Resmî Gazete",
+   "s": "kapsam-disi",
+   "t": "2026-12-07T15:05"
+  },
+  "rg:20261119-4-4": {
+   "k": "Resmî Gazete",
+   "s": "yok",
+   "t": "2026-12-07T15:05"
+  },
+  "rg:20261119-4-5": {
+   "k": "Resmî Gazete",
+   "s": "yok",
+   "t": "2026-12-07T15:05"
+  },
+  "rg:20261119-4-6": {
+   "k": "Resmî Gazete",
+   "s": "kapsam-disi",
+   "t": "2026-12-07T15:05"
+  },
+  "rg:20261119-4-7": {
+   "k": "Resmî Gazete",
+   "s": "kapsam-disi",
+   "t": "2026-12-07T15:05"
+  },
+  "rg:20261119-4-8": {
+   "k": "Resmî Gazete",
+   "s": "kapsam-disi",
+   "t": "2026-12-07T15:05"
+  },
+  "rg:20261119-4-9": {
+   "k": "Resmî Gazete",
+   "s": "kapsam-disi",
+   "t": "2026-12-07T15:05"
+  },
+  "rg:20261120-4#metin": {
+   "k": "Resmî Gazete",
+   "s": "yok",
+   "t": "2026-12-07T15:05"
+  },
+  "rg:20261120-4-1": {
+   "k": "Resmî Gazete",
+   "s": "kapsam-disi",
+   "t": "2026-12-07T15:05"
+  },
+  "rg:20261120-4-10": {
+   "k": "Resmî Gazete",
+   "s": "yok",
+   "t": "2026-12-07T15:05"
+  },
+  "rg:20261120-4-11": {
+   "k": "Resmî Gazete",
+   "s": "kapsam-disi",
+   "t": "2026-12-07T15:05"
+  },
+  "rg:20261120-4-12": {
+   "k": "Resmî Gazete",
+   "s": "yok",
+   "t": "2026-12-07T15:05"
+  },
+  "rg:20261120-4-13": {
+   "k": "Resmî Gazete",
+   "s": "yok",
+   "t": "2026-12-07T15:05"
+  },
+  "rg:20261120-4-14": {
+   "k": "Resmî Gazete",
+   "s": "yok",
+   "t": "2026-12-07T15:05"
+  },
+  "rg:20261120-4-15": {
+   "k": "Resmî Gazete",
+   "s": "kapsam-disi",
+   "t": "2026-12-07T15:05"
+  },
+  "rg:20261120-4-16": {
+   "k": "Resmî Gazete",
+   "s": "yok",
+   "t": "2026-12-07T15:05"
+  },
+  "rg:20261120-4-17": {
+   "k": "Resmî Gazete",
+   "s": "yok",
+   "t": "2026-12-07T15:05"
+  },
+  "rg:20261120-4-18": {
+   "k": "Resmî Gazete",
+   "s": "yok",
+   "t": "2026-12-07T15:05"
+  },
+  "rg:20261120-4-19": {
+   "k": "Resmî Gazete",
+   "s": "yok",
+   "t": "2026-12-07T15:05"
+  },
+  "rg:20261120-4-2": {
+   "k": "Resmî Gazete",
+   "s": "kapsam-disi",
+   "t": "2026-12-07T15:05"
+  },
+  "rg:20261120-4-20": {
+   "k": "Resmî Gazete",
+   "s": "kapsam-disi",
+   "t": "2026-12-07T15:05"
+  },
+  "rg:20261120-4-21": {
+   "k": "Resmî Gazete",
+   "s": "kapsam-disi",
+   "t": "2026-12-07T15:05"
+  },
+  "rg:20261120-4-3": {
+   "k": "Resmî Gazete",
+   "s": "kapsam-disi",
+   "t": "2026-12-07T15:05"
+  },
+  "rg:20261120-4-4": {
+   "k": "Resmî Gazete",
+   "s": "kapsam-disi",
+   "t": "2026-12-07T15:05"
+  },
+  "rg:20261120-4-5": {
+   "k": "Resmî Gazete",
+   "s": "yok",
+   "t": "2026-12-07T15:05"
+  },
+  "rg:20261120-4-6": {
+   "k": "Resmî Gazete",
+   "s": "kapsam-disi",
+   "t": "2026-12-07T15:05"
+  },
+  "rg:20261120-4-7": {
+   "k": "Resmî Gazete",
+   "s": "kapsam-disi",
+   "t": "2026-12-07T15:05"
+  },
+  "rg:20261120-4-8": {
+   "k": "Resmî Gazete",
+   "s": "yok",
+   "t": "2026-12-07T15:05"
+  },
+  "rg:20261120-4-9": {
+   "k": "Resmî Gazete",
+   "s": "kapsam-disi",
+   "t": "2026-12-07T15:05"
+  },
+  "rg:20261121-4#metin": {
+   "k": "Resmî Gazete",
+   "s": "yok",
+   "t": "2026-12-07T15:05"
+  },
+  "rg:20261121-4-1": {
+   "k": "Resmî Gazete",
+   "s": "kapsam-disi",
+   "t": "2026-12-07T15:05"
+  },
+  "rg:20261121-4-10": {
+   "k": "Resmî Gazete",
+   "s": "kapsam-disi",
+   "t": "2026-12-07T15:05"
+  },
+  "rg:20261121-4-2": {
+   "k": "Resmî Gazete",
+   "s": "kapsam-disi",
+   "t": "2026-12-07T15:05"
+  },
+  "rg:20261121-4-3": {
+   "k": "Resmî Gazete",
+   "s": "kapsam-disi",
+   "t": "2026-12-07T15:05"
+  },
+  "rg:20261121-4-4": {
+   "k": "Resmî Gazete",
+   "s": "kapsam-disi",
+   "t": "2026-12-07T15:05"
+  },
+  "rg:20261121-4-5": {
+   "k": "Resmî Gazete",
+   "s": "kapsam-disi",
+   "t": "2026-12-07T15:05"
+  },
+  "rg:20261121-4-6": {
+   "k": "Resmî Gazete",
+   "s": "kapsam-disi",
+   "t": "2026-12-07T15:05"
+  },
+  "rg:20261121-4-7": {
+   "k": "Resmî Gazete",
+   "s": "kapsam-disi",
+   "t": "2026-12-07T15:05"
+  },
+  "rg:20261121-4-8": {
+   "k": "Resmî Gazete",
+   "s": "kapsam-disi",
+   "t": "2026-12-07T15:05"
+  },
+  "rg:20261121-4-9": {
+   "k": "Resmî Gazete",
+   "s": "yok",
+   "t": "2026-12-07T15:05"
+  },
+  "rg:20261122-4#metin": {
+   "k": "Resmî Gazete",
+   "s": "yok",
+   "t": "2026-12-07T15:05"
+  },
+  "rg:20261122-4-1": {
+   "k": "Resmî Gazete",
+   "s": "kapsam-disi",
+   "t": "2026-12-07T15:05"
+  },
+  "rg:20261122-4-2": {
+   "k": "Resmî Gazete",
+   "s": "kapsam-disi",
+   "t": "2026-12-07T15:05"
+  },
+  "rg:20261122-4-3": {
+   "k": "Resmî Gazete",
+   "s": "kapsam-disi",
+   "t": "2026-12-07T15:05"
+  },
+  "rg:20261123-4#metin": {
+   "k": "Resmî Gazete",
+   "s": "yok",
+   "t": "2026-12-07T15:05"
+  },
+  "rg:20261123-4-1": {
+   "k": "Resmî Gazete",
+   "s": "kapsam-disi",
+   "t": "2026-12-07T15:05"
+  },
+  "rg:20261123-4-10": {
+   "k": "Resmî Gazete",
+   "s": "yok",
+   "t": "2026-12-07T15:05"
+  },
+  "rg:20261123-4-11": {
+   "k": "Resmî Gazete",
+   "s": "yok",
+   "t": "2026-12-07T15:05"
+  },
+  "rg:20261123-4-12": {
+   "k": "Resmî Gazete",
+   "s": "yok",
+   "t": "2026-12-07T15:05"
+  },
+  "rg:20261123-4-13": {
+   "k": "Resmî Gazete",
+   "s": "yok",
+   "t": "2026-12-07T15:05"
+  },
+  "rg:20261123-4-14": {
+   "k": "Resmî Gazete",
+   "s": "yok",
+   "t": "2026-12-07T15:05"
+  },
+  "rg:20261123-4-2": {
+   "k": "Resmî Gazete",
+   "s": "kapsam-disi",
+   "t": "2026-12-07T15:05"
+  },
+  "rg:20261123-4-3": {
+   "k": "Resmî Gazete",
+   "s": "kapsam-disi",
+   "t": "2026-12-07T15:05"
+  },
+  "rg:20261123-4-4": {
+   "k": "Resmî Gazete",
+   "s": "yok",
+   "t": "2026-12-07T15:05"
+  },
+  "rg:20261123-4-5": {
+   "k": "Resmî Gazete",
+   "s": "kapsam-disi",
+   "t": "2026-12-07T15:05"
+  },
+  "rg:20261123-4-6": {
+   "k": "Resmî Gazete",
+   "s": "yok",
+   "t": "2026-12-07T15:05"
+  },
+  "rg:20261123-4-7": {
+   "k": "Resmî Gazete",
+   "s": "yok",
+   "t": "2026-12-07T15:05"
+  },
+  "rg:20261123-4-8": {
+   "k": "Resmî Gazete",
+   "s": "kapsam-disi",
+   "t": "2026-12-07T15:05"
+  },
+  "rg:20261123-4-9": {
+   "k": "Resmî Gazete",
+   "s": "yok",
+   "t": "2026-12-07T15:05"
+  },
+  "rg:20261124-4#metin": {
+   "k": "Resmî Gazete",
+   "s": "yok",
+   "t": "2026-12-07T15:05"
+  },
+  "rg:20261124-4-1": {
+   "k": "Resmî Gazete",
+   "s": "kapsam-disi",
+   "t": "2026-12-07T15:05"
+  },
+  "rg:20261124-4-10": {
+   "k": "Resmî Gazete",
+   "s": "kapsam-disi",
+   "t": "2026-12-07T15:05"
+  },
+  "rg:20261124-4-2": {
+   "k": "Resmî Gazete",
+   "s": "kapsam-disi",
+   "t": "2026-12-07T15:05"
+  },
+  "rg:20261124-4-3": {
+   "k": "Resmî Gazete",
+   "s": "kapsam-disi",
+   "t": "2026-12-07T15:05"
+  },
+  "rg:20261124-4-4": {
+   "k": "Resmî Gazete",
+   "s": "kapsam-disi",
+   "t": "2026-12-07T15:05"
+  },
+  "rg:20261124-4-5": {
+   "k": "Resmî Gazete",
+   "s": "yok",
+   "t": "2026-12-07T15:05"
+  },
+  "rg:20261124-4-6": {
+   "k": "Resmî Gazete",
+   "s": "yok",
+   "t": "2026-12-07T15:05"
+  },
+  "rg:20261124-4-7": {
+   "k": "Resmî Gazete",
+   "s": "yok",
+   "t": "2026-12-07T15:05"
+  },
+  "rg:20261124-4-8": {
+   "k": "Resmî Gazete",
+   "s": "yok",
+   "t": "2026-12-07T15:05"
+  },
+  "rg:20261124-4-9": {
+   "k": "Resmî Gazete",
+   "s": "yok",
+   "t": "2026-12-07T15:05"
+  },
+  "rg:20261125-4#metin": {
+   "k": "Resmî Gazete",
+   "s": "yok",
+   "t": "2026-12-07T15:05"
+  },
+  "rg:20261125-4-1": {
+   "k": "Resmî Gazete",
+   "s": "yok",
+   "t": "2026-12-07T15:05"
+  },
+  "rg:20261125-4-10": {
+   "k": "Resmî Gazete",
+   "s": "yok",
+   "t": "2026-12-07T15:05"
+  },
+  "rg:20261125-4-11": {
+   "k": "Resmî Gazete",
+   "s": "kapsam-disi",
+   "t": "2026-12-07T15:05"
+  },
+  "rg:20261125-4-2": {
+   "k": "Resmî Gazete",
+   "s": "kapsam-disi",
+   "t": "2026-12-07T15:05"
+  },
+  "rg:20261125-4-3": {
+   "k": "Resmî Gazete",
+   "s": "kapsam-disi",
+   "t": "2026-12-07T15:05"
+  },
+  "rg:20261125-4-4": {
+   "k": "Resmî Gazete",
+   "s": "kapsam-disi",
+   "t": "2026-12-07T15:05"
+  },
+  "rg:20261125-4-5": {
+   "k": "Resmî Gazete",
+   "s": "kapsam-disi",
+   "t": "2026-12-07T15:05"
+  },
+  "rg:20261125-4-6": {
+   "k": "Resmî Gazete",
+   "s": "kapsam-disi",
+   "t": "2026-12-07T15:05"
+  },
+  "rg:20261125-4-7": {
+   "k": "Resmî Gazete",
+   "s": "kapsam-disi",
+   "t": "2026-12-07T15:05"
+  },
+  "rg:20261125-4-8": {
+   "k": "Resmî Gazete",
+   "s": "yok",
+   "t": "2026-12-07T15:05"
+  },
+  "rg:20261125-4-9": {
+   "k": "Resmî Gazete",
+   "s": "yok",
+   "t": "2026-12-07T15:05"
+  },
+  "rg:20261126-4#metin": {
+   "k": "Resmî Gazete",
+   "s": "yok",
+   "t": "2026-12-07T15:05"
+  },
+  "rg:20261126-4-1": {
+   "k": "Resmî Gazete",
+   "s": "kapsam-disi",
+   "t": "2026-12-07T15:05"
+  },
+  "rg:20261126-4-10": {
+   "k": "Resmî Gazete",
+   "s": "yok",
+   "t": "2026-12-07T15:05"
+  },
+  "rg:20261126-4-11": {
+   "k": "Resmî Gazete",
+   "s": "kapsam-disi",
+   "t": "2026-12-07T15:05"
+  },
+  "rg:20261126-4-12": {
+   "k": "Resmî Gazete",
+   "s": "yok",
+   "t": "2026-12-07T15:05"
+  },
+  "rg:20261126-4-13": {
+   "k": "Resmî Gazete",
+   "s": "yok",
+   "t": "2026-12-07T15:05"
+  },
+  "rg:20261126-4-14": {
+   "k": "Resmî Gazete",
+   "s": "yok",
+   "t": "2026-12-07T15:05"
+  },
+  "rg:20261126-4-15": {
+   "k": "Resmî Gazete",
+   "s": "yok",
+   "t": "2026-12-07T15:05"
+  },
+  "rg:20261126-4-16": {
+   "k": "Resmî Gazete",
+   "s": "yok",
+   "t": "2026-12-07T15:05"
+  },
+  "rg:20261126-4-17": {
+   "k": "Resmî Gazete",
+   "s": "yok",
+   "t": "2026-12-07T15:05"
+  },
+  "rg:20261126-4-18": {
+   "k": "Resmî Gazete",
+   "s": "kapsam-disi",
+   "t": "2026-12-07T15:05"
+  },
+  "rg:20261126-4-2": {
+   "k": "Resmî Gazete",
+   "s": "kapsam-disi",
+   "t": "2026-12-07T15:05"
+  },
+  "rg:20261126-4-3": {
+   "k": "Resmî Gazete",
+   "s": "kapsam-disi",
+   "t": "2026-12-07T15:05"
+  },
+  "rg:20261126-4-4": {
+   "k": "Resmî Gazete",
+   "s": "kapsam-disi",
+   "t": "2026-12-07T15:05"
+  },
+  "rg:20261126-4-5": {
+   "k": "Resmî Gazete",
+   "s": "kapsam-disi",
+   "t": "2026-12-07T15:05"
+  },
+  "rg:20261126-4-6": {
+   "k": "Resmî Gazete",
+   "s": "yok",
+   "t": "2026-12-07T15:05"
+  },
+  "rg:20261126-4-7": {
+   "k": "Resmî Gazete",
+   "s": "kapsam-disi",
+   "t": "2026-12-07T15:05"
+  },
+  "rg:20261126-4-8": {
+   "k": "Resmî Gazete",
+   "s": "yok",
+   "t": "2026-12-07T15:05"
+  },
+  "rg:20261126-4-9": {
+   "k": "Resmî Gazete",
+   "s": "yok",
+   "t": "2026-12-07T15:05"
+  },
+  "rg:20261127-4#metin": {
+   "k": "Resmî Gazete",
+   "s": "yok",
+   "t": "2026-12-07T15:05"
+  },
+  "rg:20261127-4-1": {
+   "k": "Resmî Gazete",
+   "s": "kapsam-disi",
+   "t": "2026-12-07T15:05"
+  },
+  "rg:20261127-4-10": {
+   "k": "Resmî Gazete",
+   "s": "yok",
+   "t": "2026-12-07T15:05"
+  },
+  "rg:20261127-4-11": {
+   "k": "Resmî Gazete",
+   "s": "yok",
+   "t": "2026-12-07T15:05"
+  },
+  "rg:20261127-4-12": {
+   "k": "Resmî Gazete",
+   "s": "yok",
+   "t": "2026-12-07T15:05"
+  },
+  "rg:20261127-4-13": {
+   "k": "Resmî Gazete",
+   "s": "yok",
+   "t": "2026-12-07T15:05"
+  },
+  "rg:20261127-4-14": {
+   "k": "Resmî Gazete",
+   "s": "kapsam-disi",
+   "t": "2026-12-07T15:05"
+  },
+  "rg:20261127-4-15": {
+   "k": "Resmî Gazete",
+   "s": "kapsam-disi",
+   "t": "2026-12-07T15:05"
+  },
+  "rg:20261127-4-2": {
+   "k": "Resmî Gazete",
+   "s": "kapsam-disi",
+   "t": "2026-12-07T15:05"
+  },
+  "rg:20261127-4-3": {
+   "k": "Resmî Gazete",
+   "s": "kapsam-disi",
+   "t": "2026-12-07T15:05"
+  },
+  "rg:20261127-4-4": {
+   "k": "Resmî Gazete",
+   "s": "kapsam-disi",
+   "t": "2026-12-07T15:05"
+  },
+  "rg:20261127-4-5": {
+   "k": "Resmî Gazete",
+   "s": "kapsam-disi",
+   "t": "2026-12-07T15:05"
+  },
+  "rg:20261127-4-6": {
+   "k": "Resmî Gazete",
+   "s": "yok",
+   "t": "2026-12-07T15:05"
+  },
+  "rg:20261127-4-7": {
+   "k": "Resmî Gazete",
+   "s": "yok",
+   "t": "2026-12-07T15:05"
+  },
+  "rg:20261127-4-8": {
+   "k": "Resmî Gazete",
+   "s": "kapsam-disi",
+   "t": "2026-12-07T15:05"
+  },
+  "rg:20261127-4-9": {
+   "k": "Resmî Gazete",
+   "s": "yok",
+   "t": "2026-12-07T15:05"
+  },
+  "rg:20261128-4#metin": {
+   "k": "Resmî Gazete",
+   "s": "yok",
+   "t": "2026-12-07T15:05"
+  },
+  "rg:20261128-4-1": {
+   "k": "Resmî Gazete",
+   "s": "yok",
+   "t": "2026-12-07T15:05"
+  },
+  "rg:20261128-4-10": {
+   "k": "Resmî Gazete",
+   "s": "kapsam-disi",
+   "t": "2026-12-07T15:05"
+  },
+  "rg:20261128-4-11": {
+   "k": "Resmî Gazete",
+   "s": "yok",
+   "t": "2026-12-07T15:05"
+  },
+  "rg:20261128-4-12": {
+   "k": "Resmî Gazete",
+   "s": "kapsam-disi",
+   "t": "2026-12-07T15:05"
+  },
+  "rg:20261128-4-2": {
+   "k": "Resmî Gazete",
+   "s": "kapsam-disi",
+   "t": "2026-12-07T15:05"
+  },
+  "rg:20261128-4-3": {
+   "k": "Resmî Gazete",
+   "s": "yok",
+   "t": "2026-12-07T15:05"
+  },
+  "rg:20261128-4-4": {
+   "k": "Resmî Gazete",
+   "s": "yok",
+   "t": "2026-12-07T15:05"
+  },
+  "rg:20261128-4-5": {
+   "k": "Resmî Gazete",
+   "s": "yok",
+   "t": "2026-12-07T15:05"
+  },
+  "rg:20261128-4-6": {
+   "k": "Resmî Gazete",
+   "s": "kapsam-disi",
+   "t": "2026-12-07T15:05"
+  },
+  "rg:20261128-4-7": {
+   "k": "Resmî Gazete",
+   "s": "kapsam-disi",
+   "t": "2026-12-07T15:05"
+  },
+  "rg:20261128-4-8": {
+   "k": "Resmî Gazete",
+   "s": "kapsam-disi",
+   "t": "2026-12-07T15:05"
+  },
+  "rg:20261128-4-9": {
+   "k": "Resmî Gazete",
+   "s": "kapsam-disi",
+   "t": "2026-12-07T15:05"
+  },
+  "rg:20261129-4#metin": {
+   "k": "Resmî Gazete",
+   "s": "yok",
+   "t": "2026-12-07T15:05"
+  },
+  "rg:20261129-4-1": {
+   "k": "Resmî Gazete",
+   "s": "kapsam-disi",
+   "t": "2026-12-07T15:05"
+  },
+  "rg:20261129-4-10": {
+   "k": "Resmî Gazete",
+   "s": "kapsam-disi",
+   "t": "2026-12-07T15:05"
+  },
+  "rg:20261129-4-2": {
+   "k": "Resmî Gazete",
+   "s": "kapsam-disi",
+   "t": "2026-12-07T15:05"
+  },
+  "rg:20261129-4-3": {
+   "k": "Resmî Gazete",
+   "s": "kapsam-disi",
+   "t": "2026-12-07T15:05"
+  },
+  "rg:20261129-4-4": {
+   "k": "Resmî Gazete",
+   "s": "yok",
+   "t": "2026-12-07T15:05"
+  },
+  "rg:20261129-4-5": {
+   "k": "Resmî Gazete",
+   "s": "kapsam-disi",
+   "t": "2026-12-07T15:05"
+  },
+  "rg:20261129-4-6": {
+   "k": "Resmî Gazete",
+   "s": "kapsam-disi",
+   "t": "2026-12-07T15:05"
+  },
+  "rg:20261129-4-7": {
+   "k": "Resmî Gazete",
+   "s": "kapsam-disi",
+   "t": "2026-12-07T15:05"
+  },
+  "rg:20261129-4-8": {
+   "k": "Resmî Gazete",
+   "s": "kapsam-disi",
+   "t": "2026-12-07T15:05"
+  },
+  "rg:20261129-4-9": {
+   "k": "Resmî Gazete",
+   "s": "yok",
+   "t": "2026-12-07T15:05"
+  },
+  "rg:20261130-4#metin": {
+   "k": "Resmî Gazete",
+   "s": "yok",
+   "t": "2026-12-07T15:05"
+  },
+  "rg:20261130-4-1": {
+   "k": "Resmî Gazete",
+   "s": "yok",
+   "t": "2026-12-07T15:05"
+  },
+  "rg:20261130-4-10": {
+   "k": "Resmî Gazete",
+   "s": "yok",
+   "t": "2026-12-07T15:05"
+  },
+  "rg:20261130-4-11": {
+   "k": "Resmî Gazete",
+   "s": "yok",
+   "t": "2026-12-07T15:05"
+  },
+  "rg:20261130-4-12": {
+   "k": "Resmî Gazete",
+   "s": "yok",
+   "t": "2026-12-07T15:05"
+  },
+  "rg:20261130-4-13": {
+   "k": "Resmî Gazete",
+   "s": "yok",
+   "t": "2026-12-07T15:05"
+  },
+  "rg:20261130-4-2": {
+   "k": "Resmî Gazete",
+   "s": "yok",
+   "t": "2026-12-07T15:05"
+  },
+  "rg:20261130-4-3": {
+   "k": "Resmî Gazete",
+   "s": "yok",
+   "t": "2026-12-07T15:05"
+  },
+  "rg:20261130-4-4": {
+   "k": "Resmî Gazete",
+   "s": "yok",
+   "t": "2026-12-07T15:05"
+  },
+  "rg:20261130-4-5": {
+   "k": "Resmî Gazete",
+   "s": "yok",
+   "t": "2026-12-07T15:05"
+  },
+  "rg:20261130-4-6": {
+   "k": "Resmî Gazete",
+   "s": "yok",
+   "t": "2026-12-07T15:05"
+  },
+  "rg:20261130-4-7": {
+   "k": "Resmî Gazete",
+   "s": "yok",
+   "t": "2026-12-07T15:05"
+  },
+  "rg:20261130-4-8": {
+   "k": "Resmî Gazete",
+   "s": "yok",
+   "t": "2026-12-07T15:05"
+  },
+  "rg:20261130-4-9": {
+   "k": "Resmî Gazete",
+   "s": "yok",
+   "t": "2026-12-07T15:05"
+  },
+  "rg:20261201-4#metin": {
+   "k": "Resmî Gazete",
+   "s": "yok",
+   "t": "2026-12-07T15:05"
+  },
+  "rg:20261201-4-1": {
+   "k": "Resmî Gazete",
+   "s": "kapsam-disi",
+   "t": "2026-12-07T15:05"
+  },
+  "rg:20261201-4-10": {
+   "k": "Resmî Gazete",
+   "s": "kapsam-disi",
+   "t": "2026-12-07T15:05"
+  },
+  "rg:20261201-4-11": {
+   "k": "Resmî Gazete",
+   "s": "yok",
+   "t": "2026-12-07T15:05"
+  },
+  "rg:20261201-4-12": {
+   "k": "Resmî Gazete",
+   "s": "kapsam-disi",
+   "t": "2026-12-07T15:05"
+  },
+  "rg:20261201-4-2": {
+   "k": "Resmî Gazete",
+   "s": "kapsam-disi",
+   "t": "2026-12-07T15:05"
+  },
+  "rg:20261201-4-3": {
+   "k": "Resmî Gazete",
+   "s": "yok",
+   "t": "2026-12-07T15:05"
+  },
+  "rg:20261201-4-4": {
+   "k": "Resmî Gazete",
+   "s": "kapsam-disi",
+   "t": "2026-12-07T15:05"
+  },
+  "rg:20261201-4-5": {
+   "k": "Resmî Gazete",
+   "s": "kapsam-disi",
+   "t": "2026-12-07T15:05"
+  },
+  "rg:20261201-4-6": {
+   "k": "Resmî Gazete",
+   "s": "kapsam-disi",
+   "t": "2026-12-07T15:05"
+  },
+  "rg:20261201-4-7": {
+   "k": "Resmî Gazete",
+   "s": "yok",
+   "t": "2026-12-07T15:05"
+  },
+  "rg:20261201-4-8": {
+   "k": "Resmî Gazete",
+   "s": "yok",
+   "t": "2026-12-07T15:05"
+  },
+  "rg:20261201-4-9": {
+   "k": "Resmî Gazete",
+   "s": "kapsam-disi",
+   "t": "2026-12-07T15:05"
+  },
+  "rg:20261202-4#metin": {
+   "k": "Resmî Gazete",
+   "s": "yok",
+   "t": "2026-12-07T15:05"
+  },
+  "rg:20261202-4-1": {
+   "k": "Resmî Gazete",
+   "s": "yok",
+   "t": "2026-12-07T15:05"
+  },
+  "rg:20261202-4-10": {
+   "k": "Resmî Gazete",
+   "s": "kapsam-disi",
+   "t": "2026-12-07T15:05"
+  },
+  "rg:20261202-4-11": {
+   "k": "Resmî Gazete",
+   "s": "kapsam-disi",
+   "t": "2026-12-07T15:05"
+  },
+  "rg:20261202-4-12": {
+   "k": "Resmî Gazete",
+   "s": "kapsam-disi",
+   "t": "2026-12-07T15:05"
+  },
+  "rg:20261202-4-14": {
+   "k": "Resmî Gazete",
+   "s": "kapsam-disi",
+   "t": "2026-12-07T15:05"
+  },
+  "rg:20261202-4-15": {
+   "k": "Resmî Gazete",
+   "s": "yok",
+   "t": "2026-12-07T15:05"
+  },
+  "rg:20261202-4-16": {
+   "k": "Resmî Gazete",
+   "s": "yok",
+   "t": "2026-12-07T15:05"
+  },
+  "rg:20261202-4-17": {
+   "k": "Resmî Gazete",
+   "s": "yok",
+   "t": "2026-12-07T15:05"
+  },
+  "rg:20261202-4-18": {
+   "k": "Resmî Gazete",
+   "s": "yok",
+   "t": "2026-12-07T15:05"
+  },
+  "rg:20261202-4-19": {
+   "k": "Resmî Gazete",
+   "s": "yok",
+   "t": "2026-12-07T15:05"
+  },
+  "rg:20261202-4-2": {
+   "k": "Resmî Gazete",
+   "s": "yok",
+   "t": "2026-12-07T15:05"
+  },
+  "rg:20261202-4-20": {
+   "k": "Resmî Gazete",
+   "s": "kapsam-disi",
+   "t": "2026-12-07T15:05"
+  },
+  "rg:20261202-4-3": {
+   "k": "Resmî Gazete",
+   "s": "yok",
+   "t": "2026-12-07T15:05"
+  },
+  "rg:20261202-4-4": {
+   "k": "Resmî Gazete",
+   "s": "kapsam-disi",
+   "t": "2026-12-07T15:05"
+  },
+  "rg:20261202-4-5": {
+   "k": "Resmî Gazete",
+   "s": "kapsam-disi",
+   "t": "2026-12-07T15:05"
+  },
+  "rg:20261202-4-6": {
+   "k": "Resmî Gazete",
+   "s": "kapsam-disi",
+   "t": "2026-12-07T15:05"
+  },
+  "rg:20261202-4-7": {
+   "k": "Resmî Gazete",
+   "s": "kapsam-disi",
+   "t": "2026-12-07T15:05"
+  },
+  "rg:20261202-4-8": {
+   "k": "Resmî Gazete",
+   "s": "kapsam-disi",
+   "t": "2026-12-07T15:05"
+  },
+  "rg:20261202-4-9": {
+   "k": "Resmî Gazete",
+   "s": "kapsam-disi",
+   "t": "2026-12-07T15:05"
+  },
+  "rg:20261203-4#metin": {
+   "k": "Resmî Gazete",
+   "s": "yok",
+   "t": "2026-12-07T15:05"
+  },
+  "rg:20261203-4-1": {
+   "k": "Resmî Gazete",
+   "s": "yok",
+   "t": "2026-12-07T15:05"
+  },
+  "rg:20261203-4-10": {
+   "k": "Resmî Gazete",
+   "s": "kapsam-disi",
+   "t": "2026-12-07T15:05"
+  },
+  "rg:20261203-4-11": {
+   "k": "Resmî Gazete",
+   "s": "yok",
+   "t": "2026-12-07T15:05"
+  },
+  "rg:20261203-4-12": {
+   "k": "Resmî Gazete",
+   "s": "yok",
+   "t": "2026-12-07T15:05"
+  },
+  "rg:20261203-4-13": {
+   "k": "Resmî Gazete",
+   "s": "yok",
+   "t": "2026-12-07T15:05"
+  },
+  "rg:20261203-4-14": {
+   "k": "Resmî Gazete",
+   "s": "kapsam-disi",
+   "t": "2026-12-07T15:05"
+  },
+  "rg:20261203-4-15": {
+   "k": "Resmî Gazete",
+   "s": "yok",
+   "t": "2026-12-07T15:05"
+  },
+  "rg:20261203-4-16": {
+   "k": "Resmî Gazete",
+   "s": "yok",
+   "t": "2026-12-07T15:05"
+  },
+  "rg:20261203-4-17": {
+   "k": "Resmî Gazete",
+   "s": "yok",
+   "t": "2026-12-07T15:05"
+  },
+  "rg:20261203-4-18": {
+   "k": "Resmî Gazete",
+   "s": "yok",
+   "t": "2026-12-07T15:05"
+  },
+  "rg:20261203-4-19": {
+   "k": "Resmî Gazete",
+   "s": "yok",
+   "t": "2026-12-07T15:05"
+  },
+  "rg:20261203-4-2": {
+   "k": "Resmî Gazete",
+   "s": "kapsam-disi",
+   "t": "2026-12-07T15:05"
+  },
+  "rg:20261203-4-20": {
+   "k": "Resmî Gazete",
+   "s": "kapsam-disi",
+   "t": "2026-12-07T15:05"
+  },
+  "rg:20261203-4-3": {
+   "k": "Resmî Gazete",
+   "s": "kapsam-disi",
+   "t": "2026-12-07T15:05"
+  },
+  "rg:20261203-4-4": {
+   "k": "Resmî Gazete",
+   "s": "kapsam-disi",
+   "t": "2026-12-07T15:05"
+  },
+  "rg:20261203-4-5": {
+   "k": "Resmî Gazete",
+   "s": "kapsam-disi",
+   "t": "2026-12-07T15:05"
+  },
+  "rg:20261203-4-6": {
+   "k": "Resmî Gazete",
+   "s": "yok",
+   "t": "2026-12-07T15:05"
+  },
+  "rg:20261203-4-7": {
+   "k": "Resmî Gazete",
+   "s": "kapsam-disi",
+   "t": "2026-12-07T15:05"
+  },
+  "rg:20261203-4-8": {
+   "k": "Resmî Gazete",
+   "s": "yok",
+   "t": "2026-12-07T15:05"
+  },
+  "rg:20261203-4-9": {
+   "k": "Resmî Gazete",
+   "s": "yok",
+   "t": "2026-12-07T15:05"
+  },
+  "rg:20261204-4#metin": {
+   "k": "Resmî Gazete",
+   "s": "yok",
+   "t": "2026-12-07T15:05"
+  },
+  "rg:20261204-4-1": {
+   "k": "Resmî Gazete",
+   "s": "kapsam-disi",
+   "t": "2026-12-07T15:05"
+  },
+  "rg:20261204-4-10": {
+   "k": "Resmî Gazete",
+   "s": "yok",
+   "t": "2026-12-07T15:05"
+  },
+  "rg:20261204-4-11": {
+   "k": "Resmî Gazete",
+   "s": "yok",
+   "t": "2026-12-07T15:05"
+  },
+  "rg:20261204-4-12": {
+   "k": "Resmî Gazete",
+   "s": "kapsam-disi",
+   "t": "2026-12-07T15:05"
+  },
+  "rg:20261204-4-13": {
+   "k": "Resmî Gazete",
+   "s": "yok",
+   "t": "2026-12-07T15:05"
+  },
+  "rg:20261204-4-14": {
+   "k": "Resmî Gazete",
+   "s": "yok",
+   "t": "2026-12-07T15:05"
+  },
+  "rg:20261204-4-15": {
+   "k": "Resmî Gazete",
+   "s": "kapsam-disi",
+   "t": "2026-12-07T15:05"
+  },
+  "rg:20261204-4-16": {
+   "k": "Resmî Gazete",
+   "s": "kapsam-disi",
+   "t": "2026-12-07T15:05"
+  },
+  "rg:20261204-4-17": {
+   "k": "Resmî Gazete",
+   "s": "kapsam-disi",
+   "t": "2026-12-07T15:05"
+  },
+  "rg:20261204-4-18": {
+   "k": "Resmî Gazete",
+   "s": "yok",
+   "t": "2026-12-07T15:05"
+  },
+  "rg:20261204-4-19": {
+   "k": "Resmî Gazete",
+   "s": "yok",
+   "t": "2026-12-07T15:05"
+  },
+  "rg:20261204-4-2": {
+   "k": "Resmî Gazete",
+   "s": "kapsam-disi",
+   "t": "2026-12-07T15:05"
+  },
+  "rg:20261204-4-20": {
+   "k": "Resmî Gazete",
+   "s": "yok",
+   "t": "2026-12-07T15:05"
+  },
+  "rg:20261204-4-21": {
+   "k": "Resmî Gazete",
+   "s": "yok",
+   "t": "2026-12-07T15:05"
+  },
+  "rg:20261204-4-22": {
+   "k": "Resmî Gazete",
+   "s": "yok",
+   "t": "2026-12-07T15:05"
+  },
+  "rg:20261204-4-23": {
+   "k": "Resmî Gazete",
+   "s": "yok",
+   "t": "2026-12-07T15:05"
+  },
+  "rg:20261204-4-24": {
+   "k": "Resmî Gazete",
+   "s": "yok",
+   "t": "2026-12-07T15:05"
+  },
+  "rg:20261204-4-25": {
+   "k": "Resmî Gazete",
+   "s": "yok",
+   "t": "2026-12-07T15:05"
+  },
+  "rg:20261204-4-26": {
+   "k": "Resmî Gazete",
+   "s": "kapsam-disi",
+   "t": "2026-12-07T15:05"
+  },
+  "rg:20261204-4-27": {
+   "k": "Resmî Gazete",
+   "s": "kapsam-disi",
+   "t": "2026-12-07T15:05"
+  },
+  "rg:20261204-4-3": {
+   "k": "Resmî Gazete",
+   "s": "kapsam-disi",
+   "t": "2026-12-07T15:05"
+  },
+  "rg:20261204-4-4": {
+   "k": "Resmî Gazete",
+   "s": "kapsam-disi",
+   "t": "2026-12-07T15:05"
+  },
+  "rg:20261204-4-5": {
+   "k": "Resmî Gazete",
+   "s": "kapsam-disi",
+   "t": "2026-12-07T15:05"
+  },
+  "rg:20261204-4-6": {
+   "k": "Resmî Gazete",
+   "s": "kapsam-disi",
+   "t": "2026-12-07T15:05"
+  },
+  "rg:20261204-4-7": {
+   "k": "Resmî Gazete",
+   "s": "kapsam-disi",
+   "t": "2026-12-07T15:05"
+  },
+  "rg:20261204-4-8": {
+   "k": "Resmî Gazete",
+   "s": "kapsam-disi",
+   "t": "2026-12-07T15:05"
+  },
+  "rg:20261204-4-9": {
+   "k": "Resmî Gazete",
+   "s": "kapsam-disi",
+   "t": "2026-12-07T15:05"
+  },
+  "rg:20261205-4#metin": {
+   "k": "Resmî Gazete",
+   "s": "yok",
+   "t": "2026-12-07T15:05"
+  },
+  "rg:20261205-4-1": {
+   "k": "Resmî Gazete",
+   "s": "kapsam-disi",
+   "t": "2026-12-07T15:05"
+  },
+  "rg:20261205-4-10": {
+   "k": "Resmî Gazete",
+   "s": "yok",
+   "t": "2026-12-07T15:05"
+  },
+  "rg:20261205-4-11": {
+   "k": "Resmî Gazete",
+   "s": "kapsam-disi",
+   "t": "2026-12-07T15:05"
+  },
+  "rg:20261205-4-12": {
+   "k": "Resmî Gazete",
+   "s": "kapsam-disi",
+   "t": "2026-12-07T15:05"
+  },
+  "rg:20261205-4-13": {
+   "k": "Resmî Gazete",
+   "s": "kapsam-disi",
+   "t": "2026-12-07T15:05"
+  },
+  "rg:20261205-4-14": {
+   "k": "Resmî Gazete",
+   "s": "kapsam-disi",
+   "t": "2026-12-07T15:05"
+  },
+  "rg:20261205-4-15": {
+   "k": "Resmî Gazete",
+   "s": "kapsam-disi",
+   "t": "2026-12-07T15:05"
+  },
+  "rg:20261205-4-16": {
+   "k": "Resmî Gazete",
+   "s": "yok",
+   "t": "2026-12-07T15:05"
+  },
+  "rg:20261205-4-17": {
+   "k": "Resmî Gazete",
+   "s": "kapsam-disi",
+   "t": "2026-12-07T15:05"
+  },
+  "rg:20261205-4-2": {
+   "k": "Resmî Gazete",
+   "s": "kapsam-disi",
+   "t": "2026-12-07T15:05"
+  },
+  "rg:20261205-4-3": {
+   "k": "Resmî Gazete",
+   "s": "kapsam-disi",
+   "t": "2026-12-07T15:05"
+  },
+  "rg:20261205-4-4": {
+   "k": "Resmî Gazete",
+   "s": "kapsam-disi",
+   "t": "2026-12-07T15:05"
+  },
+  "rg:20261205-4-5": {
+   "k": "Resmî Gazete",
+   "s": "kapsam-disi",
+   "t": "2026-12-07T15:05"
+  },
+  "rg:20261205-4-6": {
+   "k": "Resmî Gazete",
+   "s": "kapsam-disi",
+   "t": "2026-12-07T15:05"
+  },
+  "rg:20261205-4-7": {
+   "k": "Resmî Gazete",
+   "s": "kapsam-disi",
+   "t": "2026-12-07T15:05"
+  },
+  "rg:20261205-4-8": {
+   "k": "Resmî Gazete",
+   "s": "kapsam-disi",
+   "t": "2026-12-07T15:05"
+  },
+  "rg:20261205-4-9": {
+   "k": "Resmî Gazete",
+   "s": "yok",
+   "t": "2026-12-07T15:05"
+  },
+  "rg:20261206-4#metin": {
+   "k": "Resmî Gazete",
+   "s": "yok",
+   "t": "2026-12-07T15:05"
+  },
+  "rg:20261206-4-1": {
+   "k": "Resmî Gazete",
+   "s": "yok",
+   "t": "2026-12-07T15:05"
+  },
+  "rg:20261206-4-2": {
+   "k": "Resmî Gazete",
+   "s": "kapsam-disi",
+   "t": "2026-12-07T15:05"
+  },
+  "rg:20261206-4-3": {
+   "k": "Resmî Gazete",
+   "s": "yok",
+   "t": "2026-12-07T15:05"
+  },
+  "rg:20261206-4-4": {
+   "k": "Resmî Gazete",
+   "s": "kapsam-disi",
+   "t": "2026-12-07T15:05"
+  },
+  "rg:20261207-4#metin": {
+   "k": "Resmî Gazete",
+   "s": "yok",
+   "t": "2026-12-07T15:05"
+  },
+  "rg:20261207-4-1": {
+   "k": "Resmî Gazete",
+   "s": "yok",
+   "t": "2026-12-07T15:05"
+  },
+  "rg:20261207-4-2": {
+   "k": "Resmî Gazete",
+   "s": "kapsam-disi",
+   "t": "2026-12-07T15:05"
+  },
+  "rg:20261207-4-3": {
+   "k": "Resmî Gazete",
+   "s": "yok",
+   "t": "2026-12-07T15:05"
+  },
+  "rg:20261207-4-4": {
+   "k": "Resmî Gazete",
+   "s": "yok",
+   "t": "2026-12-07T15:05"
+  },
+  "rg:20261207-4-5": {
+   "k": "Resmî Gazete",
+   "s": "yok",
+   "t": "2026-12-07T15:05"
+  },
+  "rg:20261207-4-6": {
+   "k": "Resmî Gazete",
+   "s": "yok",
+   "t": "2026-12-07T15:05"
+  },
+  "rg:20261207-4-7": {
+   "k": "Resmî Gazete",
+   "s": "kapsam-disi",
+   "t": "2026-12-07T15:05"
+  },
+  "web:0141d233393c981c": {
+   "k": "Üniversite sitesi",
+   "s": "temel",
+   "t": "2026-12-07T15:05"
+  },
+  "web:015bce58d36aa2e0": {
+   "k": "Üniversite sitesi",
+   "s": "temel",
+   "t": "2026-12-07T15:05"
+  },
+  "web:02ea46dc054608ff": {
+   "k": "Üniversite sitesi",
+   "s": "temel",
+   "t": "2026-12-07T15:05"
+  },
+  "web:0305c26c74782ff6": {
+   "k": "Üniversite sitesi",
+   "s": "temel",
+   "t": "2026-12-07T15:05"
+  },
+  "web:0384ebc7f4c82517": {
+   "k": "Üniversite sitesi",
+   "s": "temel",
+   "t": "2026-12-07T15:05"
+  },
+  "web:0395e0184994e05c": {
+   "k": "Üniversite sitesi",
+   "s": "temel",
+   "t": "2026-12-07T15:05"
+  },
+  "web:04484938442b2094": {
+   "k": "Üniversite sitesi",
+   "s": "temel",
+   "t": "2026-12-07T15:05"
+  },
+  "web:05b1733cc1ee323e": {
+   "k": "Üniversite sitesi",
+   "s": "temel",
+   "t": "2026-12-07T15:05"
+  },
+  "web:0626ceff0a0f7a09": {
+   "k": "Üniversite sitesi",
+   "s": "temel",
+   "t": "2026-12-07T15:05"
+  },
+  "web:06896ad076c92fa1": {
+   "k": "Üniversite sitesi",
+   "s": "temel",
+   "t": "2026-12-07T15:05"
+  },
+  "web:06d88a3880abc353": {
+   "k": "Üniversite sitesi",
+   "s": "temel",
+   "t": "2026-12-07T15:05"
+  },
+  "web:072bac7aa9200e3f": {
+   "k": "Üniversite sitesi",
+   "s": "temel",
+   "t": "2026-12-07T15:05"
+  },
+  "web:07688d09914fc54c": {
+   "k": "Üniversite sitesi",
+   "s": "temel",
+   "t": "2026-12-07T15:05"
+  },
+  "web:07ee323bee5d93f4": {
+   "k": "Üniversite sitesi",
+   "s": "temel",
+   "t": "2026-12-07T15:05"
+  },
+  "web:086df1c45b36d530": {
+   "k": "Üniversite sitesi",
+   "s": "temel",
+   "t": "2026-12-07T15:05"
+  },
+  "web:08dbbc156377cf50": {
+   "k": "Üniversite sitesi",
+   "s": "temel",
+   "t": "2026-12-07T15:05"
+  },
+  "web:09087b10cf9e2d7a": {
+   "k": "Üniversite sitesi",
+   "s": "temel",
+   "t": "2026-12-07T15:05"
+  },
+  "web:09e8f75fc664ec91": {
+   "k": "Üniversite sitesi",
+   "s": "temel",
+   "t": "2026-12-07T15:05"
+  },
+  "web:0a0b3bbdc5799201": {
+   "k": "Üniversite sitesi",
+   "s": "temel",
+   "t": "2026-12-07T15:05"
+  },
+  "web:0a16092479244470": {
+   "k": "Üniversite sitesi",
+   "s": "temel",
+   "t": "2026-12-07T15:05"
+  },
+  "web:0a3778e61f4eb7a2": {
+   "k": "Üniversite sitesi",
+   "s": "temel",
+   "t": "2026-12-07T15:05"
+  },
+  "web:0aa20138850b5198": {
+   "k": "Üniversite sitesi",
+   "s": "temel",
+   "t": "2026-12-07T15:05"
+  },
+  "web:0b24f81be909ce57": {
+   "k": "Üniversite sitesi",
+   "s": "temel",
+   "t": "2026-12-07T15:05"
+  },
+  "web:0b344bf949fddf5b": {
+   "k": "Üniversite sitesi",
+   "s": "temel",
+   "t": "2026-12-07T15:05"
+  },
+  "web:0cdc1ed0150a5730": {
+   "k": "Üniversite sitesi",
+   "s": "temel",
+   "t": "2026-12-07T15:05"
+  },
+  "web:0d62624221cd5418": {
+   "k": "Üniversite sitesi",
+   "s": "temel",
+   "t": "2026-12-07T15:05"
+  },
+  "web:0d8c8811792f3161": {
+   "k": "Üniversite sitesi",
+   "s": "temel",
+   "t": "2026-12-07T15:05"
+  },
+  "web:0f49600d050ab365": {
+   "k": "Üniversite sitesi",
+   "s": "temel",
+   "t": "2026-12-07T15:05"
+  },
+  "web:107a439a47749dce": {
+   "k": "Üniversite sitesi",
+   "s": "temel",
+   "t": "2026-12-07T15:05"
+  },
+  "web:112c1c75c25bbbf4": {
+   "k": "Üniversite sitesi",
+   "s": "temel",
+   "t": "2026-12-07T15:05"
+  },
+  "web:11372ae97c79acb8": {
+   "k": "Üniversite sitesi",
+   "s": "temel",
+   "t": "2026-12-07T15:05"
+  },
+  "web:118f4f3ca4baca77": {
+   "k": "Üniversite sitesi",
+   "s": "temel",
+   "t": "2026-12-07T15:05"
+  },
+  "web:11c2ebdbf97efceb": {
+   "k": "Üniversite sitesi",
+   "s": "temel",
+   "t": "2026-12-07T15:05"
+  },
+  "web:11e5b26e7a68cb50": {
+   "k": "Üniversite sitesi",
+   "s": "temel",
+   "t": "2026-12-07T15:05"
+  },
+  "web:12b89e6f2411f8d9": {
+   "k": "Üniversite sitesi",
+   "s": "temel",
+   "t": "2026-12-07T15:05"
+  },
+  "web:130fda5814b65de0": {
+   "k": "Üniversite sitesi",
+   "s": "temel",
+   "t": "2026-12-07T15:05"
+  },
+  "web:13164298dcfcbea7": {
+   "k": "Üniversite sitesi",
+   "s": "temel",
+   "t": "2026-12-07T15:05"
+  },
+  "web:13dbca97e14fae72": {
+   "k": "Üniversite sitesi",
+   "s": "temel",
+   "t": "2026-12-07T15:05"
+  },
+  "web:14e5e3c3cf12298e": {
+   "k": "Üniversite sitesi",
+   "s": "temel",
+   "t": "2026-12-07T15:05"
+  },
+  "web:17f272d522c3592f": {
+   "k": "Üniversite sitesi",
+   "s": "temel",
+   "t": "2026-12-07T15:05"
+  },
+  "web:18ad1b2d5dd30955": {
+   "k": "Üniversite sitesi",
+   "s": "temel",
+   "t": "2026-12-07T15:05"
+  },
+  "web:19374322e60fcd0b": {
+   "k": "Üniversite sitesi",
+   "s": "temel",
+   "t": "2026-12-07T15:05"
+  },
+  "web:19d37834f3a8c810": {
+   "k": "Üniversite sitesi",
+   "s": "temel",
+   "t": "2026-12-07T15:05"
+  },
+  "web:1a3b5c8725c9cbb7": {
+   "k": "Üniversite sitesi",
+   "s": "temel",
+   "t": "2026-12-07T15:05"
+  },
+  "web:1a7bcfe8494bac4a": {
+   "k": "Üniversite sitesi",
+   "s": "temel",
+   "t": "2026-12-07T15:05"
+  },
+  "web:1b2e608ac71f1ea9": {
+   "k": "Üniversite sitesi",
+   "s": "temel",
+   "t": "2026-12-07T15:05"
+  },
+  "web:1bed53be4d0ae482": {
+   "k": "Üniversite sitesi",
+   "s": "temel",
+   "t": "2026-12-07T15:05"
+  },
+  "web:1cb7af15b85ea96f": {
+   "k": "Üniversite sitesi",
+   "s": "temel",
+   "t": "2026-12-07T15:05"
+  },
+  "web:1d4a31592dbf1001": {
+   "k": "Üniversite sitesi",
+   "s": "temel",
+   "t": "2026-12-07T15:05"
+  },
+  "web:1d765ce3b6a4b646": {
+   "k": "Üniversite sitesi",
+   "s": "temel",
+   "t": "2026-12-07T15:05"
+  },
+  "web:1dec0e18e5e9617c": {
+   "k": "Üniversite sitesi",
+   "s": "temel",
+   "t": "2026-12-07T15:05"
+  },
+  "web:1e5bc637bc9a38f5": {
+   "k": "Üniversite sitesi",
+   "s": "temel",
+   "t": "2026-12-07T15:05"
+  },
+  "web:1feae02cc40a7fdc": {
+   "k": "Üniversite sitesi",
+   "s": "temel",
+   "t": "2026-12-07T15:05"
+  },
+  "web:20d038ffb2371a96": {
+   "k": "Üniversite sitesi",
+   "s": "temel",
+   "t": "2026-12-07T15:05"
+  },
+  "web:219797a3e6699eb1": {
+   "k": "Üniversite sitesi",
+   "s": "temel",
+   "t": "2026-12-07T15:05"
+  },
+  "web:220bbe728617cf40": {
+   "k": "Üniversite sitesi",
+   "s": "temel",
+   "t": "2026-12-07T15:05"
+  },
+  "web:224ab678db56c96a": {
+   "k": "Üniversite sitesi",
+   "s": "temel",
+   "t": "2026-12-07T15:05"
+  },
+  "web:22954b03a00cd918": {
+   "k": "Üniversite sitesi",
+   "s": "temel",
+   "t": "2026-12-07T15:05"
+  },
+  "web:229a6eaa812bb54d": {
+   "k": "Üniversite sitesi",
+   "s": "temel",
+   "t": "2026-12-07T15:05"
+  },
+  "web:24a302981a9db112": {
+   "k": "Üniversite sitesi",
+   "s": "temel",
+   "t": "2026-12-07T15:05"
+  },
+  "web:2557430a3e33fb2f": {
+   "k": "Üniversite sitesi",
+   "s": "temel",
+   "t": "2026-12-07T15:05"
+  },
+  "web:25865a19c22d857f": {
+   "k": "Üniversite sitesi",
+   "s": "temel",
+   "t": "2026-12-07T15:05"
+  },
+  "web:258d0bba71ef5867": {
+   "k": "Üniversite sitesi",
+   "s": "temel",
+   "t": "2026-12-07T15:05"
+  },
+  "web:263ec00dfcebccb8": {
+   "k": "Üniversite sitesi",
+   "s": "temel",
+   "t": "2026-12-07T15:05"
+  },
+  "web:26f5e464cac18a11": {
+   "k": "Üniversite sitesi",
+   "s": "temel",
+   "t": "2026-12-07T15:05"
+  },
+  "web:2772ad4cd5d557ea": {
+   "k": "Üniversite sitesi",
+   "s": "temel",
+   "t": "2026-12-07T15:05"
+  },
+  "web:2794904ce10fba1d": {
+   "k": "Üniversite sitesi",
+   "s": "temel",
+   "t": "2026-12-07T15:05"
+  },
+  "web:289424ecb8fbbe2f": {
+   "k": "Üniversite sitesi",
+   "s": "temel",
+   "t": "2026-12-07T15:05"
+  },
+  "web:28b755f80036202a": {
+   "k": "Üniversite sitesi",
+   "s": "temel",
+   "t": "2026-12-07T15:05"
+  },
+  "web:2934f6c8f9d89921": {
+   "k": "Üniversite sitesi",
+   "s": "temel",
+   "t": "2026-12-07T15:05"
+  },
+  "web:2a3e0920d3b7fe5c": {
+   "k": "Üniversite sitesi",
+   "s": "temel",
+   "t": "2026-12-07T15:05"
+  },
+  "web:2ad90997555520f9": {
+   "k": "Üniversite sitesi",
+   "s": "temel",
+   "t": "2026-12-07T15:05"
+  },
+  "web:2b131e97dbc96d0a": {
+   "k": "Üniversite sitesi",
+   "s": "temel",
+   "t": "2026-12-07T15:05"
+  },
+  "web:2b21e57b72d2b3b0": {
+   "k": "Üniversite sitesi",
+   "s": "temel",
+   "t": "2026-12-07T15:05"
+  },
+  "web:2b93a65dd0afa0e1": {
+   "k": "Üniversite sitesi",
+   "s": "temel",
+   "t": "2026-12-07T15:05"
+  },
+  "web:2bb390af4e4efd0d": {
+   "k": "Üniversite sitesi",
+   "s": "temel",
+   "t": "2026-12-07T15:05"
+  },
+  "web:2c361b95be989ae6": {
+   "k": "Üniversite sitesi",
+   "s": "temel",
+   "t": "2026-12-07T15:05"
+  },
+  "web:2e888b7df214c8a5": {
+   "k": "Üniversite sitesi",
+   "s": "temel",
+   "t": "2026-12-07T15:05"
+  },
+  "web:2f433e3c7ee7ad4e": {
+   "k": "Üniversite sitesi",
+   "s": "temel",
+   "t": "2026-12-07T15:05"
+  },
+  "web:307c1f3f4355e8ef": {
+   "k": "Üniversite sitesi",
+   "s": "temel",
+   "t": "2026-12-07T15:05"
+  },
+  "web:30ced0989ccff4e2": {
+   "k": "Üniversite sitesi",
+   "s": "temel",
+   "t": "2026-12-07T15:05"
+  },
+  "web:313a261688a279f1": {
+   "k": "Üniversite sitesi",
+   "s": "temel",
+   "t": "2026-12-07T15:05"
+  },
+  "web:319c34235ecb437f": {
+   "k": "Üniversite sitesi",
+   "s": "temel",
+   "t": "2026-12-07T15:05"
+  },
+  "web:331bc9f7272a3a65": {
+   "k": "Üniversite sitesi",
+   "s": "temel",
+   "t": "2026-12-07T15:05"
+  },
+  "web:3373c3cfe6ff39cb": {
+   "k": "Üniversite sitesi",
+   "s": "temel",
+   "t": "2026-12-07T15:05"
+  },
+  "web:345c2c4ad736c844": {
+   "k": "Üniversite sitesi",
+   "s": "temel",
+   "t": "2026-12-07T15:05"
+  },
+  "web:35995de6cf13d12e": {
+   "k": "Üniversite sitesi",
+   "s": "temel",
+   "t": "2026-12-07T15:05"
+  },
+  "web:35a35fe772160c6e": {
+   "k": "Üniversite sitesi",
+   "s": "temel",
+   "t": "2026-12-07T15:05"
+  },
+  "web:35e958d56eed312e": {
+   "k": "Üniversite sitesi",
+   "s": "temel",
+   "t": "2026-12-07T15:05"
+  },
+  "web:36332279313e4040": {
+   "k": "Üniversite sitesi",
+   "s": "temel",
+   "t": "2026-12-07T15:05"
+  },
+  "web:3668260e042d5bd2": {
+   "k": "Üniversite sitesi",
+   "s": "temel",
+   "t": "2026-12-07T15:05"
+  },
+  "web:36c88c6eb9fb4d16": {
+   "k": "Üniversite sitesi",
+   "s": "temel",
+   "t": "2026-12-07T15:05"
+  },
+  "web:36e217ccf512b181": {
+   "k": "Üniversite sitesi",
+   "s": "temel",
+   "t": "2026-12-07T15:05"
+  },
+  "web:375310e231331e3b": {
+   "k": "Üniversite sitesi",
+   "s": "temel",
+   "t": "2026-12-07T15:05"
+  },
+  "web:37e83a03894458ba": {
+   "k": "Üniversite sitesi",
+   "s": "temel",
+   "t": "2026-12-07T15:05"
+  },
+  "web:382523866d514974": {
+   "k": "Üniversite sitesi",
+   "s": "temel",
+   "t": "2026-12-07T15:05"
+  },
+  "web:38e83eae90b82a7f": {
+   "k": "Üniversite sitesi",
+   "s": "temel",
+   "t": "2026-12-07T15:05"
+  },
+  "web:3af8f0b453964971": {
+   "k": "Üniversite sitesi",
+   "s": "temel",
+   "t": "2026-12-07T15:05"
+  },
+  "web:3b4f0c61df3ebd72": {
+   "k": "Üniversite sitesi",
+   "s": "temel",
+   "t": "2026-12-07T15:05"
+  },
+  "web:3bdf5e7ed9ff6cb0": {
+   "k": "Üniversite sitesi",
+   "s": "temel",
+   "t": "2026-12-07T15:05"
+  },
+  "web:3d18f00bfc05c41f": {
+   "k": "Üniversite sitesi",
+   "s": "temel",
+   "t": "2026-12-07T15:05"
+  },
+  "web:3d5e4f01f09ea1e6": {
+   "k": "Üniversite sitesi",
+   "s": "temel",
+   "t": "2026-12-07T15:05"
+  },
+  "web:3e2d4dc64c442b56": {
+   "k": "Üniversite sitesi",
+   "s": "temel",
+   "t": "2026-12-07T15:05"
+  },
+  "web:3e4839abaa521937": {
+   "k": "Üniversite sitesi",
+   "s": "temel",
+   "t": "2026-12-07T15:05"
+  },
+  "web:3f731b49b313adb7": {
+   "k": "Üniversite sitesi",
+   "s": "temel",
+   "t": "2026-12-07T15:05"
+  },
+  "web:3fe1d184285d3c1e": {
+   "k": "Üniversite sitesi",
+   "s": "temel",
+   "t": "2026-12-07T15:05"
+  },
+  "web:403e730b62e9848d": {
+   "k": "Üniversite sitesi",
+   "s": "temel",
+   "t": "2026-12-07T15:05"
+  },
+  "web:40ccb17395d173fc": {
+   "k": "Üniversite sitesi",
+   "s": "temel",
+   "t": "2026-12-07T15:05"
+  },
+  "web:40d15954e347b004": {
+   "k": "Üniversite sitesi",
+   "s": "temel",
+   "t": "2026-12-07T15:05"
+  },
+  "web:416c01cfae38959b": {
+   "k": "Üniversite sitesi",
+   "s": "temel",
+   "t": "2026-12-07T15:05"
+  },
+  "web:41a6f6f3add8063b": {
+   "k": "Üniversite sitesi",
+   "s": "temel",
+   "t": "2026-12-07T15:05"
+  },
+  "web:4269b28d856d0ddd": {
+   "k": "Üniversite sitesi",
+   "s": "temel",
+   "t": "2026-12-07T15:05"
+  },
+  "web:43a00ca344feaaa2": {
+   "k": "Üniversite sitesi",
+   "s": "temel",
+   "t": "2026-12-07T15:05"
+  },
+  "web:456ba3ec1158b8c9": {
+   "k": "Üniversite sitesi",
+   "s": "temel",
+   "t": "2026-12-07T15:05"
+  },
+  "web:45790de8160d5b88": {
+   "k": "Üniversite sitesi",
+   "s": "temel",
+   "t": "2026-12-07T15:05"
+  },
+  "web:45960be17e16b00c": {
+   "k": "Üniversite sitesi",
+   "s": "temel",
+   "t": "2026-12-07T15:05"
+  },
+  "web:45cdba4f967a19f8": {
+   "k": "Üniversite sitesi",
+   "s": "temel",
+   "t": "2026-12-07T15:05"
+  },
+  "web:461a0649f4407de1": {
+   "k": "Üniversite sitesi",
+   "s": "temel",
+   "t": "2026-12-07T15:05"
+  },
+  "web:46e7ef0adb48bd30": {
+   "k": "Üniversite sitesi",
+   "s": "temel",
+   "t": "2026-12-07T15:05"
+  },
+  "web:48128dae1d97675c": {
+   "k": "Üniversite sitesi",
+   "s": "temel",
+   "t": "2026-12-07T15:05"
+  },
+  "web:4873a145709e1772": {
+   "k": "Üniversite sitesi",
+   "s": "temel",
+   "t": "2026-12-07T15:05"
+  },
+  "web:4a80f91dde297b4c": {
+   "k": "Üniversite sitesi",
+   "s": "temel",
+   "t": "2026-12-07T15:05"
+  },
+  "web:4cafad54ebc86004": {
+   "k": "Üniversite sitesi",
+   "s": "temel",
+   "t": "2026-12-07T15:05"
+  },
+  "web:4cbff49a6a183626": {
+   "k": "Üniversite sitesi",
+   "s": "temel",
+   "t": "2026-12-07T15:05"
+  },
+  "web:4dce7d7605e62b0a": {
+   "k": "Üniversite sitesi",
+   "s": "temel",
+   "t": "2026-12-07T15:05"
+  },
+  "web:4ffd83d3afd59b7e": {
+   "k": "Üniversite sitesi",
+   "s": "temel",
+   "t": "2026-12-07T15:05"
+  },
+  "web:50e4044bdf0dc75c": {
+   "k": "Üniversite sitesi",
+   "s": "temel",
+   "t": "2026-12-07T15:05"
+  },
+  "web:513b9bd1b06b1ac1": {
+   "k": "Üniversite sitesi",
+   "s": "temel",
+   "t": "2026-12-07T15:05"
+  },
+  "web:53b047cb6fe9ee67": {
+   "k": "Üniversite sitesi",
+   "s": "temel",
+   "t": "2026-12-07T15:05"
+  },
+  "web:53b605da6651af70": {
+   "k": "Üniversite sitesi",
+   "s": "temel",
+   "t": "2026-12-07T15:05"
+  },
+  "web:54e72cf451c29474": {
+   "k": "Üniversite sitesi",
+   "s": "temel",
+   "t": "2026-12-07T15:05"
+  },
+  "web:55226d3245df777c": {
+   "k": "Üniversite sitesi",
+   "s": "temel",
+   "t": "2026-12-07T15:05"
+  },
+  "web:55344b1799dceaf9": {
+   "k": "Üniversite sitesi",
+   "s": "temel",
+   "t": "2026-12-07T15:05"
+  },
+  "web:562b7bc33fd1b78c": {
+   "k": "Üniversite sitesi",
+   "s": "temel",
+   "t": "2026-12-07T15:05"
+  },
+  "web:5768fb807fc7edd2": {
+   "k": "Üniversite sitesi",
+   "s": "temel",
+   "t": "2026-12-07T15:05"
+  },
+  "web:57fb1d799fe04f7e": {
+   "k": "Üniversite sitesi",
+   "s": "temel",
+   "t": "2026-12-07T15:05"
+  },
+  "web:5805d852c67546e9": {
+   "k": "Üniversite sitesi",
+   "s": "temel",
+   "t": "2026-12-07T15:05"
+  },
+  "web:5a4b3bc50ffbddf6": {
+   "k": "Üniversite sitesi",
+   "s": "temel",
+   "t": "2026-12-07T15:05"
+  },
+  "web:5ad9adb7c7bc7912": {
+   "k": "Üniversite sitesi",
+   "s": "temel",
+   "t": "2026-12-07T15:05"
+  },
+  "web:5bac62d6b72bfca6": {
+   "k": "Üniversite sitesi",
+   "s": "temel",
+   "t": "2026-12-07T15:05"
+  },
+  "web:5c0430e983249165": {
+   "k": "Üniversite sitesi",
+   "s": "temel",
+   "t": "2026-12-07T15:05"
+  },
+  "web:5c58847d728f816d": {
+   "k": "Üniversite sitesi",
+   "s": "temel",
+   "t": "2026-12-07T15:05"
+  },
+  "web:5c9243d13fb24580": {
+   "k": "Üniversite sitesi",
+   "s": "temel",
+   "t": "2026-12-07T15:05"
+  },
+  "web:5cd7dc3b0aea20c9": {
+   "k": "Üniversite sitesi",
+   "s": "temel",
+   "t": "2026-12-07T15:05"
+  },
+  "web:5e1e3989087d9f13": {
+   "k": "Üniversite sitesi",
+   "s": "temel",
+   "t": "2026-12-07T15:05"
+  },
+  "web:5e3d7021a3508880": {
+   "k": "Üniversite sitesi",
+   "s": "temel",
+   "t": "2026-12-07T15:05"
+  },
+  "web:5e8879b45b91daee": {
+   "k": "Üniversite sitesi",
+   "s": "temel",
+   "t": "2026-12-07T15:05"
+  },
+  "web:5fc56115cfca6581": {
+   "k": "Üniversite sitesi",
+   "s": "temel",
+   "t": "2026-12-07T15:05"
+  },
+  "web:5fd5da352b6ddad3": {
+   "k": "Üniversite sitesi",
+   "s": "temel",
+   "t": "2026-12-07T15:05"
+  },
+  "web:602b0c6ffc7738dc": {
+   "k": "Üniversite sitesi",
+   "s": "temel",
+   "t": "2026-12-07T15:05"
+  },
+  "web:60b97682baa37ca0": {
+   "k": "Üniversite sitesi",
+   "s": "temel",
+   "t": "2026-12-07T15:05"
+  },
+  "web:6204b60d3d5268ba": {
+   "k": "Üniversite sitesi",
+   "s": "temel",
+   "t": "2026-12-07T15:05"
+  },
+  "web:62951e6ee082c90c": {
+   "k": "Üniversite sitesi",
+   "s": "temel",
+   "t": "2026-12-07T15:05"
+  },
+  "web:62be408e78e0fd4a": {
+   "k": "Üniversite sitesi",
+   "s": "temel",
+   "t": "2026-12-07T15:05"
+  },
+  "web:62bff64a8cfc6b84": {
+   "k": "Üniversite sitesi",
+   "s": "temel",
+   "t": "2026-12-07T15:05"
+  },
+  "web:64121ab4fe5887d2": {
+   "k": "Üniversite sitesi",
+   "s": "temel",
+   "t": "2026-12-07T15:05"
+  },
+  "web:64c27ff9e0c33274": {
+   "k": "Üniversite sitesi",
+   "s": "temel",
+   "t": "2026-12-07T15:05"
+  },
+  "web:64c6a3c448f7bb45": {
+   "k": "Üniversite sitesi",
+   "s": "temel",
+   "t": "2026-12-07T15:05"
+  },
+  "web:64f8e4198c7f136b": {
+   "k": "Üniversite sitesi",
+   "s": "temel",
+   "t": "2026-12-07T15:05"
+  },
+  "web:658cea80adc0b12a": {
+   "k": "Üniversite sitesi",
+   "s": "temel",
+   "t": "2026-12-07T15:05"
+  },
+  "web:65befc6bc2d13b2b": {
+   "k": "Üniversite sitesi",
+   "s": "temel",
+   "t": "2026-12-07T15:05"
+  },
+  "web:65e67ba35f2ac44a": {
+   "k": "Üniversite sitesi",
+   "s": "temel",
+   "t": "2026-12-07T15:05"
+  },
+  "web:66a6e15263b77a5a": {
+   "k": "Üniversite sitesi",
+   "s": "temel",
+   "t": "2026-12-07T15:05"
+  },
+  "web:66cf65e3ebcba5e3": {
+   "k": "Üniversite sitesi",
+   "s": "temel",
+   "t": "2026-12-07T15:05"
+  },
+  "web:66df792e2365b6ac": {
+   "k": "Üniversite sitesi",
+   "s": "temel",
+   "t": "2026-12-07T15:05"
+  },
+  "web:6713dd2f0fae0b7f": {
+   "k": "Üniversite sitesi",
+   "s": "temel",
+   "t": "2026-12-07T15:05"
+  },
+  "web:67632e5660204278": {
+   "k": "Üniversite sitesi",
+   "s": "temel",
+   "t": "2026-12-07T15:05"
+  },
+  "web:682a2f5eeab7a93e": {
+   "k": "Üniversite sitesi",
+   "s": "temel",
+   "t": "2026-12-07T15:05"
+  },
+  "web:689431122057f9c4": {
+   "k": "Üniversite sitesi",
+   "s": "temel",
+   "t": "2026-12-07T15:05"
+  },
+  "web:68e34e5181a22861": {
+   "k": "Üniversite sitesi",
+   "s": "temel",
+   "t": "2026-12-07T15:05"
+  },
+  "web:692e5c1af387cc3b": {
+   "k": "Üniversite sitesi",
+   "s": "temel",
+   "t": "2026-12-07T15:05"
+  },
+  "web:699e3635dec05beb": {
+   "k": "Üniversite sitesi",
+   "s": "temel",
+   "t": "2026-12-07T15:05"
+  },
+  "web:6a672e65582d26d8": {
+   "k": "Üniversite sitesi",
+   "s": "temel",
+   "t": "2026-12-07T15:05"
+  },
+  "web:6a80bf365dcb8df5": {
+   "k": "Üniversite sitesi",
+   "s": "temel",
+   "t": "2026-12-07T15:05"
+  },
+  "web:6b7a38b32cecf4ef": {
+   "k": "Üniversite sitesi",
+   "s": "temel",
+   "t": "2026-12-07T15:05"
+  },
+  "web:6be36ee713bb059c": {
+   "k": "Üniversite sitesi",
+   "s": "temel",
+   "t": "2026-12-07T15:05"
+  },
+  "web:6cb1e4871a51a6df": {
+   "k": "Üniversite sitesi",
+   "s": "temel",
+   "t": "2026-12-07T15:05"
+  },
+  "web:6e3d64c0e52aa2d8": {
+   "k": "Üniversite sitesi",
+   "s": "temel",
+   "t": "2026-12-07T15:05"
+  },
+  "web:6fada38c73020f73": {
+   "k": "Üniversite sitesi",
+   "s": "temel",
+   "t": "2026-12-07T15:05"
+  },
+  "web:7071454cb8c45b50": {
+   "k": "Üniversite sitesi",
+   "s": "temel",
+   "t": "2026-12-07T15:05"
+  },
+  "web:7098214921f29d74": {
+   "k": "Üniversite sitesi",
+   "s": "temel",
+   "t": "2026-12-07T15:05"
+  },
+  "web:71506830509ee8f7": {
+   "k": "Üniversite sitesi",
+   "s": "temel",
+   "t": "2026-12-07T15:05"
+  },
+  "web:7159b12315baddee": {
+   "k": "Üniversite sitesi",
+   "s": "temel",
+   "t": "2026-12-07T15:05"
+  },
+  "web:72cd766b62419005": {
+   "k": "Üniversite sitesi",
+   "s": "temel",
+   "t": "2026-12-07T15:05"
+  },
+  "web:73dbfdd70467fd49": {
+   "k": "Üniversite sitesi",
+   "s": "temel",
+   "t": "2026-12-07T15:05"
+  },
+  "web:74d46653ab27fa81": {
+   "k": "Üniversite sitesi",
+   "s": "temel",
+   "t": "2026-12-07T15:05"
+  },
+  "web:74e673ac20cbf1da": {
+   "k": "Üniversite sitesi",
+   "s": "temel",
+   "t": "2026-12-07T15:05"
+  },
+  "web:753aeb5c49b76dc2": {
+   "k": "Üniversite sitesi",
+   "s": "temel",
+   "t": "2026-12-07T15:05"
+  },
+  "web:7568dbb62ff04a1e": {
+   "k": "Üniversite sitesi",
+   "s": "temel",
+   "t": "2026-12-07T15:05"
+  },
+  "web:76a004b864781a82": {
+   "k": "Üniversite sitesi",
+   "s": "temel",
+   "t": "2026-12-07T15:05"
+  },
+  "web:775453f0a7631cdb": {
+   "k": "Üniversite sitesi",
+   "s": "temel",
+   "t": "2026-12-07T15:05"
+  },
+  "web:77a5b62fb33b4bdd": {
+   "k": "Üniversite sitesi",
+   "s": "temel",
+   "t": "2026-12-07T15:05"
+  },
+  "web:7889678471e017d4": {
+   "k": "Üniversite sitesi",
+   "s": "temel",
+   "t": "2026-12-07T15:05"
+  },
+  "web:789df54213c5c7f1": {
+   "k": "Üniversite sitesi",
+   "s": "temel",
+   "t": "2026-12-07T15:05"
+  },
+  "web:7a0345deb0a2f33f": {
+   "k": "Üniversite sitesi",
+   "s": "temel",
+   "t": "2026-12-07T15:05"
+  },
+  "web:7a119d03ac70e0e6": {
+   "k": "Üniversite sitesi",
+   "s": "temel",
+   "t": "2026-12-07T15:05"
+  },
+  "web:7a26d8cb4bade12c": {
+   "k": "Üniversite sitesi",
+   "s": "temel",
+   "t": "2026-12-07T15:05"
+  },
+  "web:7a62b2d5edebbaf3": {
+   "k": "Üniversite sitesi",
+   "s": "temel",
+   "t": "2026-12-07T15:05"
+  },
+  "web:7b3a03a3d2015f10": {
+   "k": "Üniversite sitesi",
+   "s": "temel",
+   "t": "2026-12-07T15:05"
+  },
+  "web:7b3f35cea48c99a7": {
+   "k": "Üniversite sitesi",
+   "s": "temel",
+   "t": "2026-12-07T15:05"
+  },
+  "web:7d4d5b2e9e78abae": {
+   "k": "Üniversite sitesi",
+   "s": "temel",
+   "t": "2026-12-07T15:05"
+  },
+  "web:7d6b11cb83d9d696": {
+   "k": "Üniversite sitesi",
+   "s": "temel",
+   "t": "2026-12-07T15:05"
+  },
+  "web:7e0a92ab621ab3fa": {
+   "k": "Üniversite sitesi",
+   "s": "temel",
+   "t": "2026-12-07T15:05"
+  },
+  "web:7e0b91fb49996c19": {
+   "k": "Üniversite sitesi",
+   "s": "temel",
+   "t": "2026-12-07T15:05"
+  },
+  "web:7e861694c2301152": {
+   "k": "Üniversite sitesi",
+   "s": "temel",
+   "t": "2026-12-07T15:05"
+  },
+  "web:7eb5c23e71ebf16d": {
+   "k": "Üniversite sitesi",
+   "s": "temel",
+   "t": "2026-12-07T15:05"
+  },
+  "web:7ec0486dbcc5e2ff": {
+   "k": "Üniversite sitesi",
+   "s": "temel",
+   "t": "2026-12-07T15:05"
+  },
+  "web:7f47409183b45eba": {
+   "k": "Üniversite sitesi",
+   "s": "temel",
+   "t": "2026-12-07T15:05"
+  },
+  "web:7f4ed81a3527bf57": {
+   "k": "Üniversite sitesi",
+   "s": "temel",
+   "t": "2026-12-07T15:05"
+  },
+  "web:7f54d1f4c8b766b5": {
+   "k": "Üniversite sitesi",
+   "s": "temel",
+   "t": "2026-12-07T15:05"
+  },
+  "web:7f6d419c82d69ce0": {
+   "k": "Üniversite sitesi",
+   "s": "temel",
+   "t": "2026-12-07T15:05"
+  },
+  "web:8022cb2c8aacb83d": {
+   "k": "Üniversite sitesi",
+   "s": "temel",
+   "t": "2026-12-07T15:05"
+  },
+  "web:807a236315266a19": {
+   "k": "Üniversite sitesi",
+   "s": "temel",
+   "t": "2026-12-07T15:05"
+  },
+  "web:808ed7985e7d0267": {
+   "k": "Üniversite sitesi",
+   "s": "temel",
+   "t": "2026-12-07T15:05"
+  },
+  "web:81c0f8a122fffbd0": {
+   "k": "Üniversite sitesi",
+   "s": "temel",
+   "t": "2026-12-07T15:05"
+  },
+  "web:81e51fb6dfbe8356": {
+   "k": "Üniversite sitesi",
+   "s": "temel",
+   "t": "2026-12-07T15:05"
+  },
+  "web:82a04992d1b8630d": {
+   "k": "Üniversite sitesi",
+   "s": "temel",
+   "t": "2026-12-07T15:05"
+  },
+  "web:82c82f4ad3f09ab3": {
+   "k": "Üniversite sitesi",
+   "s": "temel",
+   "t": "2026-12-07T15:05"
+  },
+  "web:83133dffc47d771e": {
+   "k": "Üniversite sitesi",
+   "s": "temel",
+   "t": "2026-12-07T15:05"
+  },
+  "web:83b49c663885cc34": {
+   "k": "Üniversite sitesi",
+   "s": "temel",
+   "t": "2026-12-07T15:05"
+  },
+  "web:842029cc2ff32984": {
+   "k": "Üniversite sitesi",
+   "s": "temel",
+   "t": "2026-12-07T15:05"
+  },
+  "web:8517564ddfac1393": {
+   "k": "Üniversite sitesi",
+   "s": "temel",
+   "t": "2026-12-07T15:05"
+  },
+  "web:852e299e3ed4427b": {
+   "k": "Üniversite sitesi",
+   "s": "temel",
+   "t": "2026-12-07T15:05"
+  },
+  "web:855a34b92c764698": {
+   "k": "Üniversite sitesi",
+   "s": "temel",
+   "t": "2026-12-07T15:05"
+  },
+  "web:86122d7098c85a04": {
+   "k": "Üniversite sitesi",
+   "s": "temel",
+   "t": "2026-12-07T15:05"
+  },
+  "web:861ccfb86fdb6297": {
+   "k": "Üniversite sitesi",
+   "s": "temel",
+   "t": "2026-12-07T15:05"
+  },
+  "web:8695bc4a033aefe9": {
+   "k": "Üniversite sitesi",
+   "s": "temel",
+   "t": "2026-12-07T15:05"
+  },
+  "web:872a35d84fefe795": {
+   "k": "Üniversite sitesi",
+   "s": "temel",
+   "t": "2026-12-07T15:05"
+  },
+  "web:879d457dace20741": {
+   "k": "Üniversite sitesi",
+   "s": "temel",
+   "t": "2026-12-07T15:05"
+  },
+  "web:881d967bd15d3cfb": {
+   "k": "Üniversite sitesi",
+   "s": "temel",
+   "t": "2026-12-07T15:05"
+  },
+  "web:884d1d062cbfeb36": {
+   "k": "Üniversite sitesi",
+   "s": "temel",
+   "t": "2026-12-07T15:05"
+  },
+  "web:8868a2af4cb7ea17": {
+   "k": "Üniversite sitesi",
+   "s": "temel",
+   "t": "2026-12-07T15:05"
+  },
+  "web:88c1046028dd0f75": {
+   "k": "Üniversite sitesi",
+   "s": "temel",
+   "t": "2026-12-07T15:05"
+  },
+  "web:897325e3c7eb0f8e": {
+   "k": "Üniversite sitesi",
+   "s": "temel",
+   "t": "2026-12-07T15:05"
+  },
+  "web:89d3959ffda88416": {
+   "k": "Üniversite sitesi",
+   "s": "temel",
+   "t": "2026-12-07T15:05"
+  },
+  "web:8a2af1944ab1f1c2": {
+   "k": "Üniversite sitesi",
+   "s": "temel",
+   "t": "2026-12-07T15:05"
+  },
+  "web:8a3eab7495cd0469": {
+   "k": "Üniversite sitesi",
+   "s": "temel",
+   "t": "2026-12-07T15:05"
+  },
+  "web:8af7bd320cdd94f5": {
+   "k": "Üniversite sitesi",
+   "s": "temel",
+   "t": "2026-12-07T15:05"
+  },
+  "web:8b21d684f177e2e6": {
+   "k": "Üniversite sitesi",
+   "s": "temel",
+   "t": "2026-12-07T15:05"
+  },
+  "web:8b64e4f284e59f51": {
+   "k": "Üniversite sitesi",
+   "s": "temel",
+   "t": "2026-12-07T15:05"
+  },
+  "web:8c0838795f50c297": {
+   "k": "Üniversite sitesi",
+   "s": "temel",
+   "t": "2026-12-07T15:05"
+  },
+  "web:8c436936b9094f60": {
+   "k": "Üniversite sitesi",
+   "s": "temel",
+   "t": "2026-12-07T15:05"
+  },
+  "web:8c5fc3e9fc3af1e5": {
+   "k": "Üniversite sitesi",
+   "s": "temel",
+   "t": "2026-12-07T15:05"
+  },
+  "web:8c936f7b73c45f0d": {
+   "k": "Üniversite sitesi",
+   "s": "temel",
+   "t": "2026-12-07T15:05"
+  },
+  "web:8cac57057b063754": {
+   "k": "Üniversite sitesi",
+   "s": "temel",
+   "t": "2026-12-07T15:05"
+  },
+  "web:8d86652b5d875408": {
+   "k": "Üniversite sitesi",
+   "s": "temel",
+   "t": "2026-12-07T15:05"
+  },
+  "web:8e6ada2cc75f3bf5": {
+   "k": "Üniversite sitesi",
+   "s": "temel",
+   "t": "2026-12-07T15:05"
+  },
+  "web:8f09280df9fe3b5d": {
+   "k": "Üniversite sitesi",
+   "s": "temel",
+   "t": "2026-12-07T15:05"
+  },
+  "web:8f255f56fb7d0312": {
+   "k": "Üniversite sitesi",
+   "s": "temel",
+   "t": "2026-12-07T15:05"
+  },
+  "web:8fed494a8f462a9d": {
+   "k": "Üniversite sitesi",
+   "s": "temel",
+   "t": "2026-12-07T15:05"
+  },
+  "web:9060d41363f4be9b": {
+   "k": "Üniversite sitesi",
+   "s": "temel",
+   "t": "2026-12-07T15:05"
+  },
+  "web:90809a1dfaf84e3d": {
+   "k": "Üniversite sitesi",
+   "s": "temel",
+   "t": "2026-12-07T15:05"
+  },
+  "web:90919ef62acf65f9": {
+   "k": "Üniversite sitesi",
+   "s": "temel",
+   "t": "2026-12-07T15:05"
+  },
+  "web:90adcbf07853a647": {
+   "k": "Üniversite sitesi",
+   "s": "temel",
+   "t": "2026-12-07T15:05"
+  },
+  "web:93135c96e699da37": {
+   "k": "Üniversite sitesi",
+   "s": "temel",
+   "t": "2026-12-07T15:05"
+  },
+  "web:93264a71fc4a2dfb": {
+   "k": "Üniversite sitesi",
+   "s": "temel",
+   "t": "2026-12-07T15:05"
+  },
+  "web:93e80f52c2bdc619": {
+   "k": "Üniversite sitesi",
+   "s": "temel",
+   "t": "2026-12-07T15:05"
+  },
+  "web:93f9140200560369": {
+   "k": "Üniversite sitesi",
+   "s": "temel",
+   "t": "2026-12-07T15:05"
+  },
+  "web:94d0a296f2e268f2": {
+   "k": "Üniversite sitesi",
+   "s": "temel",
+   "t": "2026-12-07T15:05"
+  },
+  "web:958a91b3c8d7ab3a": {
+   "k": "Üniversite sitesi",
+   "s": "temel",
+   "t": "2026-12-07T15:05"
+  },
+  "web:959e751eacacfa34": {
+   "k": "Üniversite sitesi",
+   "s": "temel",
+   "t": "2026-12-07T15:05"
+  },
+  "web:95c4234fe7e31c52": {
+   "k": "Üniversite sitesi",
+   "s": "temel",
+   "t": "2026-12-07T15:05"
+  },
+  "web:9807c71c7fd334af": {
+   "k": "Üniversite sitesi",
+   "s": "temel",
+   "t": "2026-12-07T15:05"
+  },
+  "web:999306596e1c4411": {
+   "k": "Üniversite sitesi",
+   "s": "temel",
+   "t": "2026-12-07T15:05"
+  },
+  "web:9b3fa31f3e2bebc3": {
+   "k": "Üniversite sitesi",
+   "s": "temel",
+   "t": "2026-12-07T15:05"
+  },
+  "web:9c225a37fe21c01b": {
+   "k": "Üniversite sitesi",
+   "s": "temel",
+   "t": "2026-12-07T15:05"
+  },
+  "web:9c881d8cbb17cd68": {
+   "k": "Üniversite sitesi",
+   "s": "temel",
+   "t": "2026-12-07T15:05"
+  },
+  "web:9ce2822848131b13": {
+   "k": "Üniversite sitesi",
+   "s": "temel",
+   "t": "2026-12-07T15:05"
+  },
+  "web:9d82855f7bcff47d": {
+   "k": "Üniversite sitesi",
+   "s": "temel",
+   "t": "2026-12-07T15:05"
+  },
+  "web:9dd8056aa1cb5d68": {
+   "k": "Üniversite sitesi",
+   "s": "temel",
+   "t": "2026-12-07T15:05"
+  },
+  "web:9e357713077c0e65": {
+   "k": "Üniversite sitesi",
+   "s": "temel",
+   "t": "2026-12-07T15:05"
+  },
+  "web:9e40572bb2261486": {
+   "k": "Üniversite sitesi",
+   "s": "temel",
+   "t": "2026-12-07T15:05"
+  },
+  "web:9e8d44c99a925bcb": {
+   "k": "Üniversite sitesi",
+   "s": "temel",
+   "t": "2026-12-07T15:05"
+  },
+  "web:9ec82759576c2e1f": {
+   "k": "Üniversite sitesi",
+   "s": "temel",
+   "t": "2026-12-07T15:05"
+  },
+  "web:9f2c1bb1ed9db804": {
+   "k": "Üniversite sitesi",
+   "s": "temel",
+   "t": "2026-12-07T15:05"
+  },
+  "web:a12a2fa08973b209": {
+   "k": "Üniversite sitesi",
+   "s": "temel",
+   "t": "2026-12-07T15:05"
+  },
+  "web:a220453dde24a7d8": {
+   "k": "Üniversite sitesi",
+   "s": "temel",
+   "t": "2026-12-07T15:05"
+  },
+  "web:a23412a3fe0df9de": {
+   "k": "Üniversite sitesi",
+   "s": "temel",
+   "t": "2026-12-07T15:05"
+  },
+  "web:a28d735e57afa59b": {
+   "k": "Üniversite sitesi",
+   "s": "temel",
+   "t": "2026-12-07T15:05"
+  },
+  "web:a2d20225894fa770": {
+   "k": "Üniversite sitesi",
+   "s": "temel",
+   "t": "2026-12-07T15:05"
+  },
+  "web:a2f59c2004010fa6": {
+   "k": "Üniversite sitesi",
+   "s": "temel",
+   "t": "2026-12-07T15:05"
+  },
+  "web:a37bfe57fe93b794": {
+   "k": "Üniversite sitesi",
+   "s": "temel",
+   "t": "2026-12-07T15:05"
+  },
+  "web:a6547bde561497ba": {
+   "k": "Üniversite sitesi",
+   "s": "temel",
+   "t": "2026-12-07T15:05"
+  },
+  "web:a6bf277047f6d3bb": {
+   "k": "Üniversite sitesi",
+   "s": "temel",
+   "t": "2026-12-07T15:05"
+  },
+  "web:a7920b7c3aab3ce9": {
+   "k": "Üniversite sitesi",
+   "s": "temel",
+   "t": "2026-12-07T15:05"
+  },
+  "web:a7c4af54571b81db": {
+   "k": "Üniversite sitesi",
+   "s": "temel",
+   "t": "2026-12-07T15:05"
+  },
+  "web:a8184b25cd50e9e4": {
+   "k": "Üniversite sitesi",
+   "s": "temel",
+   "t": "2026-12-07T15:05"
+  },
+  "web:a8c43a04c78271c9": {
+   "k": "Üniversite sitesi",
+   "s": "temel",
+   "t": "2026-12-07T15:05"
+  },
+  "web:a8ef701d2cbc45c9": {
+   "k": "Üniversite sitesi",
+   "s": "temel",
+   "t": "2026-12-07T15:05"
+  },
+  "web:a9cb201566f8c4f5": {
+   "k": "Üniversite sitesi",
+   "s": "temel",
+   "t": "2026-12-07T15:05"
+  },
+  "web:aa08827bfd73db7d": {
+   "k": "Üniversite sitesi",
+   "s": "temel",
+   "t": "2026-12-07T15:05"
+  },
+  "web:aae1cdba94c0f77c": {
+   "k": "Üniversite sitesi",
+   "s": "temel",
+   "t": "2026-12-07T15:05"
+  },
+  "web:acde43a1eb783839": {
+   "k": "Üniversite sitesi",
+   "s": "temel",
+   "t": "2026-12-07T15:05"
+  },
+  "web:acff6ad1bffa6f38": {
+   "k": "Üniversite sitesi",
+   "s": "temel",
+   "t": "2026-12-07T15:05"
+  },
+  "web:ad3c6c825e6dfc2d": {
+   "k": "Üniversite sitesi",
+   "s": "temel",
+   "t": "2026-12-07T15:05"
+  },
+  "web:ad7c21db5858db3c": {
+   "k": "Üniversite sitesi",
+   "s": "temel",
+   "t": "2026-12-07T15:05"
+  },
+  "web:af3ba5e13cc2c405": {
+   "k": "Üniversite sitesi",
+   "s": "temel",
+   "t": "2026-12-07T15:05"
+  },
+  "web:afe9f1a6c21deb3e": {
+   "k": "Üniversite sitesi",
+   "s": "temel",
+   "t": "2026-12-07T15:05"
+  },
+  "web:b06f67ef52df5138": {
+   "k": "Üniversite sitesi",
+   "s": "temel",
+   "t": "2026-12-07T15:05"
+  },
+  "web:b0b682fddb8bf67d": {
+   "k": "Üniversite sitesi",
+   "s": "temel",
+   "t": "2026-12-07T15:05"
+  },
+  "web:b4b1a22a92743064": {
+   "k": "Üniversite sitesi",
+   "s": "temel",
+   "t": "2026-12-07T15:05"
+  },
+  "web:b4dbe73ed7b45959": {
+   "k": "Üniversite sitesi",
+   "s": "temel",
+   "t": "2026-12-07T15:05"
+  },
+  "web:b56abca67ede6998": {
+   "k": "Üniversite sitesi",
+   "s": "temel",
+   "t": "2026-12-07T15:05"
+  },
+  "web:b7111ea9ebf5a12d": {
+   "k": "Üniversite sitesi",
+   "s": "temel",
+   "t": "2026-12-07T15:05"
+  },
+  "web:b85617c3e492fdbc": {
+   "k": "Üniversite sitesi",
+   "s": "temel",
+   "t": "2026-12-07T15:05"
+  },
+  "web:ba41de3762e3a808": {
+   "k": "Üniversite sitesi",
+   "s": "temel",
+   "t": "2026-12-07T15:05"
+  },
+  "web:ba72fb0b3deff4d6": {
+   "k": "Üniversite sitesi",
+   "s": "temel",
+   "t": "2026-12-07T15:05"
+  },
+  "web:bc257cd70ae0d8e3": {
+   "k": "Üniversite sitesi",
+   "s": "temel",
+   "t": "2026-12-07T15:05"
+  },
+  "web:bc48b4d4f630ccc7": {
+   "k": "Üniversite sitesi",
+   "s": "temel",
+   "t": "2026-12-07T15:05"
+  },
+  "web:bd3639e44f0dee26": {
+   "k": "Üniversite sitesi",
+   "s": "temel",
+   "t": "2026-12-07T15:05"
+  },
+  "web:be6e891ef0832bc5": {
+   "k": "Üniversite sitesi",
+   "s": "temel",
+   "t": "2026-12-07T15:05"
+  },
+  "web:be6f4bf9019049a5": {
+   "k": "Üniversite sitesi",
+   "s": "temel",
+   "t": "2026-12-07T15:05"
+  },
+  "web:bf3672d869d78351": {
+   "k": "Üniversite sitesi",
+   "s": "temel",
+   "t": "2026-12-07T15:05"
+  },
+  "web:c02079f1085273ab": {
+   "k": "Üniversite sitesi",
+   "s": "temel",
+   "t": "2026-12-07T15:05"
+  },
+  "web:c07ea756e46e852b": {
+   "k": "Üniversite sitesi",
+   "s": "temel",
+   "t": "2026-12-07T15:05"
+  },
+  "web:c0be42413103fb92": {
+   "k": "Üniversite sitesi",
+   "s": "temel",
+   "t": "2026-12-07T15:05"
+  },
+  "web:c16ba47481eef202": {
+   "k": "Üniversite sitesi",
+   "s": "temel",
+   "t": "2026-12-07T15:05"
+  },
+  "web:c214991d3f62efdc": {
+   "k": "Üniversite sitesi",
+   "s": "temel",
+   "t": "2026-12-07T15:05"
+  },
+  "web:c261e128ded4913a": {
+   "k": "Üniversite sitesi",
+   "s": "temel",
+   "t": "2026-12-07T15:05"
+  },
+  "web:c2e519dc7ab250c0": {
+   "k": "Üniversite sitesi",
+   "s": "temel",
+   "t": "2026-12-07T15:05"
+  },
+  "web:c2f52297d58593c7": {
+   "k": "Üniversite sitesi",
+   "s": "temel",
+   "t": "2026-12-07T15:05"
+  },
+  "web:c54611593bc14eef": {
+   "k": "Üniversite sitesi",
+   "s": "temel",
+   "t": "2026-12-07T15:05"
+  },
+  "web:c6ba1163367def34": {
+   "k": "Üniversite sitesi",
+   "s": "temel",
+   "t": "2026-12-07T15:05"
+  },
+  "web:c6c57c0b47432641": {
+   "k": "Üniversite sitesi",
+   "s": "temel",
+   "t": "2026-12-07T15:05"
+  },
+  "web:c76259be54901a98": {
+   "k": "Üniversite sitesi",
+   "s": "temel",
+   "t": "2026-12-07T15:05"
+  },
+  "web:c7992d216c713633": {
+   "k": "Üniversite sitesi",
+   "s": "temel",
+   "t": "2026-12-07T15:05"
+  },
+  "web:c85dcca353112055": {
+   "k": "Üniversite sitesi",
+   "s": "temel",
+   "t": "2026-12-07T15:05"
+  },
+  "web:c86f36da26020a52": {
+   "k": "Üniversite sitesi",
+   "s": "temel",
+   "t": "2026-12-07T15:05"
+  },
+  "web:c9b6776f508de285": {
+   "k": "Üniversite sitesi",
+   "s": "temel",
+   "t": "2026-12-07T15:05"
+  },
+  "web:c9e4a4b57b2eb998": {
+   "k": "Üniversite sitesi",
+   "s": "temel",
+   "t": "2026-12-07T15:05"
+  },
+  "web:ca16a25eaece95cf": {
+   "k": "Üniversite sitesi",
+   "s": "temel",
+   "t": "2026-12-07T15:05"
+  },
+  "web:ca40a6ff9e92f7c8": {
+   "k": "Üniversite sitesi",
+   "s": "temel",
+   "t": "2026-12-07T15:05"
+  },
+  "web:ca6dbf319d32b6c3": {
+   "k": "Üniversite sitesi",
+   "s": "temel",
+   "t": "2026-12-07T15:05"
+  },
+  "web:ca7834696f5d62da": {
+   "k": "Üniversite sitesi",
+   "s": "temel",
+   "t": "2026-12-07T15:05"
+  },
+  "web:ca87d1e56ddd9b95": {
+   "k": "Üniversite sitesi",
+   "s": "temel",
+   "t": "2026-12-07T15:05"
+  },
+  "web:ca9bd47ad9466dd1": {
+   "k": "Üniversite sitesi",
+   "s": "temel",
+   "t": "2026-12-07T15:05"
+  },
+  "web:cab36f85ec504d85": {
+   "k": "Üniversite sitesi",
+   "s": "temel",
+   "t": "2026-12-07T15:05"
+  },
+  "web:ccc51b80cc718ede": {
+   "k": "Üniversite sitesi",
+   "s": "temel",
+   "t": "2026-12-07T15:05"
+  },
+  "web:cd8847420476be68": {
+   "k": "Üniversite sitesi",
+   "s": "temel",
+   "t": "2026-12-07T15:05"
+  },
+  "web:cf1354efacb1e297": {
+   "k": "Üniversite sitesi",
+   "s": "temel",
+   "t": "2026-12-07T15:05"
+  },
+  "web:cf2ae3f53fc16869": {
+   "k": "Üniversite sitesi",
+   "s": "temel",
+   "t": "2026-12-07T15:05"
+  },
+  "web:d05b49a6a561a177": {
+   "k": "Üniversite sitesi",
+   "s": "temel",
+   "t": "2026-12-07T15:05"
+  },
+  "web:d212a9b5c2b0fbbf": {
+   "k": "Üniversite sitesi",
+   "s": "temel",
+   "t": "2026-12-07T15:05"
+  },
+  "web:d23e1480e40621eb": {
+   "k": "Üniversite sitesi",
+   "s": "temel",
+   "t": "2026-12-07T15:05"
+  },
+  "web:d34f4950238fd84a": {
+   "k": "Üniversite sitesi",
+   "s": "temel",
+   "t": "2026-12-07T15:05"
+  },
+  "web:d36b8f65d65b9614": {
+   "k": "Üniversite sitesi",
+   "s": "temel",
+   "t": "2026-12-07T15:05"
+  },
+  "web:d395ca3091a745d9": {
+   "k": "Üniversite sitesi",
+   "s": "temel",
+   "t": "2026-12-07T15:05"
+  },
+  "web:d3ba1bc0cb4ff982": {
+   "k": "Üniversite sitesi",
+   "s": "temel",
+   "t": "2026-12-07T15:05"
+  },
+  "web:d3f7b4ca779cf18e": {
+   "k": "Üniversite sitesi",
+   "s": "temel",
+   "t": "2026-12-07T15:05"
+  },
+  "web:d4014505ee03bda0": {
+   "k": "Üniversite sitesi",
+   "s": "temel",
+   "t": "2026-12-07T15:05"
+  },
+  "web:d443e1afce0f1fbf": {
+   "k": "Üniversite sitesi",
+   "s": "temel",
+   "t": "2026-12-07T15:05"
+  },
+  "web:d4a5783dcb1a428a": {
+   "k": "Üniversite sitesi",
+   "s": "temel",
+   "t": "2026-12-07T15:05"
+  },
+  "web:d508fe5845e7a4fd": {
+   "k": "Üniversite sitesi",
+   "s": "temel",
+   "t": "2026-12-07T15:05"
+  },
+  "web:d5e365e5e9c7426f": {
+   "k": "Üniversite sitesi",
+   "s": "temel",
+   "t": "2026-12-07T15:05"
+  },
+  "web:d625ec8a11829289": {
+   "k": "Üniversite sitesi",
+   "s": "temel",
+   "t": "2026-12-07T15:05"
+  },
+  "web:d8473b9633d1135d": {
+   "k": "Üniversite sitesi",
+   "s": "temel",
+   "t": "2026-12-07T15:05"
+  },
+  "web:d951c796911a1b86": {
+   "k": "Üniversite sitesi",
+   "s": "temel",
+   "t": "2026-12-07T15:05"
+  },
+  "web:d9e1f006b3023e64": {
+   "k": "Üniversite sitesi",
+   "s": "temel",
+   "t": "2026-12-07T15:05"
+  },
+  "web:da094205fe1c4f1f": {
+   "k": "Üniversite sitesi",
+   "s": "temel",
+   "t": "2026-12-07T15:05"
+  },
+  "web:da1c19b171d827df": {
+   "k": "Üniversite sitesi",
+   "s": "temel",
+   "t": "2026-12-07T15:05"
+  },
+  "web:da4f7ff47f5a771e": {
+   "k": "Üniversite sitesi",
+   "s": "temel",
+   "t": "2026-12-07T15:05"
+  },
+  "web:daee8233d3866c2f": {
+   "k": "Üniversite sitesi",
+   "s": "temel",
+   "t": "2026-12-07T15:05"
+  },
+  "web:db9787b33195c7fe": {
+   "k": "Üniversite sitesi",
+   "s": "temel",
+   "t": "2026-12-07T15:05"
+  },
+  "web:dbfa90dc614acc32": {
+   "k": "Üniversite sitesi",
+   "s": "temel",
+   "t": "2026-12-07T15:05"
+  },
+  "web:dcf11566dbc9d2fe": {
+   "k": "Üniversite sitesi",
+   "s": "temel",
+   "t": "2026-12-07T15:05"
+  },
+  "web:ddf80f7b3edd7ec2": {
+   "k": "Üniversite sitesi",
+   "s": "temel",
+   "t": "2026-12-07T15:05"
+  },
+  "web:de441b34838e09a6": {
+   "k": "Üniversite sitesi",
+   "s": "temel",
+   "t": "2026-12-07T15:05"
+  },
+  "web:df559e052d3e6c08": {
+   "k": "Üniversite sitesi",
+   "s": "temel",
+   "t": "2026-12-07T15:05"
+  },
+  "web:dfb1900a254cba45": {
+   "k": "Üniversite sitesi",
+   "s": "temel",
+   "t": "2026-12-07T15:05"
+  },
+  "web:e10f4be5d54d8133": {
+   "k": "Üniversite sitesi",
+   "s": "temel",
+   "t": "2026-12-07T15:05"
+  },
+  "web:e2082742b2d36a3c": {
+   "k": "Üniversite sitesi",
+   "s": "temel",
+   "t": "2026-12-07T15:05"
+  },
+  "web:e3fa8daa5eb65e94": {
+   "k": "Üniversite sitesi",
+   "s": "temel",
+   "t": "2026-12-07T15:05"
+  },
+  "web:e52781b0bb4f9813": {
+   "k": "Üniversite sitesi",
+   "s": "temel",
+   "t": "2026-12-07T15:05"
+  },
+  "web:e653d45fb11a0647": {
+   "k": "Üniversite sitesi",
+   "s": "temel",
+   "t": "2026-12-07T15:05"
+  },
+  "web:e69ab12a0b591a2a": {
+   "k": "Üniversite sitesi",
+   "s": "temel",
+   "t": "2026-12-07T15:05"
+  },
+  "web:e789e3c02c1e5a4a": {
+   "k": "Üniversite sitesi",
+   "s": "temel",
+   "t": "2026-12-07T15:05"
+  },
+  "web:e866ff2673172d0b": {
+   "k": "Üniversite sitesi",
+   "s": "temel",
+   "t": "2026-12-07T15:05"
+  },
+  "web:e87db846377eebda": {
+   "k": "Üniversite sitesi",
+   "s": "temel",
+   "t": "2026-12-07T15:05"
+  },
+  "web:e93c6e3fdfa27de2": {
+   "k": "Üniversite sitesi",
+   "s": "temel",
+   "t": "2026-12-07T15:05"
+  },
+  "web:ea8ac2da3b02dece": {
+   "k": "Üniversite sitesi",
+   "s": "temel",
+   "t": "2026-12-07T15:05"
+  },
+  "web:eacb72847d5fd8db": {
+   "k": "Üniversite sitesi",
+   "s": "temel",
+   "t": "2026-12-07T15:05"
+  },
+  "web:eb6a27b05ca2e588": {
+   "k": "Üniversite sitesi",
+   "s": "temel",
+   "t": "2026-12-07T15:05"
+  },
+  "web:ecbeeb5d422d5683": {
+   "k": "Üniversite sitesi",
+   "s": "temel",
+   "t": "2026-12-07T15:05"
+  },
+  "web:ed5f27f68792b4f5": {
+   "k": "Üniversite sitesi",
+   "s": "temel",
+   "t": "2026-12-07T15:05"
+  },
+  "web:eda8b9d0c5e4a1b8": {
+   "k": "Üniversite sitesi",
+   "s": "temel",
+   "t": "2026-12-07T15:05"
+  },
+  "web:edacd71a76aed092": {
+   "k": "Üniversite sitesi",
+   "s": "temel",
+   "t": "2026-12-07T15:05"
+  },
+  "web:ee31030b76007eda": {
+   "k": "Üniversite sitesi",
+   "s": "temel",
+   "t": "2026-12-07T15:05"
+  },
+  "web:ee4669fedac2c397": {
+   "k": "Üniversite sitesi",
+   "s": "temel",
+   "t": "2026-12-07T15:05"
+  },
+  "web:ee7dbc696bbc8463": {
+   "k": "Üniversite sitesi",
+   "s": "temel",
+   "t": "2026-12-07T15:05"
+  },
+  "web:ef29117598165ca0": {
+   "k": "Üniversite sitesi",
+   "s": "temel",
+   "t": "2026-12-07T15:05"
+  },
+  "web:ef918d9d75314d35": {
+   "k": "Üniversite sitesi",
+   "s": "temel",
+   "t": "2026-12-07T15:05"
+  },
+  "web:eff04eebafa16876": {
+   "k": "Üniversite sitesi",
+   "s": "temel",
+   "t": "2026-12-07T15:05"
+  },
+  "web:f001795e748d177e": {
+   "k": "Üniversite sitesi",
+   "s": "temel",
+   "t": "2026-12-07T15:05"
+  },
+  "web:f0977d3fb4577ad3": {
+   "k": "Üniversite sitesi",
+   "s": "temel",
+   "t": "2026-12-07T15:05"
+  },
+  "web:f2a3bf155f337b5a": {
+   "k": "Üniversite sitesi",
+   "s": "temel",
+   "t": "2026-12-07T15:05"
+  },
+  "web:f2bbca830e389336": {
+   "k": "Üniversite sitesi",
+   "s": "temel",
+   "t": "2026-12-07T15:05"
+  },
+  "web:f2e7e08c87d59420": {
+   "k": "Üniversite sitesi",
+   "s": "temel",
+   "t": "2026-12-07T15:05"
+  },
+  "web:f2f4e665a3bb107e": {
+   "k": "Üniversite sitesi",
+   "s": "temel",
+   "t": "2026-12-07T15:05"
+  },
+  "web:f35114b04af374b8": {
+   "k": "Üniversite sitesi",
+   "s": "temel",
+   "t": "2026-12-07T15:05"
+  },
+  "web:f45f66443d47340f": {
+   "k": "Üniversite sitesi",
+   "s": "temel",
+   "t": "2026-12-07T15:05"
+  },
+  "web:f49db1b63f009efe": {
+   "k": "Üniversite sitesi",
+   "s": "temel",
+   "t": "2026-12-07T15:05"
+  },
+  "web:f50f45e12dffa2a9": {
+   "k": "Üniversite sitesi",
+   "s": "temel",
+   "t": "2026-12-07T15:05"
+  },
+  "web:f5411d2dadfea804": {
+   "k": "Üniversite sitesi",
+   "s": "temel",
+   "t": "2026-12-07T15:05"
+  },
+  "web:f56d6c550158ae07": {
+   "k": "Üniversite sitesi",
+   "s": "temel",
+   "t": "2026-12-07T15:05"
+  },
+  "web:f62ed25e743df355": {
+   "k": "Üniversite sitesi",
+   "s": "temel",
+   "t": "2026-12-07T15:05"
+  },
+  "web:f6569f0bb9c6ef17": {
+   "k": "Üniversite sitesi",
+   "s": "temel",
+   "t": "2026-12-07T15:05"
+  },
+  "web:f70add8876ad5634": {
+   "k": "Üniversite sitesi",
+   "s": "temel",
+   "t": "2026-12-07T15:05"
+  },
+  "web:f86e49bf5d4b9ee4": {
+   "k": "Üniversite sitesi",
+   "s": "temel",
+   "t": "2026-12-07T15:05"
+  },
+  "web:f9d2da034d23f8f1": {
+   "k": "Üniversite sitesi",
+   "s": "temel",
+   "t": "2026-12-07T15:05"
+  },
+  "web:fda2df4be0e9d022": {
+   "k": "Üniversite sitesi",
+   "s": "temel",
+   "t": "2026-12-07T15:05"
+  },
+  "web:fdb20fa2366dadd3": {
+   "k": "Üniversite sitesi",
+   "s": "temel",
+   "t": "2026-12-07T15:05"
+  },
+  "web:fe72328eaf972a27": {
+   "k": "Üniversite sitesi",
+   "s": "temel",
+   "t": "2026-12-07T15:05"
+  },
+  "web:fe752d870e08ed61": {
+   "k": "Üniversite sitesi",
+   "s": "temel",
+   "t": "2026-12-07T15:05"
+  },
+  "web:feb110a893496354": {
+   "k": "Üniversite sitesi",
+   "s": "temel",
+   "t": "2026-12-07T15:05"
+  },
+  "web:fed5b2e665b37354": {
+   "k": "Üniversite sitesi",
+   "s": "temel",
+   "t": "2026-12-07T15:05"
+  },
+  "web:fed6d33a6feb7a9f": {
+   "k": "Üniversite sitesi",
+   "s": "temel",
+   "t": "2026-12-07T15:05"
+  },
+  "web:fefd595e81bc2088": {
+   "k": "Üniversite sitesi",
+   "s": "temel",
+   "t": "2026-12-07T15:05"
+  },
+  "web:ff2ccba5be39c994": {
+   "k": "Üniversite sitesi",
+   "s": "temel",
+   "t": "2026-12-07T15:05"
+  },
+  "web:ff475171ac0a431f": {
+   "k": "Üniversite sitesi",
+   "s": "temel",
+   "t": "2026-12-07T15:05"
+  }
+ },
+ "gunluk": {
+  "sayac": {},
+  "son_ozet": "2026-12-07"
+ },
+ "hatali_belge": {},
+ "kaynak": {
+  "memurlar-devlet": {
+   "ardisik_hata": 0,
+   "hata_baslangic": null,
+   "son_basari": "2026-12-07T15:05",
+   "son_hata": "",
+   "uyari_zamani": null
+  },
+  "memurlar-vakif": {
+   "ardisik_hata": 0,
+   "hata_baslangic": null,
+   "son_basari": "2026-12-07T15:05",
+   "son_hata": "",
+   "uyari_zamani": null
+  },
+  "resmigazete": {
+   "ardisik_hata": 0,
+   "hata_baslangic": null,
+   "son_basari": "2026-12-07T15:05",
+   "son_hata": "",
+   "uyari_zamani": null
+  },
+  "universiteler": {
+   "ardisik_hata": 0,
+   "hata_baslangic": null,
+   "son_basari": "2026-12-07T15:05",
+   "son_hata": "",
+   "uyari_zamani": null
+  }
+ },
+ "kuruldu": "2026-12-07T15:05",
+ "kurum_izi": {
+  "mem": {
+   "ihsan dogramaci bilkent universitesi": "2026-12-07"
+  },
+  "rg": {
+   "abdullah gul universitesi": "2026-12-07",
+   "acibadem mehmet ali aydinlar universitesi": "2026-12-07",
+   "adana alparslan turkes bilim ve teknoloji universitesi": "2026-12-07",
+   "afyonkarahisar saglik bilimleri universitesi": "2026-12-07",
+   "akdeniz universitesi": "2026-12-07",
+   "alanya universitesi": "2026-12-07",
+   "anadolu universitesi": "2026-12-07",
+   "ankara bilim universitesi": "2026-12-07",
+   "ankara haci bayram veli universitesi": "2026-12-07",
+   "ankara muzik ve guzel sanatlar universitesi": "2026-12-07",
+   "ankara universitesi": "2026-12-07",
+   "ankara yildirim beyazit universitesi": "2026-12-07",
+   "antalya belek universitesi": "2026-12-07",
+   "ataturk universitesi": "2026-12-07",
+   "bahcesehir universitesi": "2026-12-07",
+   "balikesir universitesi": "2026-12-07",
+   "bandirma onyedi eylul universitesi": "2026-12-07",
+   "bartin universitesi": "2026-12-07",
+   "batman universitesi": "2026-12-07",
+   "bayburt universitesi": "2026-12-07",
+   "beykoz universitesi": "2026-12-07",
+   "bezmialem vakif universitesi": "2026-12-07",
+   "bilecik seyh edebali universitesi": "2026-12-07",
+   "bilim ve teknoloji universitesi": "2026-12-07",
+   "biruni universitesi": "2026-12-07",
+   "bogazici universitesi": "2026-12-07",
+   "burdur mehmet akif ersoy universitesi": "2026-12-07",
+   "bursa teknik universitesi": "2026-12-07",
+   "cag universitesi": "2026-12-07",
+   "canakkale onsekiz mart universitesi": "2026-12-07",
+   "cankiri karatekin universitesi": "2026-12-07",
+   "cukurova universitesi": "2026-12-07",
+   "dogus universitesi": "2026-12-07",
+   "duzce universitesi": "2026-12-07",
+   "erzurum teknik universitesi": "2026-12-07",
+   "fenerbahce universitesi": "2026-12-07",
+   "gaziantep islam bilim ve teknoloji universitesi": "2026-12-07",
+   "gaziantep universitesi": "2026-12-07",
+   "gebze teknik universitesi": "2026-12-07",
+   "giresun universitesi": "2026-12-07",
+   "gumushane universitesi": "2026-12-07",
+   "hacettepe universitesi": "2026-12-07",
+   "halic universitesi": "2026-12-07",
+   "hasan kalyoncu universitesi": "2026-12-07",
+   "ihsan dogramaci bilkent universitesi": "2026-12-07",
+   "isparta uygulamali bilimler universitesi": "2026-12-07",
+   "istanbul atlas universitesi": "2026-12-07",
+   "istanbul beykent universitesi": "2026-12-07",
+   "istanbul bilgi universitesi": "2026-12-07",
+   "istanbul galata universitesi": "2026-12-07",
+   "istanbul gedik universitesi": "2026-12-07",
+   "istanbul medeniyet universitesi": "2026-12-07",
+   "istanbul medipol universitesi": "2026-12-07",
+   "istanbul nisantasi universitesi": "2026-12-07",
+   "istanbul okan universitesi": "2026-12-07",
+   "istanbul rumeli universitesi": "2026-12-07",
+   "istanbul teknik universitesi": "2026-12-07",
+   "istanbul universitesi": "2026-12-07",
+   "istiklal bilim ve teknoloji universitesi": "2026-12-07",
+   "izmir bakircay universitesi": "2026-12-07",
+   "izmir demokrasi universitesi": "2026-12-07",
+   "izmir katip celebi universitesi": "2026-12-07",
+   "izmir yuksek teknoloji enstitusu": "2026-12-07",
+   "kahramanmaras sutcu imam universitesi": "2026-12-07",
+   "kapadokya universitesi": "2026-12-07",
+   "karadeniz teknik universitesi": "2026-12-07",
+   "karamanoglu mehmetbey universitesi": "2026-12-07",
+   "kayseri universitesi": "2026-12-07",
+   "kirikkale universitesi": "2026-12-07",
+   "kocaeli saglik ve teknoloji universitesi": "2026-12-07",
+   "konya teknik universitesi": "2026-12-07",
+   "kutahya dumlupinar universitesi": "2026-12-07",
+   "kutahya saglik bilimleri universitesi": "2026-12-07",
+   "manisa celal bayar universitesi": "2026-12-07",
+   "mardin artuklu universitesi": "2026-12-07",
+   "marmara universitesi": "2026-12-07",
+   "mart universitesi": "2026-12-07",
+   "mayis universitesi": "2026-12-07",
+   "medipol universitesi": "2026-12-07",
+   "mersin universitesi": "2026-12-07",
+   "mugla sitki kocman universitesi": "2026-12-07",
+   "munzur universitesi": "2026-12-07",
+   "mus alparslan universitesi": "2026-12-07",
+   "necmettin erbakan universitesi": "2026-12-07",
+   "nevsehir haci bektas veli universitesi": "2026-12-07",
+   "nigde omer halisdemir universitesi": "2026-12-07",
+   "nuh naci yazgan universitesi": "2026-12-07",
+   "ondokuz mayis universitesi": "2026-12-07",
+   "ordu universitesi": "2026-12-07",
+   "ozyegin universitesi": "2026-12-07",
+   "pamukkale universitesi": "2026-12-07",
+   "recep tayyip erdogan universitesi": "2026-12-07",
+   "sabanci universitesi": "2026-12-07",
+   "saglik bilimleri universitesi": "2026-12-07",
+   "sakarya universitesi": "2026-12-07",
+   "sakarya uygulamali bilimler universitesi": "2026-12-07",
+   "samsun universitesi": "2026-12-07",
+   "sanatlar universitesi": "2026-12-07",
+   "selcuk universitesi": "2026-12-07",
+   "sirnak universitesi": "2026-12-07",
+   "suleyman demirel universitesi": "2026-12-07",
+   "tarim ve orman bakanligi turkiye su enstitusu": "2026-12-07",
+   "tarsus universitesi": "2026-12-07",
+   "ted universitesi": "2026-12-07",
+   "tobb ekonomi ve teknoloji universitesi": "2026-12-07",
+   "toros universitesi": "2026-12-07",
+   "trakya universitesi": "2026-12-07",
+   "turk-alman universitesi": "2026-12-07",
+   "usak universitesi": "2026-12-07",
+   "uskudar universitesi": "2026-12-07",
+   "yalova universitesi": "2026-12-07",
+   "yasar universitesi": "2026-12-07",
+   "yeditepe universitesi": "2026-12-07",
+   "yozgat bozok universitesi": "2026-12-07"
+  }
+ },
+ "kurum_izi_gun": {
+  "rg": {
+   "abdullah gul universitesi": [
+    "2026-11-20",
+    "2026-12-05"
+   ],
+   "acibadem mehmet ali aydinlar universitesi": [
+    "2026-11-12",
+    "2026-12-02"
+   ],
+   "adana alparslan turkes bilim ve teknoloji universitesi": [
+    "2026-12-06"
+   ],
+   "afyonkarahisar saglik bilimleri universitesi": [
+    "2026-11-26"
+   ],
+   "akdeniz universitesi": [
+    "2026-11-14",
+    "2026-12-07"
+   ],
+   "alanya universitesi": [
+    "2026-12-04"
+   ],
+   "anadolu universitesi": [
+    "2026-11-16",
+    "2026-12-04"
+   ],
+   "ankara bilim universitesi": [
+    "2026-12-03"
+   ],
+   "ankara haci bayram veli universitesi": [
+    "2026-12-03"
+   ],
+   "ankara muzik ve guzel sanatlar universitesi": [
+    "2026-11-09",
+    "2026-11-30"
+   ],
+   "ankara universitesi": [
+    "2026-12-03"
+   ],
+   "ankara yildirim beyazit universitesi": [
+    "2026-11-23"
+   ],
+   "antalya belek universitesi": [
+    "2026-11-23"
+   ],
+   "ataturk universitesi": [
+    "2026-11-16",
+    "2026-11-18",
+    "2026-11-20"
+   ],
+   "bahcesehir universitesi": [
+    "2026-11-10",
+    "2026-12-04"
+   ],
+   "balikesir universitesi": [
+    "2026-11-20"
+   ],
+   "bandirma onyedi eylul universitesi": [
+    "2026-11-30",
+    "2026-12-03"
+   ],
+   "bartin universitesi": [
+    "2026-11-20",
+    "2026-11-30",
+    "2026-12-03"
+   ],
+   "batman universitesi": [
+    "2026-12-04"
+   ],
+   "bayburt universitesi": [
+    "2026-11-18",
+    "2026-11-19"
+   ],
+   "beykoz universitesi": [
+    "2026-11-20"
+   ],
+   "bezmialem vakif universitesi": [
+    "2026-11-09"
+   ],
+   "bilecik seyh edebali universitesi": [
+    "2026-11-18",
+    "2026-11-19"
+   ],
+   "bilim ve teknoloji universitesi": [
+    "2026-11-27"
+   ],
+   "biruni universitesi": [
+    "2026-11-13",
+    "2026-11-16",
+    "2026-11-25"
+   ],
+   "bogazici universitesi": [
+    "2026-11-26"
+   ],
+   "burdur mehmet akif ersoy universitesi": [
+    "2026-11-18",
+    "2026-11-30"
+   ],
+   "bursa teknik universitesi": [
+    "2026-11-13"
+   ],
+   "cag universitesi": [
+    "2026-11-25"
+   ],
+   "canakkale onsekiz mart universitesi": [
+    "2026-11-24"
+   ],
+   "cankiri karatekin universitesi": [
+    "2026-11-13"
+   ],
+   "cukurova universitesi": [
+    "2026-11-12",
+    "2026-12-02"
+   ],
+   "dogus universitesi": [
+    "2026-11-12"
+   ],
+   "duzce universitesi": [
+    "2026-11-23",
+    "2026-11-26"
+   ],
+   "erzurum teknik universitesi": [
+    "2026-11-13",
+    "2026-11-16"
+   ],
+   "fenerbahce universitesi": [
+    "2026-11-14",
+    "2026-11-28"
+   ],
+   "gaziantep islam bilim ve teknoloji universitesi": [
+    "2026-11-16",
+    "2026-11-27",
+    "2026-11-28"
+   ],
+   "gaziantep universitesi": [
+    "2026-12-01"
+   ],
+   "gebze teknik universitesi": [
+    "2026-11-16",
+    "2026-12-07"
+   ],
+   "giresun universitesi": [
+    "2026-12-04"
+   ],
+   "gumushane universitesi": [
+    "2026-11-10"
+   ],
+   "hacettepe universitesi": [
+    "2026-11-18"
+   ],
+   "halic universitesi": [
+    "2026-11-30",
+    "2026-12-04"
+   ],
+   "hasan kalyoncu universitesi": [
+    "2026-11-20"
+   ],
+   "ihsan dogramaci bilkent universitesi": [
+    "2026-11-28"
+   ],
+   "isparta uygulamali bilimler universitesi": [
+    "2026-11-13"
+   ],
+   "istanbul atlas universitesi": [
+    "2026-11-19"
+   ],
+   "istanbul beykent universitesi": [
+    "2026-11-11",
+    "2026-11-15",
+    "2026-11-26",
+    "2026-12-06"
+   ],
+   "istanbul bilgi universitesi": [
+    "2026-11-10",
+    "2026-12-01"
+   ],
+   "istanbul galata universitesi": [
+    "2026-11-17"
+   ],
+   "istanbul gedik universitesi": [
+    "2026-11-14",
+    "2026-12-03"
+   ],
+   "istanbul medeniyet universitesi": [
+    "2026-11-21",
+    "2026-12-03"
+   ],
+   "istanbul medipol universitesi": [
+    "2026-11-19",
+    "2026-11-27"
+   ],
+   "istanbul nisantasi universitesi": [
+    "2026-11-24",
+    "2026-12-01"
+   ],
+   "istanbul okan universitesi": [
+    "2026-11-13"
+   ],
+   "istanbul rumeli universitesi": [
+    "2026-11-11"
+   ],
+   "istanbul teknik universitesi": [
+    "2026-11-18",
+    "2026-11-29"
+   ],
+   "istanbul universitesi": [
+    "2026-11-20",
+    "2026-12-05"
+   ],
+   "istiklal bilim ve teknoloji universitesi": [
+    "2026-11-30"
+   ],
+   "izmir bakircay universitesi": [
+    "2026-11-10"
+   ],
+   "izmir demokrasi universitesi": [
+    "2026-11-24",
+    "2026-11-27"
+   ],
+   "izmir katip celebi universitesi": [
+    "2026-11-12"
+   ],
+   "izmir yuksek teknoloji enstitusu": [
+    "2026-11-09"
+   ],
+   "kahramanmaras sutcu imam universitesi": [
+    "2026-11-09",
+    "2026-11-19",
+    "2026-11-26"
+   ],
+   "kapadokya universitesi": [
+    "2026-12-07"
+   ],
+   "karadeniz teknik universitesi": [
+    "2026-11-09",
+    "2026-12-04"
+   ],
+   "karamanoglu mehmetbey universitesi": [
+    "2026-11-09",
+    "2026-11-10",
+    "2026-11-13",
+    "2026-11-18",
+    "2026-11-26",
+    "2026-12-04"
+   ],
+   "kayseri universitesi": [
+    "2026-11-13"
+   ],
+   "kirikkale universitesi": [
+    "2026-11-09"
+   ],
+   "kocaeli saglik ve teknoloji universitesi": [
+    "2026-11-09"
+   ],
+   "konya teknik universitesi": [
+    "2026-11-30"
+   ],
+   "kutahya dumlupinar universitesi": [
+    "2026-11-23",
+    "2026-11-30"
+   ],
+   "kutahya saglik bilimleri universitesi": [
+    "2026-11-30"
+   ],
+   "manisa celal bayar universitesi": [
+    "2026-11-25"
+   ],
+   "mardin artuklu universitesi": [
+    "2026-11-20"
+   ],
+   "marmara universitesi": [
+    "2026-11-24",
+    "2026-11-25"
+   ],
+   "mersin universitesi": [
+    "2026-11-17",
+    "2026-11-19",
+    "2026-11-26",
+    "2026-12-03",
+    "2026-12-04",
+    "2026-12-05"
+   ],
+   "mugla sitki kocman universitesi": [
+    "2026-11-14"
+   ],
+   "munzur universitesi": [
+    "2026-11-10",
+    "2026-11-27"
+   ],
+   "mus alparslan universitesi": [
+    "2026-11-14",
+    "2026-11-20"
+   ],
+   "necmettin erbakan universitesi": [
+    "2026-11-20",
+    "2026-12-02"
+   ],
+   "nevsehir haci bektas veli universitesi": [
+    "2026-12-04"
+   ],
+   "nigde omer halisdemir universitesi": [
+    "2026-11-28",
+    "2026-12-02"
+   ],
+   "nuh naci yazgan universitesi": [
+    "2026-11-30"
+   ],
+   "ondokuz mayis universitesi": [
+    "2026-11-23",
+    "2026-11-28",
+    "2026-12-03"
+   ],
+   "ordu universitesi": [
+    "2026-11-30"
+   ],
+   "ozyegin universitesi": [
+    "2026-11-23"
+   ],
+   "pamukkale universitesi": [
+    "2026-11-12"
+   ],
+   "recep tayyip erdogan universitesi": [
+    "2026-11-16",
+    "2026-11-17"
+   ],
+   "sabanci universitesi": [
+    "2026-11-10"
+   ],
+   "saglik bilimleri universitesi": [
+    "2026-11-09",
+    "2026-11-10",
+    "2026-11-14",
+    "2026-11-30"
+   ],
+   "sakarya universitesi": [
+    "2026-11-26"
+   ],
+   "sakarya uygulamali bilimler universitesi": [
+    "2026-12-02"
+   ],
+   "samsun universitesi": [
+    "2026-11-13"
+   ],
+   "selcuk universitesi": [
+    "2026-11-27",
+    "2026-12-04"
+   ],
+   "sirnak universitesi": [
+    "2026-11-11"
+   ],
+   "suleyman demirel universitesi": [
+    "2026-11-16"
+   ],
+   "tarim ve orman bakanligi turkiye su enstitusu": [
+    "2026-11-26"
+   ],
+   "tarsus universitesi": [
+    "2026-11-23"
+   ],
+   "ted universitesi": [
+    "2026-11-09"
+   ],
+   "tobb ekonomi ve teknoloji universitesi": [
+    "2026-12-03",
+    "2026-12-04"
+   ],
+   "toros universitesi": [
+    "2026-11-10"
+   ],
+   "trakya universitesi": [
+    "2026-11-17"
+   ],
+   "turk-alman universitesi": [
+    "2026-11-30"
+   ],
+   "usak universitesi": [
+    "2026-11-27",
+    "2026-12-03"
+   ],
+   "uskudar universitesi": [
+    "2026-11-13"
+   ],
+   "yalova universitesi": [
+    "2026-12-02"
+   ],
+   "yasar universitesi": [
+    "2026-11-23"
+   ],
+   "yeditepe universitesi": [
+    "2026-12-07"
+   ],
+   "yozgat bozok universitesi": [
+    "2026-11-23"
+   ]
+  }
+ },
+ "rg": {
+  "bekleyen_gunler": [],
+  "gun_durumu": {
+   "2026-11-08": {
+    "akademik": 0,
+    "ilan": 9,
+    "kontrol": "2026-12-07T15:05"
+   },
+   "2026-11-09": {
+    "akademik": 10,
+    "ilan": 13,
+    "kontrol": "2026-12-07T15:05"
+   },
+   "2026-11-10": {
+    "akademik": 9,
+    "ilan": 20,
+    "kontrol": "2026-12-07T15:05"
+   },
+   "2026-11-11": {
+    "akademik": 3,
+    "ilan": 10,
+    "kontrol": "2026-12-07T15:05"
+   },
+   "2026-11-12": {
+    "akademik": 5,
+    "ilan": 12,
+    "kontrol": "2026-12-07T15:05"
+   },
+   "2026-11-13": {
+    "akademik": 11,
+    "ilan": 20,
+    "kontrol": "2026-12-07T15:05"
+   },
+   "2026-11-14": {
+    "akademik": 7,
+    "ilan": 16,
+    "kontrol": "2026-12-07T15:05"
+   },
+   "2026-11-15": {
+    "akademik": 1,
+    "ilan": 3,
+    "kontrol": "2026-12-07T15:05"
+   },
+   "2026-11-16": {
+    "akademik": 9,
+    "ilan": 11,
+    "kontrol": "2026-12-07T15:05"
+   },
+   "2026-11-17": {
+    "akademik": 4,
+    "ilan": 12,
+    "kontrol": "2026-12-07T15:05"
+   },
+   "2026-11-18": {
+    "akademik": 7,
+    "ilan": 12,
+    "kontrol": "2026-12-07T15:05"
+   },
+   "2026-11-19": {
+    "akademik": 7,
+    "ilan": 15,
+    "kontrol": "2026-12-07T15:05"
+   },
+   "2026-11-20": {
+    "akademik": 10,
+    "ilan": 21,
+    "kontrol": "2026-12-07T15:05"
+   },
+   "2026-11-21": {
+    "akademik": 1,
+    "ilan": 10,
+    "kontrol": "2026-12-07T15:05"
+   },
+   "2026-11-22": {
+    "akademik": 0,
+    "ilan": 3,
+    "kontrol": "2026-12-07T15:05"
+   },
+   "2026-11-23": {
+    "akademik": 9,
+    "ilan": 14,
+    "kontrol": "2026-12-07T15:05"
+   },
+   "2026-11-24": {
+    "akademik": 5,
+    "ilan": 10,
+    "kontrol": "2026-12-07T15:05"
+   },
+   "2026-11-25": {
+    "akademik": 4,
+    "ilan": 11,
+    "kontrol": "2026-12-07T15:05"
+   },
+   "2026-11-26": {
+    "akademik": 10,
+    "ilan": 18,
+    "kontrol": "2026-12-07T15:05"
+   },
+   "2026-11-27": {
+    "akademik": 7,
+    "ilan": 15,
+    "kontrol": "2026-12-07T15:05"
+   },
+   "2026-11-28": {
+    "akademik": 5,
+    "ilan": 12,
+    "kontrol": "2026-12-07T15:05"
+   },
+   "2026-11-29": {
+    "akademik": 2,
+    "ilan": 10,
+    "kontrol": "2026-12-07T15:05"
+   },
+   "2026-11-30": {
+    "akademik": 13,
+    "ilan": 13,
+    "kontrol": "2026-12-07T15:05"
+   },
+   "2026-12-01": {
+    "akademik": 4,
+    "ilan": 12,
+    "kontrol": "2026-12-07T15:05"
+   },
+   "2026-12-02": {
+    "akademik": 8,
+    "ilan": 19,
+    "kontrol": "2026-12-07T15:05"
+   },
+   "2026-12-03": {
+    "akademik": 12,
+    "ilan": 20,
+    "kontrol": "2026-12-07T15:05"
+   },
+   "2026-12-04": {
+    "akademik": 12,
+    "ilan": 27,
+    "kontrol": "2026-12-07T15:05"
+   },
+   "2026-12-05": {
+    "akademik": 3,
+    "ilan": 17,
+    "kontrol": "2026-12-07T15:05"
+   },
+   "2026-12-06": {
+    "akademik": 2,
+    "ilan": 4,
+    "kontrol": "2026-12-07T15:05"
+   },
+   "2026-12-07": {
+    "akademik": 5,
+    "ilan": 7,
+    "kontrol": "2026-12-07T15:05"
+   }
+  },
+  "son_anomali_uyarisi": null,
+  "son_tam_tarama": "2026-12-07T15:05"
+ },
+ "sayfa": {
+  "durum": {
+   "https://aybu.edu.tr/": {
+    "ardisik_hata": 0,
+    "son_basari": "2026-12-07T15:05",
+    "son_hata": ""
+   },
+   "https://www.adiyaman.edu.tr/": {
+    "ardisik_hata": 0,
+    "son_basari": "2026-12-07T15:05",
+    "son_hata": ""
+   },
+   "https://www.adu.edu.tr/": {
+    "ardisik_hata": 0,
+    "son_basari": "2026-12-07T15:05",
+    "son_hata": ""
+   },
+   "https://www.agri.edu.tr/": {
+    "ardisik_hata": 0,
+    "son_basari": "2026-12-07T15:05",
+    "son_hata": ""
+   },
+   "https://www.ahievran.edu.tr/": {
+    "ardisik_hata": 0,
+    "son_basari": "2026-12-07T15:05",
+    "son_hata": ""
+   },
+   "https://www.aksaray.edu.tr/": {
+    "ardisik_hata": 0,
+    "son_basari": "2026-12-07T15:05",
+    "son_hata": ""
+   },
+   "https://www.aku.edu.tr/": {
+    "ardisik_hata": 0,
+    "son_basari": "2026-12-07T15:05",
+    "son_hata": ""
+   },
+   "https://www.alparslan.edu.tr/": {
+    "ardisik_hata": 0,
+    "son_basari": "2026-12-07T15:05",
+    "son_hata": ""
+   },
+   "https://www.amasya.edu.tr/": {
+    "ardisik_hata": 0,
+    "son_basari": "2026-12-07T15:05",
+    "son_hata": ""
+   },
+   "https://www.ankara.edu.tr/": {
+    "ardisik_hata": 0,
+    "son_basari": "2026-12-07T15:05",
+    "son_hata": ""
+   },
+   "https://www.ardahan.edu.tr/": {
+    "ardisik_hata": 0,
+    "son_basari": "2026-12-07T15:05",
+    "son_hata": ""
+   },
+   "https://www.atauni.edu.tr/": {
+    "ardisik_hata": 0,
+    "son_basari": "2026-12-07T15:05",
+    "son_hata": ""
+   },
+   "https://www.bakircay.edu.tr/": {
+    "ardisik_hata": 1,
+    "son_basari": null,
+    "son_hata": "HTTP 403 — https://www.bakircay.edu.tr/"
+   },
+   "https://www.balikesir.edu.tr/": {
+    "ardisik_hata": 0,
+    "son_basari": "2026-12-07T15:05",
+    "son_hata": ""
+   },
+   "https://www.bandirma.edu.tr/": {
+    "ardisik_hata": 0,
+    "son_basari": "2026-12-07T15:05",
+    "son_hata": ""
+   },
+   "https://www.batman.edu.tr/": {
+    "ardisik_hata": 0,
+    "son_basari": "2026-12-07T15:05",
+    "son_hata": ""
+   },
+   "https://www.bayburt.edu.tr/": {
+    "ardisik_hata": 0,
+    "son_basari": "2026-12-07T15:05",
+    "son_hata": ""
+   },
+   "https://www.beu.edu.tr/": {
+    "ardisik_hata": 0,
+    "son_basari": "2026-12-07T15:05",
+    "son_hata": ""
+   },
+   "https://www.beun.edu.tr/": {
+    "ardisik_hata": 0,
+    "son_basari": "2026-12-07T15:05",
+    "son_hata": ""
+   },
+   "https://www.bingol.edu.tr/": {
+    "ardisik_hata": 0,
+    "son_basari": "2026-12-07T15:05",
+    "son_hata": ""
+   },
+   "https://www.bozok.edu.tr/": {
+    "ardisik_hata": 0,
+    "son_basari": "2026-12-07T15:05",
+    "son_hata": ""
+   },
+   "https://www.comu.edu.tr/": {
+    "ardisik_hata": 0,
+    "son_basari": "2026-12-07T15:05",
+    "son_hata": ""
+   },
+   "https://www.cu.edu.tr/": {
+    "ardisik_hata": 0,
+    "son_basari": "2026-12-07T15:05",
+    "son_hata": ""
+   },
+   "https://www.cumhuriyet.edu.tr/": {
+    "ardisik_hata": 0,
+    "son_basari": "2026-12-07T15:05",
+    "son_hata": ""
+   },
+   "https://www.deu.edu.tr/": {
+    "ardisik_hata": 0,
+    "son_basari": "2026-12-07T15:05",
+    "son_hata": ""
+   },
+   "https://www.dicle.edu.tr/": {
+    "ardisik_hata": 0,
+    "son_basari": "2026-12-07T15:05",
+    "son_hata": ""
+   },
+   "https://www.duzce.edu.tr/": {
+    "ardisik_hata": 0,
+    "son_basari": "2026-12-07T15:05",
+    "son_hata": ""
+   },
+   "https://www.ebyu.edu.tr/": {
+    "ardisik_hata": 0,
+    "son_basari": "2026-12-07T15:05",
+    "son_hata": ""
+   },
+   "https://www.ege.edu.tr/": {
+    "ardisik_hata": 0,
+    "son_basari": "2026-12-07T15:05",
+    "son_hata": ""
+   },
+   "https://www.erbakan.edu.tr/": {
+    "ardisik_hata": 0,
+    "son_basari": "2026-12-07T15:05",
+    "son_hata": ""
+   },
+   "https://www.erciyes.edu.tr/": {
+    "ardisik_hata": 0,
+    "son_basari": "2026-12-07T15:05",
+    "son_hata": ""
+   },
+   "https://www.firat.edu.tr/": {
+    "ardisik_hata": 0,
+    "son_basari": "2026-12-07T15:05",
+    "son_hata": ""
+   },
+   "https://www.gantep.edu.tr/": {
+    "ardisik_hata": 1,
+    "son_basari": null,
+    "son_hata": "zaman aşımı — https://www.gantep.edu.tr/"
+   },
+   "https://www.giresun.edu.tr/": {
+    "ardisik_hata": 0,
+    "son_basari": "2026-12-07T15:05",
+    "son_hata": ""
+   },
+   "https://www.gop.edu.tr/": {
+    "ardisik_hata": 0,
+    "son_basari": "2026-12-07T15:05",
+    "son_hata": ""
+   },
+   "https://www.gumushane.edu.tr/": {
+    "ardisik_hata": 0,
+    "son_basari": "2026-12-07T15:05",
+    "son_hata": ""
+   },
+   "https://www.hakkari.edu.tr/": {
+    "ardisik_hata": 0,
+    "son_basari": "2026-12-07T15:05",
+    "son_hata": ""
+   },
+   "https://www.harran.edu.tr/": {
+    "ardisik_hata": 0,
+    "son_basari": "2026-12-07T15:05",
+    "son_hata": ""
+   },
+   "https://www.hitit.edu.tr/": {
+    "ardisik_hata": 0,
+    "son_basari": "2026-12-07T15:05",
+    "son_hata": ""
+   },
+   "https://www.ibu.edu.tr/": {
+    "ardisik_hata": 0,
+    "son_basari": "2026-12-07T15:05",
+    "son_hata": ""
+   },
+   "https://www.igdir.edu.tr/": {
+    "ardisik_hata": 0,
+    "son_basari": "2026-12-07T15:05",
+    "son_hata": ""
+   },
+   "https://www.isparta.edu.tr/": {
+    "ardisik_hata": 0,
+    "son_basari": "2026-12-07T15:05",
+    "son_hata": ""
+   },
+   "https://www.istiklal.edu.tr/": {
+    "ardisik_hata": 0,
+    "son_basari": "2026-12-07T15:05",
+    "son_hata": ""
+   },
+   "https://www.iuc.edu.tr/": {
+    "ardisik_hata": 0,
+    "son_basari": "2026-12-07T15:05",
+    "son_hata": ""
+   },
+   "https://www.kafkas.edu.tr/": {
+    "ardisik_hata": 0,
+    "son_basari": "2026-12-07T15:05",
+    "son_hata": ""
+   },
+   "https://www.karatekin.edu.tr/": {
+    "ardisik_hata": 0,
+    "son_basari": "2026-12-07T15:05",
+    "son_hata": ""
+   },
+   "https://www.kastamonu.edu.tr/": {
+    "ardisik_hata": 0,
+    "son_basari": "2026-12-07T15:05",
+    "son_hata": ""
+   },
+   "https://www.kayseri.edu.tr/": {
+    "ardisik_hata": 0,
+    "son_basari": "2026-12-07T15:05",
+    "son_hata": ""
+   },
+   "https://www.kku.edu.tr/": {
+    "ardisik_hata": 0,
+    "son_basari": "2026-12-07T15:05",
+    "son_hata": ""
+   },
+   "https://www.ktu.edu.tr/": {
+    "ardisik_hata": 0,
+    "son_basari": "2026-12-07T15:05",
+    "son_hata": ""
+   },
+   "https://www.mehmetakif.edu.tr/": {
+    "ardisik_hata": 0,
+    "son_basari": "2026-12-07T15:05",
+    "son_hata": ""
+   },
+   "https://www.mersin.edu.tr/": {
+    "ardisik_hata": 0,
+    "son_basari": "2026-12-07T15:05",
+    "son_hata": ""
+   },
+   "https://www.mku.edu.tr/": {
+    "ardisik_hata": 0,
+    "son_basari": "2026-12-07T15:05",
+    "son_hata": ""
+   },
+   "https://www.mu.edu.tr/": {
+    "ardisik_hata": 0,
+    "son_basari": "2026-12-07T15:05",
+    "son_hata": ""
+   },
+   "https://www.munzur.edu.tr/": {
+    "ardisik_hata": 0,
+    "son_basari": "2026-12-07T15:05",
+    "son_hata": ""
+   },
+   "https://www.nevsehir.edu.tr/": {
+    "ardisik_hata": 0,
+    "son_basari": "2026-12-07T15:05",
+    "son_hata": ""
+   },
+   "https://www.nku.edu.tr/": {
+    "ardisik_hata": 0,
+    "son_basari": "2026-12-07T15:05",
+    "son_hata": ""
+   },
+   "https://www.odu.edu.tr/": {
+    "ardisik_hata": 1,
+    "son_basari": null,
+    "son_hata": "HTTPSConnectionPool(host='www.odu.edu.tr', port=443): Read timed out. — https://www.odu.edu.tr/"
+   },
+   "https://www.ohu.edu.tr/": {
+    "ardisik_hata": 0,
+    "son_basari": "2026-12-07T15:05",
+    "son_hata": ""
+   },
+   "https://www.omu.edu.tr/": {
+    "ardisik_hata": 0,
+    "son_basari": "2026-12-07T15:05",
+    "son_hata": ""
+   },
+   "https://www.osmaniye.edu.tr/": {
+    "ardisik_hata": 0,
+    "son_basari": "2026-12-07T15:05",
+    "son_hata": ""
+   },
+   "https://www.ozal.edu.tr/": {
+    "ardisik_hata": 0,
+    "son_basari": "2026-12-07T15:05",
+    "son_hata": ""
+   },
+   "https://www.pau.edu.tr/": {
+    "ardisik_hata": 0,
+    "son_basari": "2026-12-07T15:05",
+    "son_hata": ""
+   },
+   "https://www.selcuk.edu.tr/": {
+    "ardisik_hata": 0,
+    "son_basari": "2026-12-07T15:05",
+    "son_hata": ""
+   },
+   "https://www.siirt.edu.tr/": {
+    "ardisik_hata": 0,
+    "son_basari": "2026-12-07T15:05",
+    "son_hata": ""
+   },
+   "https://www.sirnak.edu.tr/": {
+    "ardisik_hata": 0,
+    "son_basari": "2026-12-07T15:05",
+    "son_hata": ""
+   },
+   "https://www.subu.edu.tr/": {
+    "ardisik_hata": 0,
+    "son_basari": "2026-12-07T15:05",
+    "son_hata": ""
+   },
+   "https://www.trakya.edu.tr/": {
+    "ardisik_hata": 0,
+    "son_basari": "2026-12-07T15:05",
+    "son_hata": ""
+   },
+   "https://www.uludag.edu.tr/": {
+    "ardisik_hata": 0,
+    "son_basari": "2026-12-07T15:05",
+    "son_hata": ""
+   },
+   "https://www.usak.edu.tr/": {
+    "ardisik_hata": 0,
+    "son_basari": "2026-12-07T15:05",
+    "son_hata": ""
+   },
+   "https://www.yyu.edu.tr/": {
+    "ardisik_hata": 1,
+    "son_basari": null,
+    "son_hata": "SSL sertifika hatası — https://www.yyu.edu.tr/"
+   }
+  },
+  "kesif": {
+   "https://aybu.edu.tr/": {
+    "sayfalar": [],
+    "t": "2026-12-07T15:05"
+   },
+   "https://www.adiyaman.edu.tr/": {
+    "sayfalar": [
+     "http://pdb.adiyaman.edu.tr"
+    ],
+    "t": "2026-12-07T15:05"
+   },
+   "https://www.adu.edu.tr/": {
+    "sayfalar": [
+     "http://idari.adu.edu.tr/db/personel/"
+    ],
+    "t": "2026-12-07T15:05"
+   },
+   "https://www.agri.edu.tr/": {
+    "sayfalar": [
+     "https://www.agri.edu.tr/detail.aspx?bid=265&tid=15&dil=tr-TR"
+    ],
+    "t": "2026-12-07T15:05"
+   },
+   "https://www.ahievran.edu.tr/": {
+    "sayfalar": [
+     "https://idari.ahievran.edu.tr/personel"
+    ],
+    "t": "2026-12-07T15:05"
+   },
+   "https://www.aksaray.edu.tr/": {
+    "sayfalar": [
+     "https://personel.aksaray.edu.tr"
+    ],
+    "t": "2026-12-07T15:05"
+   },
+   "https://www.aku.edu.tr/": {
+    "sayfalar": [
+     "http://personel.aku.edu.tr/"
+    ],
+    "t": "2026-12-07T15:05"
+   },
+   "https://www.alparslan.edu.tr/": {
+    "sayfalar": [
+     "https://personel.alparslan.edu.tr/tr"
+    ],
+    "t": "2026-12-07T15:05"
+   },
+   "https://www.amasya.edu.tr/": {
+    "sayfalar": [
+     "https://www.amasya.edu.tr/universitemiz/universitemiz/akademik-idari-personel-ilanlari/",
+     "https://www.amasya.edu.tr/idari/daire-baskanliklari/personel-daire-baskanligi/"
+    ],
+    "t": "2026-12-07T15:05"
+   },
+   "https://www.ankara.edu.tr/": {
+    "sayfalar": [],
+    "t": "2026-12-07T15:05"
+   },
+   "https://www.ardahan.edu.tr/": {
+    "sayfalar": [
+     "https://pedb.ardahan.edu.tr/",
+     "https://www.ardahan.edu.tr/Home/Duyuru/7070"
+    ],
+    "t": "2026-12-07T15:05"
+   },
+   "https://www.atauni.edu.tr/": {
+    "sayfalar": [],
+    "t": "2026-12-07T15:05"
+   },
+   "https://www.balikesir.edu.tr/": {
+    "sayfalar": [
+     "https://personel.balikesir.edu.tr"
+    ],
+    "t": "2026-12-07T15:05"
+   },
+   "https://www.bandirma.edu.tr/": {
+    "sayfalar": [
+     "https://pdb.bandirma.edu.tr/tr/pdb"
+    ],
+    "t": "2026-12-07T15:05"
+   },
+   "https://www.batman.edu.tr/": {
+    "sayfalar": [
+     "https://batman.edu.tr/Birimler/personel"
+    ],
+    "t": "2026-12-07T15:05"
+   },
+   "https://www.bayburt.edu.tr/": {
+    "sayfalar": [],
+    "t": "2026-12-07T15:05"
+   },
+   "https://www.beu.edu.tr/": {
+    "sayfalar": [
+     "https://www.beu.edu.tr/idari/daire-baskanliklari/personel-daire-baskanligi"
+    ],
+    "t": "2026-12-07T15:05"
+   },
+   "https://www.beun.edu.tr/": {
+    "sayfalar": [
+     "https://personel.beun.edu.tr/"
+    ],
+    "t": "2026-12-07T15:05"
+   },
+   "https://www.bingol.edu.tr/": {
+    "sayfalar": [
+     "http://pdb.bingol.edu.tr/"
+    ],
+    "t": "2026-12-07T15:05"
+   },
+   "https://www.bozok.edu.tr/": {
+    "sayfalar": [],
+    "t": "2026-12-07T15:05"
+   },
+   "https://www.comu.edu.tr/": {
+    "sayfalar": [],
+    "t": "2026-12-07T15:05"
+   },
+   "https://www.cu.edu.tr/": {
+    "sayfalar": [
+     "http://personel.cu.edu.tr/tr/"
+    ],
+    "t": "2026-12-07T15:05"
+   },
+   "https://www.cumhuriyet.edu.tr/": {
+    "sayfalar": [],
+    "t": "2026-12-07T15:05"
+   },
+   "https://www.deu.edu.tr/": {
+    "sayfalar": [
+     "http://personel.deu.edu.tr"
+    ],
+    "t": "2026-12-07T15:05"
+   },
+   "https://www.dicle.edu.tr/": {
+    "sayfalar": [],
+    "t": "2026-12-07T15:05"
+   },
+   "https://www.duzce.edu.tr/": {
+    "sayfalar": [],
+    "t": "2026-12-07T15:05"
+   },
+   "https://www.ebyu.edu.tr/": {
+    "sayfalar": [],
+    "t": "2026-12-07T15:05"
+   },
+   "https://www.ege.edu.tr/": {
+    "sayfalar": [
+     "https://personeldb.ege.edu.tr",
+     "https://egitimbirimi.ege.edu.tr/index.php"
+    ],
+    "t": "2026-12-07T15:05"
+   },
+   "https://www.erbakan.edu.tr/": {
+    "sayfalar": [],
+    "t": "2026-12-07T15:05"
+   },
+   "https://www.erciyes.edu.tr/": {
+    "sayfalar": [
+     "https://erudsim.erciyes.edu.tr/",
+     "https://erudsim.erciyes.edu.tr",
+     "https://www.erciyes.edu.tr/tr/duyuru-detay/34187/14072026-tarihli-ve-33310-sayili-resmi-gazete-1045-ve-1072-nolu-ilanlar-icin-yayimlanan-29072026-tarihli-ve-33324-sayili-resmi-gazete-iptal-ilani",
+     "https://www.erciyes.edu.tr/tr/duyuru-detay/34146/sosyal-bilimleri-enstitusu-2026-2027-guz-yatay-gecis-ilan-metni"
+    ],
+    "t": "2026-12-07T15:05"
+   },
+   "https://www.firat.edu.tr/": {
+    "sayfalar": [
+     "http://personeldb.firat.edu.tr/tr"
+    ],
+    "t": "2026-12-07T15:05"
+   },
+   "https://www.giresun.edu.tr/": {
+    "sayfalar": [
+     "https://pdb.giresun.edu.tr/"
+    ],
+    "t": "2026-12-07T15:05"
+   },
+   "https://www.gop.edu.tr/": {
+    "sayfalar": [
+     "http://personel.gop.edu.tr",
+     "https://toguhaber.gop.edu.tr/h/18697",
+     "https://toguhaber.gop.edu.tr/h/18635"
+    ],
+    "t": "2026-12-07T15:05"
+   },
+   "https://www.gumushane.edu.tr/": {
+    "sayfalar": [],
+    "t": "2026-12-07T15:05"
+   },
+   "https://www.hakkari.edu.tr/": {
+    "sayfalar": [
+     "https://www.hakkari.edu.tr/e-bulten"
+    ],
+    "t": "2026-12-07T15:05"
+   },
+   "https://www.harran.edu.tr/": {
+    "sayfalar": [],
+    "t": "2026-12-07T15:05"
+   },
+   "https://www.hitit.edu.tr/": {
+    "sayfalar": [
+     "https://hitit.edu.tr/tr/personel"
+    ],
+    "t": "2026-12-07T15:05"
+   },
+   "https://www.ibu.edu.tr/": {
+    "sayfalar": [
+     "http://pdb.ibu.edu.tr/"
+    ],
+    "t": "2026-12-07T15:05"
+   },
+   "https://www.igdir.edu.tr/": {
+    "sayfalar": [],
+    "t": "2026-12-07T15:05"
+   },
+   "https://www.isparta.edu.tr/": {
+    "sayfalar": [
+     "http://persdb.isparta.edu.tr/"
+    ],
+    "t": "2026-12-07T15:05"
+   },
+   "https://www.istiklal.edu.tr/": {
+    "sayfalar": [],
+    "t": "2026-12-07T15:05"
+   },
+   "https://www.iuc.edu.tr/": {
+    "sayfalar": [],
+    "t": "2026-12-07T15:05"
+   },
+   "https://www.kafkas.edu.tr/": {
+    "sayfalar": [
+     "https://www.kafkas.edu.tr/pdb"
+    ],
+    "t": "2026-12-07T15:05"
+   },
+   "https://www.karatekin.edu.tr/": {
+    "sayfalar": [
+     "https://personel.karatekin.edu.tr/",
+     "https://www.karatekin.edu.tr/tum-sabit-ilanlar"
+    ],
+    "t": "2026-12-07T15:05"
+   },
+   "https://www.kastamonu.edu.tr/": {
+    "sayfalar": [],
+    "t": "2026-12-07T15:05"
+   },
+   "https://www.kayseri.edu.tr/": {
+    "sayfalar": [],
+    "t": "2026-12-07T15:05"
+   },
+   "https://www.kku.edu.tr/": {
+    "sayfalar": [
+     "https://personel.kku.edu.tr/"
+    ],
+    "t": "2026-12-07T15:05"
+   },
+   "https://www.ktu.edu.tr/": {
+    "sayfalar": [
+     "https://www.ktu.edu.tr/personel",
+     "https://www.ktu.edu.tr/personel/duyuru/iup-2026-2-alimi-noter-kurasi-nihai-sonuc-ekrani",
+     "https://www.ktu.edu.tr/personel/duyuru/04122026-tarihli-ogretim-uyesi-alim-ilani",
+     "https://www.ktu.edu.tr/personel/duyuru/09112026-tarihli-ogretim-gorevlisi-alim-ilani-on-degerlendirme-sonuclari",
+     "https://www.ktu.edu.tr/personel/duyuru/04092026-tarihli-alim-ilani-neticesinde-goreve-baslatilacak-4-b-sozlesmeli-personel-duyurusu"
+    ],
+    "t": "2026-12-07T15:05"
+   },
+   "https://www.mehmetakif.edu.tr/": {
+    "sayfalar": [],
+    "t": "2026-12-07T15:05"
+   },
+   "https://www.mersin.edu.tr/": {
+    "sayfalar": [
+     "https://www.mersin.edu.tr/tr/duyurular/akademik-personel-alim-ilani-3-aralik-2026-n-10002283"
+    ],
+    "t": "2026-12-07T15:05"
+   },
+   "https://www.mku.edu.tr/": {
+    "sayfalar": [],
+    "t": "2026-12-07T15:05"
+   },
+   "https://www.mu.edu.tr/": {
+    "sayfalar": [
+     "https://personel.mu.edu.tr"
+    ],
+    "t": "2026-12-07T15:05"
+   },
+   "https://www.munzur.edu.tr/": {
+    "sayfalar": [
+     "https://personel.munzur.edu.tr/"
+    ],
+    "t": "2026-12-07T15:05"
+   },
+   "https://www.nevsehir.edu.tr/": {
+    "sayfalar": [
+     "https://personel.nevsehir.edu.tr/tr"
+    ],
+    "t": "2026-12-07T15:05"
+   },
+   "https://www.nku.edu.tr/": {
+    "sayfalar": [
+     "https://personel.nku.edu.tr/"
+    ],
+    "t": "2026-12-07T15:05"
+   },
+   "https://www.ohu.edu.tr/": {
+    "sayfalar": [
+     "https://www.ohu.edu.tr/personel"
+    ],
+    "t": "2026-12-07T15:05"
+   },
+   "https://www.omu.edu.tr/": {
+    "sayfalar": [
+     "https://pdb.omu.edu.tr",
+     "https://pdb.omu.edu.tr/"
+    ],
+    "t": "2026-12-07T15:05"
+   },
+   "https://www.osmaniye.edu.tr/": {
+    "sayfalar": [
+     "https://www.osmaniye.edu.tr/personel",
+     "https://www.osmaniye.edu.tr/tr/personel/duyurular/35516-sozlesmeli-personel-yedek-aday-evrak-teslim-duyurusu"
+    ],
+    "t": "2026-12-07T15:05"
+   },
+   "https://www.ozal.edu.tr/": {
+    "sayfalar": [
+     "http://personel.ozal.edu.tr/"
+    ],
+    "t": "2026-12-07T15:05"
+   },
+   "https://www.pau.edu.tr/": {
+    "sayfalar": [
+     "https://www.pau.edu.tr/personel"
+    ],
+    "t": "2026-12-07T15:05"
+   },
+   "https://www.selcuk.edu.tr/": {
+    "sayfalar": [],
+    "t": "2026-12-07T15:05"
+   },
+   "https://www.siirt.edu.tr/": {
+    "sayfalar": [
+     "https://pdb.siirt.edu.tr/tr/"
+    ],
+    "t": "2026-12-07T15:05"
+   },
+   "https://www.sirnak.edu.tr/": {
+    "sayfalar": [
+     "https://personeldb.sirnak.edu.tr/"
+    ],
+    "t": "2026-12-07T15:05"
+   },
+   "https://www.subu.edu.tr/": {
+    "sayfalar": [
+     "https://personel.subu.edu.tr/"
+    ],
+    "t": "2026-12-07T15:05"
+   },
+   "https://www.trakya.edu.tr/": {
+    "sayfalar": [
+     "https://pdb.trakya.edu.tr/"
+    ],
+    "t": "2026-12-07T15:05"
+   },
+   "https://www.uludag.edu.tr/": {
+    "sayfalar": [
+     "https://www.uludag.edu.tr/personel"
+    ],
+    "t": "2026-12-07T15:05"
+   },
+   "https://www.usak.edu.tr/": {
+    "sayfalar": [
+     "https://personel.usak.edu.tr/dil/tr",
+     "https://www.usak.edu.tr/Home/Duyuru/1/17059",
+     "https://www.usak.edu.tr/Home/Duyuru/1/17043"
+    ],
+    "t": "2000-01-01T00:00"
+   }
+  },
+  "son_ozet": {
+   "erisilen": 67,
+   "izlenen_sayfa": 130,
+   "toplam": 71
+  },
+  "son_tarama": "2026-12-07T15:05",
+  "temel_alinan": [
+   "http://pdb.ibu.edu.tr/",
+   "http://persdb.isparta.edu.tr/",
+   "https://adiyaman.edu.tr",
+   "https://aku.edu.tr/",
+   "https://atauni.edu.tr/",
+   "https://aybu.edu.tr/",
+   "https://balikesir.edu.tr/",
+   "https://batman.edu.tr/",
+   "https://batman.edu.tr/Birimler/personel",
+   "https://dicle.edu.tr/",
+   "https://ebyu.edu.tr/",
+   "https://egitimbirimi.ege.edu.tr/index.php",
+   "https://erbakan.edu.tr/",
+   "https://erudsim.erciyes.edu.tr/",
+   "https://hitit.edu.tr/tr",
+   "https://hitit.edu.tr/tr/personel",
+   "https://idari.adu.edu.tr/db/personel/tr",
+   "https://idari.ahievran.edu.tr/personel",
+   "https://kku.edu.tr/",
+   "https://mersin.edu.tr/tr/duyurular/akademik-personel-alim-ilani-3-aralik-2026-n-10002283/",
+   "https://mku.edu.tr/",
+   "https://pdb.adiyaman.edu.tr/",
+   "https://pdb.amasya.edu.tr",
+   "https://pdb.amasya.edu.tr/",
+   "https://pdb.bandirma.edu.tr/tr/pdb",
+   "https://pdb.bingol.edu.tr/",
+   "https://pdb.giresun.edu.tr/",
+   "https://pdb.omu.edu.tr/",
+   "https://pdb.siirt.edu.tr/tr/",
+   "https://pdb.trakya.edu.tr/",
+   "https://pedb.ardahan.edu.tr/",
+   "https://personel.aksaray.edu.tr/",
+   "https://personel.aku.edu.tr/",
+   "https://personel.alparslan.edu.tr/",
+   "https://personel.balikesir.edu.tr/",
+   "https://personel.beun.edu.tr/",
+   "https://personel.cu.edu.tr",
+   "https://personel.deu.edu.tr/",
+   "https://personel.gop.edu.tr:443/",
+   "https://personel.karatekin.edu.tr/",
+   "https://personel.kku.edu.tr/",
+   "https://personel.mu.edu.tr/",
+   "https://personel.munzur.edu.tr/",
+   "https://personel.nevsehir.edu.tr/tr",
+   "https://personel.nku.edu.tr/",
+   "https://personel.ozal.edu.tr/",
+   "https://personel.subu.edu.tr/",
+   "https://personeldb.ege.edu.tr/",
+   "https://personeldb.erciyes.edu.tr/",
+   "https://personeldb.firat.edu.tr/tr",
+   "https://personeldb.sirnak.edu.tr/tr",
+   "https://selcuk.edu.tr/",
+   "https://subu.edu.tr/",
+   "https://toguhaber.gop.edu.tr/h/18635",
+   "https://toguhaber.gop.edu.tr/h/18697",
+   "https://www.adu.edu.tr/",
+   "https://www.agri.edu.tr/",
+   "https://www.agri.edu.tr/detail.aspx?bid=265&tid=15&dil=tr-TR",
+   "https://www.ahievran.edu.tr/",
+   "https://www.aksaray.edu.tr/",
+   "https://www.alparslan.edu.tr/tr",
+   "https://www.amasya.edu.tr/",
+   "https://www.ankara.edu.tr/",
+   "https://www.ardahan.edu.tr/",
+   "https://www.ardahan.edu.tr/Home/Duyuru/7070",
+   "https://www.bandirma.edu.tr/",
+   "https://www.bayburt.edu.tr/",
+   "https://www.beu.edu.tr/",
+   "https://www.beu.edu.tr/idari/daire-baskanliklari/personel-daire-baskanligi",
+   "https://www.beun.edu.tr/",
+   "https://www.bingol.edu.tr/tr",
+   "https://www.bozok.edu.tr/",
+   "https://www.comu.edu.tr/",
+   "https://www.cu.edu.tr/",
+   "https://www.cumhuriyet.edu.tr/",
+   "https://www.deu.edu.tr/",
+   "https://www.duzce.edu.tr/",
+   "https://www.ege.edu.tr/",
+   "https://www.erciyes.edu.tr/",
+   "https://www.erciyes.edu.tr/tr/duyuru-detay/34146/sosyal-bilimleri-enstitusu-2026-2027-guz-yatay-gecis-ilan-metni",
+   "https://www.erciyes.edu.tr/tr/duyuru-detay/34187/14072026-tarihli-ve-33310-sayili-resmi-gazete-1045-ve-1072-nolu-ilanlar-icin-yayimlanan-29072026-tarihli-ve-33324-sayili-resmi-gazete-iptal-ilani",
+   "https://www.firat.edu.tr/tr",
+   "https://www.giresun.edu.tr/",
+   "https://www.gop.edu.tr/",
+   "https://www.gumushane.edu.tr/",
+   "https://www.hakkari.edu.tr/",
+   "https://www.hakkari.edu.tr/e-bulten",
+   "https://www.harran.edu.tr/",
+   "https://www.ibu.edu.tr/Website/Default.aspx",
+   "https://www.igdir.edu.tr/",
+   "https://www.isparta.edu.tr/",
+   "https://www.istiklal.edu.tr/",
+   "https://www.iuc.edu.tr/",
+   "https://www.kafkas.edu.tr/",
+   "https://www.kafkas.edu.tr/pdb",
+   "https://www.karatekin.edu.tr/",
+   "https://www.karatekin.edu.tr/tum-sabit-ilanlar",
+   "https://www.kastamonu.edu.tr/tr",
+   "https://www.kayseri.edu.tr/",
+   "https://www.ktu.edu.tr/",
+   "https://www.ktu.edu.tr/personel",
+   "https://www.ktu.edu.tr/personel/duyuru/04092026-tarihli-alim-ilani-neticesinde-goreve-baslatilacak-4-b-sozlesmeli-personel-duyurusu",
+   "https://www.ktu.edu.tr/personel/duyuru/04122026-tarihli-ogretim-uyesi-alim-ilani",
+   "https://www.ktu.edu.tr/personel/duyuru/09112026-tarihli-ogretim-gorevlisi-alim-ilani-on-degerlendirme-sonuclari",
+   "https://www.ktu.edu.tr/personel/duyuru/iup-2026-2-alimi-noter-kurasi-nihai-sonuc-ekrani",
+   "https://www.mehmetakif.edu.tr/tr",
+   "https://www.mersin.edu.tr/tr/",
+   "https://www.mu.edu.tr/",
+   "https://www.munzur.edu.tr/",
+   "https://www.nevsehir.edu.tr/",
+   "https://www.nku.edu.tr/",
+   "https://www.ohu.edu.tr/",
+   "https://www.ohu.edu.tr/personel",
+   "https://www.omu.edu.tr/tr",
+   "https://www.osmaniye.edu.tr/",
+   "https://www.osmaniye.edu.tr/personel",
+   "https://www.osmaniye.edu.tr/tr/personel/duyurular/35516-sozlesmeli-personel-yedek-aday-evrak-teslim-duyurusu",
+   "https://www.ozal.edu.tr/",
+   "https://www.pau.edu.tr/",
+   "https://www.pau.edu.tr/personel",
+   "https://www.siirt.edu.tr/tr/",
+   "https://www.sirnak.edu.tr/tr",
+   "https://www.trakya.edu.tr/",
+   "https://www.uludag.edu.tr/",
+   "https://www.uludag.edu.tr/personel",
+   "https://www.usak.edu.tr/",
+   "https://www.usak.edu.tr/Home/Duyuru/1/17043",
+   "https://www.usak.edu.tr/Home/Duyuru/1/17059"
+  ]
+ },
+ "surum": 1,
+ "telegram_chat_ids": []
+}
