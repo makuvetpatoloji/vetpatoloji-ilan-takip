@@ -31,6 +31,7 @@ def test_sample_goes_only_to_owner_with_new_format(tmp_path, monkeypatch):
     assert "Kadro: <b>Dr. Öğretim Üyesi (öğretim üyesi)</b>" in html
     assert "İlan tarihi: <b>16.11.2026</b> (Resmî Gazete)" in html
     assert "Son başvuru" in html
+    assert "🔎" not in html and "immünohistokimya" not in html  # eşleşen satır metni bildirime yazılmaz
 
 
 def test_no_match_sends_nothing(tmp_path, monkeypatch):

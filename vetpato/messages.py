@@ -103,9 +103,6 @@ def match_message(*, key: str, source: str, url: str, result: Result, institutio
         dl = _d(deadline) + (" (tahmini)" if deadline_estimated else "")
         ph.append(f"⏳ Son başvuru: <b>{esc(dl)}</b>")
         pt.append(f"Son başvuru: {dl}")
-    for h in result.hits[:4]:
-        ph.append(f"🔎 <i>{esc(h.snippet[:420])}</i>")
-        pt.append(f"» {h.snippet[:420]}")
     if result.level in NOTES:
         ph.append(NOTES[result.level])
         pt.append(NOTES[result.level])

@@ -36,7 +36,6 @@ Her ilan bildiriminde şunlar yazar:
 📌 Kadro: Profesör (öğretim üyesi)
 📅 İlan tarihi: 16.11.2026 (Resmî Gazete)
 ⏳ Son başvuru: 30.11.2026
-🔎 ilandaki ilgili satır
 🔗 İlanı aç
 ```
 
