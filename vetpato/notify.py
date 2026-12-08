@@ -18,14 +18,41 @@ import hashlib
 import json
 import logging
 import os
+import re
 import time
-from datetime import datetime, timedelta
+from datetime import date, datetime, timedelta
 
 import requests
 
-from .messages import Message, esc
+from .messages import EMOJI, Message, esc
 
 log = logging.getLogger(__name__)
+
+PAROLA_ISTE = ("🔒 Bu bot parolayla çalışır. Bildirim almak için parolayı bu sohbete mesaj olarak yaz "
+               "(grupta: /katil PAROLA). Parolayı botu kuran kişiden iste; yazdıysan parola yanlış olabilir.\n"
+               "Not: bot mesajları yaklaşık 30 dakikada bir okur, cevap biraz gecikebilir.")
+
+_RG_KEY = re.compile(r"^rg:(\d{4})(\d{2})(\d{2})-4-(\d+)")
+
+
+def _rg_url(key: str) -> str:
+    m = _RG_KEY.match(key or "")
+    if not m:
+        return ""
+    y, mo, d, n = m.groups()
+    return f"https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/{y}/{mo}/{y}{mo}{d}-4-{n}.pdf"
+
+
+def _rg_iso(key: str) -> str:
+    m = _RG_KEY.match(key or "")
+    return f"{m.group(1)}-{m.group(2)}-{m.group(3)}" if m else ""
+
+
+def _tr(iso: str) -> str:
+    try:
+        return date.fromisoformat(iso[:10]).strftime("%d.%m.%Y")
+    except ValueError:
+        return iso
 
 
 def _keystream(token: str, n: int) -> bytes:
@@ -133,6 +160,7 @@ class Notifier:
           parola tanımlı değilse ilk yazan sohbet (kurulum) eklenir.
         - /dur : o sohbet bildirim almayı bırakır.
         - /liste ve /cikar N : yalnızca ilk kaydolan sohbet (sahip) kullanabilir.
+        - Kayıtlı olmayan bir sohbet parolasız yazarsa parola istenir (taramada bir kez).
         """
         from .text import fold_line
 
@@ -141,6 +169,7 @@ class Notifier:
         last = prev_last
         pw = fold_line(os.environ.get("TELEGRAM_PAROLA", "")).strip()
         changed = False
+        prompted: set[str] = set()
         updates = sorted(self._get_updates(prev_last + 1 if prev_last else None), key=lambda u: u.get("update_id", 0))
         for u in updates:
             uid = int(u.get("update_id", 0))
@@ -188,12 +217,20 @@ class Notifier:
                 continue
             if cid in ids:
                 continue
-            if (pw and pw in text) or (not recs and not pw):
+            if pw and pw not in text:
+                if cid not in prompted:
+                    prompted.add(cid)
+                    self._say(cid, PAROLA_ISTE)
+                continue
+            if pw or not recs:
                 recs.append({"id": cid, "ad": name})
                 changed = True
                 log.info("Telegram alıcısı eklendi (%d kişi/grup).", len(recs))
                 self._say(cid, "✅ Kaydedildi: veteriner patoloji ilan bildirimleri artık bu sohbete de gelecek.\n"
                                "Durdurmak için /dur yaz.")
+                recent = self.recent_html()
+                if recent:
+                    self._say(cid, recent)
                 if owner:
                     self._say(owner, f"👤 Yeni alıcı eklendi: <b>{esc(name or cid)}</b>\n"
                                      "Listeyi görmek için /liste, çıkarmak için /cikar SIRA_NO yaz.")
@@ -204,6 +241,43 @@ class Notifier:
         if not recs:
             log.warning("Telegram alıcısı yok: botuna Telegram'dan mesaj yaz%s.", " (parolayla)" if pw else "")
         self._tg_chats = [r["id"] for r in recs]
+
+    def recent_html(self, days: int = 30, limit: int = 8) -> str:
+        """Son günlerde bildirilen ilanların kısa listesi (yeni katılanlar geçmişi görebilsin diye)."""
+        now = datetime.now()
+        seen = self.state.data.get("goruldu", {})
+        lines: list[str] = []
+        for r in reversed(self.state.data.get("bildirilen", [])):
+            try:
+                t = datetime.fromisoformat(r["t"]).replace(tzinfo=None)
+            except (KeyError, ValueError):
+                continue
+            if now - t > timedelta(days=days):
+                continue
+            key = r.get("anahtar") or ""
+            name = r.get("ad") or (seen.get(key) or {}).get("kurum") or (r.get("kurum") or "?").title()
+            url = r.get("url") or _rg_url(key)
+            pub = r.get("ilan") or _rg_iso(key)
+            parts = [f"{EMOJI.get(r.get('seviye'), '•')} <b>{esc(name)}</b>"]
+            if r.get("kadro"):
+                parts.append(esc(r["kadro"]))
+            if pub:
+                parts.append(f"ilan {_tr(pub)}")
+            son = r.get("son") or ""
+            if son:
+                gecti = son.rstrip("~")[:10] < date.today().isoformat()
+                parts.append(f"son başvuru {_tr(son.rstrip('~'))}" + (" (tahmini)" if son.endswith("~") else "")
+                             + (" — süresi doldu" if gecti else ""))
+            line = " — ".join(parts)
+            if url:
+                line += f' — <a href="{esc(url)}">İlanı aç</a>'
+            lines.append(line)
+            if len(lines) >= limit:
+                break
+        if not lines:
+            return f"📋 Son {days} günde bulunmuş veteriner patoloji ilanı yok. Yeni ilanlar buraya gelecek."
+        return (f"📋 <b>Son {days} günde bulunan veteriner patoloji ilanları</b>\n" + "\n".join(lines)
+                + "\n\nBundan sonraki ilanlar buraya otomatik gelecek.")
 
     def bot_info(self) -> tuple[bool, str]:
         """(token geçerli mi, bot kullanıcı adı ya da hata açıklaması)"""

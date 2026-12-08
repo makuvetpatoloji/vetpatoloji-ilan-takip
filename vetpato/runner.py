@@ -182,7 +182,10 @@ class Runner:
                 self.notifier.queue(msg)  # başvurusu hâlâ açık olanları ayrıca bildir
         else:
             self.notifier.queue(msg)
-        st.add_notified(ikey, c.key, c.source, res.level, now, name=inst or c.title or "")
+        st.add_notified(ikey, c.key, c.source, res.level, now, name=inst or c.title or "", url=c.url,
+                        kadro=kadro_label(res.titles) if res.titles else "",
+                        published=published.isoformat() if published else "",
+                        deadline=(deadline.isoformat() + ("~" if est else "")) if deadline else "")
         st.inc("eslesme")
         st.mark_seen(c.key, res.level, c.source, now, extra={"kurum": (inst or "")[:80]})
         log.info("EŞLEŞME [%s] %s — %s", SEVIYE_ADI[res.level], inst, c.url)

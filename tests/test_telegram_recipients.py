@@ -50,8 +50,9 @@ def test_password_flow(tmp_path, monkeypatch):
     said = dict()
     for chat, text in n.said:
         said.setdefault(chat, []).append(text)
-    assert "222" not in said
+    assert len(said["222"]) == 1 and "parolayla çalışır" in said["222"][0]  # parola istenir, eklenmez
     assert any("Kaydedildi" in t for t in said["333"]) and any("Kaydedildi" in t for t in said["-999"])
+    assert any("Son 30 günde" in t for t in said["333"])  # yeni katılan son ilanların özetini alır
     assert sum("Yeni alıcı" in t for t in said["111"]) == 2
     assert st.data["telegram_son_guncelleme"] == 4
     assert "333" not in json_dump(st)  # kimlikler şifreli
@@ -86,3 +87,22 @@ def test_sealed_roundtrip():
     from vetpato.notify import seal
 
     assert unseal(seal('[{"id": "1", "ad": "Ç"}]', "T"), "T") == '[{"id": "1", "ad": "Ç"}]'
+
+
+def test_new_member_gets_recent_ads(tmp_path, monkeypatch):
+    from datetime import datetime
+
+    st, n = make(tmp_path, monkeypatch, [upd(1, 444, "vet-pato 2026", first_name="Arkadaş")])
+    t = datetime.now().isoformat(timespec="minutes")
+    st.data["bildirilen"] = [
+        {"kurum": "ataturk universitesi", "anahtar": "rg:20261116-4-5", "kaynak": "Resmî Gazete", "seviye": "kesin", "t": t},
+        {"kurum": "munzur universitesi", "ad": "Munzur Üniversitesi", "anahtar": "rg:20261110-4-8", "seviye": "kesin",
+         "kadro": "Öğretim Görevlisi (öğretim elemanı)", "son": "2026-11-24~", "t": t},
+    ]
+    st.data["goruldu"]["rg:20261116-4-5"] = {"kurum": "Atatürk Üniversitesi"}
+    assert n.telegram_chats() == ["444"]
+    recent = [t for c, t in n.said if c == "444" and "Son 30 günde" in t][0]
+    assert recent.index("Munzur") < recent.index("Atatürk")  # en yeni kayıt önce
+    assert "🚨 <b>Atatürk Üniversitesi</b> — ilan 16.11.2026" in recent
+    assert "eskiilanlar/2026/11/20261116-4-5.pdf" in recent
+    assert "Öğretim Görevlisi (öğretim elemanı) — ilan 10.11.2026 — son başvuru 24.11.2026 (tahmini)" in recent

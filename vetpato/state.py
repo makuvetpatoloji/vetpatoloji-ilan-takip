@@ -129,11 +129,14 @@ class State:
                 return rec
         return None
 
-    def add_notified(self, inst_key: str | None, key: str, source: str, level: str, now: datetime, name: str = "") -> None:
-        self.data["bildirilen"].append(
-            {"kurum": inst_key, "ad": name, "anahtar": key, "kaynak": source, "seviye": level,
-             "t": now.isoformat(timespec="minutes")}
-        )
+    def add_notified(self, inst_key: str | None, key: str, source: str, level: str, now: datetime, name: str = "",
+                     url: str = "", kadro: str = "", published: str = "", deadline: str = "") -> None:
+        rec = {"kurum": inst_key, "ad": name, "anahtar": key, "kaynak": source, "seviye": level,
+               "t": now.isoformat(timespec="minutes")}
+        for k, v in (("url", url), ("kadro", kadro), ("ilan", published), ("son", deadline)):
+            if v:
+                rec[k] = v
+        self.data["bildirilen"].append(rec)
 
     # --------------------------------------------------------------- sayaçlar
     def inc(self, name: str, n: int = 1) -> None:
