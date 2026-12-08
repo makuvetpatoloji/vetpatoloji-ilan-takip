@@ -272,6 +272,11 @@
    "s": "rg-kapsadi",
    "t": "2026-12-09T00:32"
   },
+  "mem:87200": {
+   "k": "memurlar.net (devlet)",
+   "s": "yok",
+   "t": "2026-12-09T01:02"
+  },
   "rg:20261108-4#metin": {
    "k": "Resmî Gazete",
    "s": "yok",
@@ -4758,8 +4763,8 @@
  },
  "gunluk": {
   "sayac": {
-   "calisma": 31,
-   "memurlar": 3,
+   "calisma": 32,
+   "memurlar": 4,
    "ocr_gorsel": 13,
    "rg_akademik": 4,
    "rg_belge": 12,
@@ -4774,28 +4779,28 @@
   "memurlar-devlet": {
    "ardisik_hata": 0,
    "hata_baslangic": null,
-   "son_basari": "2026-12-09T00:32",
+   "son_basari": "2026-12-09T01:02",
    "son_hata": "",
    "uyari_zamani": null
   },
   "memurlar-vakif": {
    "ardisik_hata": 0,
    "hata_baslangic": null,
-   "son_basari": "2026-12-09T00:32",
+   "son_basari": "2026-12-09T01:02",
    "son_hata": "",
    "uyari_zamani": null
   },
   "resmigazete": {
    "ardisik_hata": 0,
    "hata_baslangic": null,
-   "son_basari": "2026-12-09T00:32",
+   "son_basari": "2026-12-09T01:02",
    "son_hata": "",
    "uyari_zamani": null
   },
   "universiteler": {
    "ardisik_hata": 0,
    "hata_baslangic": null,
-   "son_basari": "2026-12-09T00:32",
+   "son_basari": "2026-12-09T01:02",
    "son_hata": "",
    "uyari_zamani": null
   }
@@ -4803,7 +4808,8 @@
  "kuruldu": "2026-12-07T15:05",
  "kurum_izi": {
   "mem": {
-   "ihsan dogramaci bilkent universitesi": "2026-12-07"
+   "ihsan dogramaci bilkent universitesi": "2026-12-07",
+   "munzur universitesi": "2026-12-09"
   },
   "rg": {
    "abdullah gul universitesi": "2026-12-07",
@@ -5514,21 +5520,21 @@
    "2026-12-07": {
     "akademik": 5,
     "ilan": 7,
-    "kontrol": "2026-12-09T00:32"
+    "kontrol": "2026-12-09T01:02"
    },
    "2026-12-08": {
     "akademik": 10,
     "ilan": 18,
-    "kontrol": "2026-12-09T00:32"
+    "kontrol": "2026-12-09T01:02"
    },
    "2026-12-09": {
     "akademik": 4,
     "ilan": 12,
-    "kontrol": "2026-12-09T00:32"
+    "kontrol": "2026-12-09T01:02"
    }
   },
   "son_anomali_uyarisi": null,
-  "son_tam_tarama": "2026-12-09T00:32"
+  "son_tam_tarama": "2026-12-09T01:02"
  },
  "sayfa": {
   "durum": {
