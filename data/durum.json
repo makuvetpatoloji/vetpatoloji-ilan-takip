@@ -5,21 +5,29 @@
    "kaynak": "Resmî Gazete",
    "kurum": "munzur universitesi",
    "seviye": "kesin",
-   "t": "2026-12-07T15:05"
+   "t": "2026-12-07T15:05",
+   "ad": "Munzur Üniversitesi",
+   "kadro": "Öğretim Görevlisi (öğretim elemanı)",
+   "son": "2026-11-24~"
   },
   {
    "anahtar": "rg:20261116-4-5",
    "kaynak": "Resmî Gazete",
    "kurum": "ataturk universitesi",
    "seviye": "kesin",
-   "t": "2026-12-07T15:05"
+   "t": "2026-12-07T15:05",
+   "ad": "Atatürk Üniversitesi",
+   "kadro": "Profesör (öğretim üyesi)",
+   "son": "2026-11-30"
   },
   {
    "anahtar": "rg:20261118-4-12",
    "kaynak": "Resmî Gazete",
    "kurum": "burdur mehmet akif ersoy universitesi",
    "seviye": "kesin",
-   "t": "2026-12-07T15:05"
+   "t": "2026-12-07T15:05",
+   "ad": "Burdur Mehmet Akif Ersoy Üniversitesi",
+   "kadro": "Dr. Öğretim Üyesi (öğretim üyesi)"
   }
  ],
  "giden_kutusu": [],
