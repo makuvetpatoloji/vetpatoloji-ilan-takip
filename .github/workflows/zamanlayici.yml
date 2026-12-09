@@ -41,6 +41,14 @@ jobs:
             echo "::warning title=Bekleme süresi ayarlı değil::Settings → Environments → zamanlayici → Wait timer: 30 dakika olarak ayarla. Döngü durduruldu; ayardan sonra Actions'tan bir kez 'tara' çalıştır."
             exit 0
           fi
-          gh workflow run tarama.yml --repo "$REPO" --ref main -f islem=tara
+          # GitHub'ın kendi zamanlayıcısı son 20 dakikada tarama başlattıysa yenisini başlatma
+          son=$(gh run list --repo "$REPO" --workflow tarama.yml --event schedule --limit 1 \
+                  --json createdAt --jq '.[0].createdAt // ""' 2>/dev/null || echo "")
+          if [ -n "$son" ] && [ $((simdi - $(date -d "$son" +%s))) -lt 1200 ]; then
+            echo "GitHub zamanlayıcısı $son tarihinde tarama başlatmış; bu tur atlandı."
+          else
+            gh workflow run tarama.yml --repo "$REPO" --ref main -f islem=tara
+            echo "Tarama başlatıldı."
+          fi
           gh workflow run zamanlayici.yml --repo "$REPO" --ref main -f gonderildi="$simdi"
-          echo "Tarama başlatıldı; bir sonraki tetik 30 dakika sonra."
+          echo "Bir sonraki tetik 30 dakika sonra."

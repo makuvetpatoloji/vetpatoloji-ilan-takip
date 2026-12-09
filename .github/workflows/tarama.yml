@@ -57,6 +57,10 @@ jobs:
       HEALTHCHECK_URL: ${{ secrets.HEALTHCHECK_URL }}
     steps:
       - uses: actions/checkout@v4
+        with:
+          # Kuyrukta bekleyen çalıştırma, tetiklendiği anki değil, önceki çalıştırmanın kaydettiği
+          # en güncel durumdan başlasın (aksi hâlde aynı ilan iki kez bildirilebilir ve kayıt çakışır).
+          ref: main
 
       - uses: actions/setup-python@v5
         with:
@@ -98,7 +102,15 @@ jobs:
           if git diff --cached --quiet; then echo "Durum değişmedi."; exit 0; fi
           git commit -q -m "Durum: $(date -u +'%Y-%m-%d %H:%M') UTC [skip ci]"
           for i in 1 2 3; do
-            git pull -q --rebase origin main && git push -q && exit 0
+            if git pull -q --rebase origin main; then
+              git push -q && exit 0
+            else
+              # Çakışma: çalıştırmalar sırayla ve en güncel durumdan başladığı için bu çalıştırmanın
+              # durumu en yenisidir; onu koru.
+              git checkout --theirs data/ && git add data/ && GIT_EDITOR=true git rebase --continue \
+                && git push -q && exit 0
+              git rebase --abort 2>/dev/null || true
+            fi
             sleep 5
           done
           echo "Durum kaydedilemedi" && exit 1
