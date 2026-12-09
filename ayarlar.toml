@@ -170,7 +170,8 @@ tur = "Veteriner Fakültesi + MYO"
 
 [[universite]]
 ad = "Van Yüzüncü Yıl Üniversitesi"
-url = "https://www.yyu.edu.tr/"
+# www.yyu.edu.tr yurt dışından bağlantı kabul etmiyor; üniversitenin ilan sistemi açık
+url = "https://ilan.yyu.edu.tr/"
 tur = "Veteriner Fakültesi + MYO"
 
 [[universite]]
@@ -210,7 +211,9 @@ tur = "MYO (Laborant ve Veteriner Sağlık)"
 
 [[universite]]
 ad = "İzmir Bakırçay Üniversitesi"
-url = "https://www.bakircay.edu.tr/"
+# www'li adres 403 veriyor, www'siz adres açık
+url = "https://bakircay.edu.tr/"
+ilan_sayfalari = ["https://bakircay.edu.tr/tum-haber-duyuru.aspx?type=0&page=1"]
 tur = "MYO (Laborant ve Veteriner Sağlık)"
 
 [[universite]]
@@ -280,6 +283,7 @@ tur = "MYO (Laborant ve Veteriner Sağlık)"
 
 [[universite]]
 ad = "Ordu Üniversitesi"
+# odu.edu.tr'nin hiçbir adresi yurt dışından açılmıyor; ilanları Resmî Gazete ve memurlar.net'ten izleniyor
 url = "https://www.odu.edu.tr/"
 tur = "MYO (Laborant ve Veteriner Sağlık)"
 
@@ -305,7 +309,15 @@ tur = "MYO (Laborant ve Veteriner Sağlık)"
 
 [[universite]]
 ad = "Gaziantep Üniversitesi"
-url = "https://www.gantep.edu.tr/"
+# gantep.edu.tr yurt dışından açılmıyor; gaziantep.edu.tr açık
+url = "https://www.gaziantep.edu.tr/"
+ilan_sayfalari = [
+    "https://www.gaziantep.edu.tr/duyuru/?bolum_id=2",
+    "https://www.gaziantep.edu.tr/duyuru/?bolum_id=3",
+    "https://www.gaziantep.edu.tr/duyuru/?bolum_id=4",
+    "https://www.gaziantep.edu.tr/duyuru/?bolum_id=5",
+    "https://www.gaziantep.edu.tr/duyuru/?bolum_id=6",
+]
 tur = "MYO (Laborant ve Veteriner Sağlık)"
 
 [[universite]]

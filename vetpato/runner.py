@@ -222,10 +222,12 @@ class Runner:
         for name, s in st.data["kaynak"].items():
             if s.get("ardisik_hata"):
                 notes.append(f"{name}: {s['ardisik_hata']} ardışık hata")
-        bad = [u for u, d in st.data["sayfa"].get("durum", {}).items() if d.get("ardisik_hata", 0) >= 3]
+        names = {p.url: p.ad for p in self.cfg.pages}
+        bad = [u for u, d in st.data["sayfa"].get("durum", {}).items()
+               if u in names and d.get("ardisik_hata", 0) >= 3]
         if bad:
-            names = {p.url: p.ad for p in self.cfg.pages}
-            notes.append(f"erişilemeyen {len(bad)} üniversite sitesi: " + ", ".join(names.get(u, u) for u in bad[:5])
+            notes.append(f"sitesine yurt dışından erişilemeyen {len(bad)} üniversite (ilanları Resmî Gazete ve "
+                         "memurlar.net'ten izleniyor): " + ", ".join(names.get(u, u) for u in bad[:5])
                          + (" …" if len(bad) > 5 else ""))
         if st.data["giden_kutusu"]:
             notes.append(f"{len(st.data['giden_kutusu'])} bildirim gönderilemeyi bekliyor")
