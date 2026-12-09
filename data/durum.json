@@ -187,6 +187,11 @@
    "s": "rg-kapsadi",
    "t": "2026-12-07T15:05"
   },
+  "mem:87162": {
+   "k": "memurlar.net (devlet)",
+   "s": "rg-kapsadi",
+   "t": "2026-12-09T12:06"
+  },
   "mem:87163": {
    "k": "memurlar.net (vakıf)",
    "s": "rg-kapsadi",
@@ -5018,7 +5023,8 @@
  },
  "gunluk": {
   "sayac": {
-   "calisma": 5,
+   "calisma": 6,
+   "memurlar": 1,
    "ocr_gorsel": 18,
    "site_belge": 5,
    "site_hata": 9,
@@ -5031,28 +5037,28 @@
   "memurlar-devlet": {
    "ardisik_hata": 0,
    "hata_baslangic": null,
-   "son_basari": "2026-12-09T11:36",
+   "son_basari": "2026-12-09T12:06",
    "son_hata": "",
    "uyari_zamani": null
   },
   "memurlar-vakif": {
    "ardisik_hata": 0,
    "hata_baslangic": null,
-   "son_basari": "2026-12-09T11:36",
+   "son_basari": "2026-12-09T12:06",
    "son_hata": "",
    "uyari_zamani": null
   },
   "resmigazete": {
    "ardisik_hata": 0,
    "hata_baslangic": null,
-   "son_basari": "2026-12-09T11:36",
+   "son_basari": "2026-12-09T12:06",
    "son_hata": "",
    "uyari_zamani": null
   },
   "universiteler": {
    "ardisik_hata": 0,
    "hata_baslangic": null,
-   "son_basari": "2026-12-09T11:36",
+   "son_basari": "2026-12-09T12:06",
    "son_hata": "",
    "uyari_zamani": null
   }
@@ -5773,21 +5779,21 @@
    "2026-12-07": {
     "akademik": 5,
     "ilan": 7,
-    "kontrol": "2026-12-09T11:36"
+    "kontrol": "2026-12-09T12:06"
    },
    "2026-12-08": {
     "akademik": 10,
     "ilan": 18,
-    "kontrol": "2026-12-09T11:36"
+    "kontrol": "2026-12-09T12:06"
    },
    "2026-12-09": {
     "akademik": 4,
     "ilan": 12,
-    "kontrol": "2026-12-09T11:36"
+    "kontrol": "2026-12-09T12:06"
    }
   },
   "son_anomali_uyarisi": null,
-  "son_tam_tarama": "2026-12-09T11:36"
+  "son_tam_tarama": "2026-12-09T12:06"
  },
  "sayfa": {
   "durum": {
