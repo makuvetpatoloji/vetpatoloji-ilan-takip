@@ -51,7 +51,7 @@ def _rg_date(url: str) -> date | None:
         return None
 
 
-def _site_incele(urls: list[str]) -> int:
+def _site_incele(urls: list[str], all_links: bool = False) -> int:
     """Bir üniversite sitesinde sistemin neyi izleyeceğini gösterir (ayarlar.toml'u düzenlemeden önce)."""
     from .extract import decode_html, html_links, sniff
     from .sources.universiteler import discover_listing_pages, relevant
@@ -77,6 +77,13 @@ def _site_incele(urls: list[str]) -> int:
         print(f"\n✓ {url} → {final}\n  bulunan ilan sayfaları: {pages or '-'}\n  ilgili bağlantı: {len(rel)}")
         for u, t in rel[:8]:
             print(f"    · {t[:70]} — {u}")
+        if all_links:
+            alll = html_links(html, final)
+            print(f"  tüm bağlantılar ({len(alll)}), HTML {len(html)} karakter:")
+            for u, t in alll[:80]:
+                print(f"    ° {t[:60]} — {u}")
+            if not alll:
+                print("    " + " ".join(html.split())[:600])
         for p in pages:
             pf, ph = links_of(p)
             if pf is None:
@@ -108,6 +115,7 @@ def main(argv: list[str] | None = None) -> int:
                    help="eşleşenleri ÖRNEK bildirim olarak yalnızca ilk kayıtlı sohbete (sahip) gönder")
     a.add_argument("--site", action="store_true",
                    help="adresleri üniversite sitesi olarak incele: bulunan ilan sayfaları ve izlenecek bağlantılar")
+    a.add_argument("--tum", action="store_true", help="--site ile: sayfadaki bütün bağlantıları da yaz")
     sub.add_parser("durum", help="sağlık durumunu göster")
     sub.add_parser("telegram-kimlik", help="bota yazan sohbetlerin kimlikleri")
     hb = sub.add_parser("hata-bildir", help="(GitHub Actions) çalıştırma hata verince haber ver")
@@ -166,7 +174,7 @@ def main(argv: list[str] | None = None) -> int:
         return 0 if ok else 1
 
     if args.komut == "analiz" and args.site:
-        return _site_incele(args.kaynak)
+        return _site_incele(args.kaynak, all_links=args.tum)
     if args.komut == "analiz":
         kaynaklar = args.kaynak or (ORNEK_ILANLAR if args.ornek_gonder else [])
         if not kaynaklar:
