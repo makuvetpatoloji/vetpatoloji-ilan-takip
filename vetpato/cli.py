@@ -51,6 +51,44 @@ def _rg_date(url: str) -> date | None:
         return None
 
 
+def _site_incele(urls: list[str]) -> int:
+    """Bir üniversite sitesinde sistemin neyi izleyeceğini gösterir (ayarlar.toml'u düzenlemeden önce)."""
+    from .extract import decode_html, html_links, sniff
+    from .sources.universiteler import discover_listing_pages, relevant
+
+    http = Http(timeout=25, retries=1)
+
+    def links_of(url: str) -> tuple[str, str] | tuple[None, str]:
+        try:
+            f = http.get(url, insecure_fallback=True)
+        except Exception as e:  # noqa: BLE001
+            return None, str(e)
+        if sniff(f.data, url) != "html":
+            return None, "HTML değil"
+        return f.url, decode_html(f.data, f.content_type)
+
+    for url in urls:
+        final, html = links_of(url)
+        if final is None:
+            print(f"\n✗ {url}: {html}")
+            continue
+        pages = discover_listing_pages(html, final, limit=8)
+        rel = [(u, t) for u, t in html_links(html, final) if relevant(u, t)]
+        print(f"\n✓ {url} → {final}\n  bulunan ilan sayfaları: {pages or '-'}\n  ilgili bağlantı: {len(rel)}")
+        for u, t in rel[:8]:
+            print(f"    · {t[:70]} — {u}")
+        for p in pages:
+            pf, ph = links_of(p)
+            if pf is None:
+                print(f"  ✗ {p}: {ph}")
+                continue
+            prel = [(u, t) for u, t in html_links(ph, pf) if relevant(u, t)]
+            print(f"  → {pf}: {len(prel)} ilgili bağlantı")
+            for u, t in prel[:8]:
+                print(f"    · {t[:70]} — {u}")
+    return 0
+
+
 def main(argv: list[str] | None = None) -> int:
     if hasattr(sys.stdout, "reconfigure"):
         sys.stdout.reconfigure(encoding="utf-8")
@@ -68,6 +106,8 @@ def main(argv: list[str] | None = None) -> int:
     a.add_argument("kaynak", nargs="*")
     a.add_argument("--ornek-gonder", action="store_true",
                    help="eşleşenleri ÖRNEK bildirim olarak yalnızca ilk kayıtlı sohbete (sahip) gönder")
+    a.add_argument("--site", action="store_true",
+                   help="adresleri üniversite sitesi olarak incele: bulunan ilan sayfaları ve izlenecek bağlantılar")
     sub.add_parser("durum", help="sağlık durumunu göster")
     sub.add_parser("telegram-kimlik", help="bota yazan sohbetlerin kimlikleri")
     hb = sub.add_parser("hata-bildir", help="(GitHub Actions) çalıştırma hata verince haber ver")
@@ -125,6 +165,8 @@ def main(argv: list[str] | None = None) -> int:
         state.save()
         return 0 if ok else 1
 
+    if args.komut == "analiz" and args.site:
+        return _site_incele(args.kaynak)
     if args.komut == "analiz":
         kaynaklar = args.kaynak or (ORNEK_ILANLAR if args.ornek_gonder else [])
         if not kaynaklar:
