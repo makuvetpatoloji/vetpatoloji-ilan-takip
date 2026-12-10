@@ -5236,7 +5236,7 @@
  },
  "gunluk": {
   "sayac": {
-   "calisma": 1,
+   "calisma": 2,
    "site_belge": 1,
    "site_hata": 5,
    "site_ok": 66
@@ -5248,28 +5248,28 @@
   "memurlar-devlet": {
    "ardisik_hata": 0,
    "hata_baslangic": null,
-   "son_basari": "2026-12-10T09:44",
+   "son_basari": "2026-12-10T10:14",
    "son_hata": "",
    "uyari_zamani": null
   },
   "memurlar-vakif": {
    "ardisik_hata": 0,
    "hata_baslangic": null,
-   "son_basari": "2026-12-10T09:44",
+   "son_basari": "2026-12-10T10:14",
    "son_hata": "",
    "uyari_zamani": null
   },
   "resmigazete": {
-   "ardisik_hata": 0,
-   "hata_baslangic": null,
+   "ardisik_hata": 1,
+   "hata_baslangic": "2026-12-10T10:14",
    "son_basari": "2026-12-10T09:44",
-   "son_hata": "",
+   "son_hata": "2026-12-08: zaman aşımı — https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261208-4.htm; 2026-12-09: zaman aşımı — https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261209-4.htm; 2026-12-10: www.resmigazete.gov.tr bu çalıştırmada art arda yanıt vermedi, atlandı — https://www.r",
    "uyari_zamani": null
   },
   "universiteler": {
    "ardisik_hata": 0,
    "hata_baslangic": null,
-   "son_basari": "2026-12-10T09:44",
+   "son_basari": "2026-12-10T10:14",
    "son_hata": "",
    "uyari_zamani": null
   }
@@ -5857,7 +5857,11 @@
   }
  },
  "rg": {
-  "bekleyen_gunler": [],
+  "bekleyen_gunler": [
+   "2026-12-08",
+   "2026-12-09",
+   "2026-12-10"
+  ],
   "gun_durumu": {
    "2026-11-08": {
     "akademik": 0,
