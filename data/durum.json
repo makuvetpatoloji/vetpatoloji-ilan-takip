@@ -2728,6 +2728,121 @@
    "s": "kapsam-disi",
    "t": "2026-12-10T00:10"
   },
+  "rg:20261211-4#metin": {
+   "k": "Resmî Gazete",
+   "s": "yok",
+   "t": "2026-12-11T00:19"
+  },
+  "rg:20261211-4-1": {
+   "k": "Resmî Gazete",
+   "s": "kapsam-disi",
+   "t": "2026-12-11T00:19"
+  },
+  "rg:20261211-4-10": {
+   "k": "Resmî Gazete",
+   "s": "kapsam-disi",
+   "t": "2026-12-11T00:19"
+  },
+  "rg:20261211-4-11": {
+   "k": "Resmî Gazete",
+   "s": "kapsam-disi",
+   "t": "2026-12-11T00:19"
+  },
+  "rg:20261211-4-12": {
+   "k": "Resmî Gazete",
+   "s": "yok",
+   "t": "2026-12-11T00:19"
+  },
+  "rg:20261211-4-13": {
+   "k": "Resmî Gazete",
+   "s": "yok",
+   "t": "2026-12-11T00:19"
+  },
+  "rg:20261211-4-14": {
+   "k": "Resmî Gazete",
+   "s": "kapsam-disi",
+   "t": "2026-12-11T00:19"
+  },
+  "rg:20261211-4-15": {
+   "k": "Resmî Gazete",
+   "s": "yok",
+   "t": "2026-12-11T00:19"
+  },
+  "rg:20261211-4-16": {
+   "k": "Resmî Gazete",
+   "s": "yok",
+   "t": "2026-12-11T00:19"
+  },
+  "rg:20261211-4-17": {
+   "k": "Resmî Gazete",
+   "s": "yok",
+   "t": "2026-12-11T00:19"
+  },
+  "rg:20261211-4-18": {
+   "k": "Resmî Gazete",
+   "s": "kapsam-disi",
+   "t": "2026-12-11T00:19"
+  },
+  "rg:20261211-4-19": {
+   "k": "Resmî Gazete",
+   "s": "yok",
+   "t": "2026-12-11T00:19"
+  },
+  "rg:20261211-4-2": {
+   "k": "Resmî Gazete",
+   "s": "kapsam-disi",
+   "t": "2026-12-11T00:19"
+  },
+  "rg:20261211-4-20": {
+   "k": "Resmî Gazete",
+   "s": "yok",
+   "t": "2026-12-11T00:19"
+  },
+  "rg:20261211-4-21": {
+   "k": "Resmî Gazete",
+   "s": "kapsam-disi",
+   "t": "2026-12-11T00:19"
+  },
+  "rg:20261211-4-22": {
+   "k": "Resmî Gazete",
+   "s": "kapsam-disi",
+   "t": "2026-12-11T00:19"
+  },
+  "rg:20261211-4-3": {
+   "k": "Resmî Gazete",
+   "s": "kapsam-disi",
+   "t": "2026-12-11T00:19"
+  },
+  "rg:20261211-4-4": {
+   "k": "Resmî Gazete",
+   "s": "kapsam-disi",
+   "t": "2026-12-11T00:19"
+  },
+  "rg:20261211-4-5": {
+   "k": "Resmî Gazete",
+   "s": "kapsam-disi",
+   "t": "2026-12-11T00:19"
+  },
+  "rg:20261211-4-6": {
+   "k": "Resmî Gazete",
+   "s": "kapsam-disi",
+   "t": "2026-12-11T00:19"
+  },
+  "rg:20261211-4-7": {
+   "k": "Resmî Gazete",
+   "s": "kapsam-disi",
+   "t": "2026-12-11T00:19"
+  },
+  "rg:20261211-4-8": {
+   "k": "Resmî Gazete",
+   "s": "kapsam-disi",
+   "t": "2026-12-11T00:19"
+  },
+  "rg:20261211-4-9": {
+   "k": "Resmî Gazete",
+   "s": "yok",
+   "t": "2026-12-11T00:19"
+  },
   "web:0141d233393c981c": {
    "k": "Üniversite sitesi",
    "s": "temel",
@@ -5281,8 +5396,10 @@
  },
  "gunluk": {
   "sayac": {
-   "calisma": 30,
-   "ocr_gorsel": 30,
+   "calisma": 31,
+   "ocr_gorsel": 80,
+   "rg_akademik": 8,
+   "rg_belge": 22,
    "site_belge": 10,
    "site_hata": 60,
    "site_ok": 1005
@@ -5294,28 +5411,28 @@
   "memurlar-devlet": {
    "ardisik_hata": 0,
    "hata_baslangic": null,
-   "son_basari": "2026-12-10T23:49",
+   "son_basari": "2026-12-11T00:19",
    "son_hata": "",
    "uyari_zamani": null
   },
   "memurlar-vakif": {
    "ardisik_hata": 0,
    "hata_baslangic": null,
-   "son_basari": "2026-12-10T23:49",
+   "son_basari": "2026-12-11T00:19",
    "son_hata": "",
    "uyari_zamani": null
   },
   "resmigazete": {
    "ardisik_hata": 0,
    "hata_baslangic": null,
-   "son_basari": "2026-12-10T23:49",
+   "son_basari": "2026-12-11T00:19",
    "son_hata": "",
    "uyari_zamani": null
   },
   "universiteler": {
    "ardisik_hata": 0,
    "hata_baslangic": null,
-   "son_basari": "2026-12-10T23:49",
+   "son_basari": "2026-12-11T00:19",
    "son_hata": "",
    "uyari_zamani": null
   }
@@ -5341,7 +5458,7 @@
    "ankara muzik ve guzel sanatlar universitesi": "2026-12-07",
    "ankara universitesi": "2026-12-07",
    "ankara yildirim beyazit universitesi": "2026-12-07",
-   "antalya belek universitesi": "2026-12-07",
+   "antalya belek universitesi": "2026-12-11",
    "ataturk universitesi": "2026-12-07",
    "bahcesehir universitesi": "2026-12-07",
    "balikesir universitesi": "2026-12-07",
@@ -5354,11 +5471,11 @@
    "bilecik seyh edebali universitesi": "2026-12-07",
    "bilim ve teknoloji universitesi": "2026-12-07",
    "biruni universitesi": "2026-12-09",
-   "bogazici universitesi": "2026-12-07",
+   "bogazici universitesi": "2026-12-11",
    "burdur mehmet akif ersoy universitesi": "2026-12-07",
    "bursa teknik universitesi": "2026-12-10",
    "cag universitesi": "2026-12-07",
-   "canakkale onsekiz mart universitesi": "2026-12-07",
+   "canakkale onsekiz mart universitesi": "2026-12-11",
    "cankiri karatekin universitesi": "2026-12-07",
    "cukurova universitesi": "2026-12-07",
    "dogus universitesi": "2026-12-07",
@@ -5400,17 +5517,18 @@
    "karamanoglu mehmetbey universitesi": "2026-12-07",
    "kayseri universitesi": "2026-12-07",
    "kirikkale universitesi": "2026-12-10",
-   "kocaeli saglik ve teknoloji universitesi": "2026-12-10",
+   "kocaeli saglik ve teknoloji universitesi": "2026-12-11",
    "konya teknik universitesi": "2026-12-07",
    "kutahya dumlupinar universitesi": "2026-12-07",
    "kutahya saglik bilimleri universitesi": "2026-12-08",
    "manisa celal bayar universitesi": "2026-12-07",
    "mardin artuklu universitesi": "2026-12-07",
-   "marmara universitesi": "2026-12-10",
+   "marmara universitesi": "2026-12-11",
    "mart universitesi": "2026-12-07",
    "mayis universitesi": "2026-12-07",
    "medipol universitesi": "2026-12-07",
    "mersin universitesi": "2026-12-10",
+   "mudanya universitesi": "2026-12-11",
    "mugla sitki kocman universitesi": "2026-12-07",
    "munzur universitesi": "2026-12-09",
    "mus alparslan universitesi": "2026-12-07",
@@ -5425,12 +5543,13 @@
    "piri reis universitesi": "2026-12-08",
    "recep tayyip erdogan universitesi": "2026-12-07",
    "sabanci universitesi": "2026-12-07",
-   "saglik bilimleri universitesi": "2026-12-07",
+   "saglik bilimleri universitesi": "2026-12-11",
    "sakarya universitesi": "2026-12-07",
    "sakarya uygulamali bilimler universitesi": "2026-12-07",
    "samsun universitesi": "2026-12-07",
    "sanatlar universitesi": "2026-12-07",
    "selcuk universitesi": "2026-12-07",
+   "siirt universitesi": "2026-12-11",
    "sinop universitesi": "2026-12-10",
    "sirnak universitesi": "2026-12-07",
    "sivas bilim ve teknoloji universitesi": "2026-12-08",
@@ -5521,7 +5640,8 @@
     "2026-11-23"
    ],
    "antalya belek universitesi": [
-    "2026-11-23"
+    "2026-11-23",
+    "2026-12-11"
    ],
    "ataturk universitesi": [
     "2026-11-16",
@@ -5571,7 +5691,8 @@
     "2026-12-09"
    ],
    "bogazici universitesi": [
-    "2026-11-26"
+    "2026-11-26",
+    "2026-12-11"
    ],
    "burdur mehmet akif ersoy universitesi": [
     "2026-11-18",
@@ -5586,7 +5707,8 @@
     "2026-11-25"
    ],
    "canakkale onsekiz mart universitesi": [
-    "2026-11-24"
+    "2026-11-24",
+    "2026-12-11"
    ],
    "cankiri karatekin universitesi": [
     "2026-11-13"
@@ -5742,7 +5864,8 @@
    ],
    "kocaeli saglik ve teknoloji universitesi": [
     "2026-11-09",
-    "2026-12-10"
+    "2026-12-10",
+    "2026-12-11"
    ],
    "konya teknik universitesi": [
     "2026-11-30"
@@ -5764,7 +5887,8 @@
    "marmara universitesi": [
     "2026-11-24",
     "2026-11-25",
-    "2026-12-10"
+    "2026-12-10",
+    "2026-12-11"
    ],
    "mersin universitesi": [
     "2026-11-17",
@@ -5775,6 +5899,9 @@
     "2026-12-05",
     "2026-12-08",
     "2026-12-10"
+   ],
+   "mudanya universitesi": [
+    "2026-12-11"
    ],
    "mugla sitki kocman universitesi": [
     "2026-11-14"
@@ -5830,7 +5957,8 @@
     "2026-11-09",
     "2026-11-10",
     "2026-11-14",
-    "2026-11-30"
+    "2026-11-30",
+    "2026-12-11"
    ],
    "sakarya universitesi": [
     "2026-11-26"
@@ -5844,6 +5972,9 @@
    "selcuk universitesi": [
     "2026-11-27",
     "2026-12-04"
+   ],
+   "siirt universitesi": [
+    "2026-12-11"
    ],
    "sinop universitesi": [
     "2026-12-10"
@@ -6065,16 +6196,21 @@
    "2026-12-09": {
     "akademik": 4,
     "ilan": 12,
-    "kontrol": "2026-12-10T23:49"
+    "kontrol": "2026-12-11T00:19"
    },
    "2026-12-10": {
     "akademik": 10,
     "ilan": 22,
-    "kontrol": "2026-12-10T23:49"
+    "kontrol": "2026-12-11T00:19"
+   },
+   "2026-12-11": {
+    "akademik": 8,
+    "ilan": 22,
+    "kontrol": "2026-12-11T00:19"
    }
   },
   "son_anomali_uyarisi": null,
-  "son_tam_tarama": "2026-12-10T23:49"
+  "son_tam_tarama": "2026-12-11T00:19"
  },
  "sayfa": {
   "durum": {
