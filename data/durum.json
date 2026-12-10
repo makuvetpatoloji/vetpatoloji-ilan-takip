@@ -5261,11 +5261,11 @@
  },
  "gunluk": {
   "sayac": {
-   "calisma": 10,
+   "calisma": 11,
    "ocr_gorsel": 24,
    "site_belge": 6,
-   "site_hata": 17,
-   "site_ok": 338
+   "site_hata": 20,
+   "site_ok": 406
   },
   "son_ozet": "2026-12-10"
  },
@@ -5274,28 +5274,28 @@
   "memurlar-devlet": {
    "ardisik_hata": 0,
    "hata_baslangic": null,
-   "son_basari": "2026-12-10T14:15",
+   "son_basari": "2026-12-10T14:45",
    "son_hata": "",
    "uyari_zamani": null
   },
   "memurlar-vakif": {
    "ardisik_hata": 0,
    "hata_baslangic": null,
-   "son_basari": "2026-12-10T14:15",
+   "son_basari": "2026-12-10T14:45",
    "son_hata": "",
    "uyari_zamani": null
   },
   "resmigazete": {
-   "ardisik_hata": 0,
-   "hata_baslangic": null,
+   "ardisik_hata": 1,
+   "hata_baslangic": "2026-12-10T14:45",
    "son_basari": "2026-12-10T14:15",
-   "son_hata": "",
+   "son_hata": "2026-12-08: HTTPSConnectionPool(host='www.resmigazete.gov.tr', port=443): Read timed out. (read timeout=40.0) — https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261208-4.htm; 2026-12-09: HTTPSConnectionPool(host='www.resmigazete.gov.tr', port=443): Read timed out. (read timeout=40.0) — h",
    "uyari_zamani": null
   },
   "universiteler": {
    "ardisik_hata": 0,
    "hata_baslangic": null,
-   "son_basari": "2026-12-10T14:15",
+   "son_basari": "2026-12-10T14:45",
    "son_hata": "",
    "uyari_zamani": null
   }
@@ -5884,7 +5884,11 @@
   }
  },
  "rg": {
-  "bekleyen_gunler": [],
+  "bekleyen_gunler": [
+   "2026-12-08",
+   "2026-12-09",
+   "2026-12-10"
+  ],
   "gun_durumu": {
    "2026-11-08": {
     "akademik": 0,
@@ -6059,72 +6063,72 @@
   "durum": {
    "https://aybu.edu.tr/": {
     "ardisik_hata": 0,
-    "son_basari": "2026-12-10T13:45",
+    "son_basari": "2026-12-10T14:45",
     "son_hata": ""
    },
    "https://bakircay.edu.tr/": {
     "ardisik_hata": 0,
-    "son_basari": "2026-12-10T13:45",
+    "son_basari": "2026-12-10T14:45",
     "son_hata": ""
    },
    "https://ilan.yyu.edu.tr/": {
     "ardisik_hata": 0,
-    "son_basari": "2026-12-10T13:45",
+    "son_basari": "2026-12-10T14:45",
     "son_hata": ""
    },
    "https://www.adiyaman.edu.tr/": {
     "ardisik_hata": 0,
-    "son_basari": "2026-12-10T13:45",
+    "son_basari": "2026-12-10T14:45",
     "son_hata": ""
    },
    "https://www.adu.edu.tr/": {
     "ardisik_hata": 0,
-    "son_basari": "2026-12-10T13:45",
+    "son_basari": "2026-12-10T14:45",
     "son_hata": ""
    },
    "https://www.agri.edu.tr/": {
     "ardisik_hata": 0,
-    "son_basari": "2026-12-10T13:45",
+    "son_basari": "2026-12-10T14:45",
     "son_hata": ""
    },
    "https://www.ahievran.edu.tr/": {
     "ardisik_hata": 0,
-    "son_basari": "2026-12-10T13:45",
+    "son_basari": "2026-12-10T14:45",
     "son_hata": ""
    },
    "https://www.aksaray.edu.tr/": {
     "ardisik_hata": 0,
-    "son_basari": "2026-12-10T13:45",
+    "son_basari": "2026-12-10T14:45",
     "son_hata": ""
    },
    "https://www.aku.edu.tr/": {
     "ardisik_hata": 0,
-    "son_basari": "2026-12-10T13:45",
+    "son_basari": "2026-12-10T14:45",
     "son_hata": ""
    },
    "https://www.alparslan.edu.tr/": {
     "ardisik_hata": 0,
-    "son_basari": "2026-12-10T13:45",
+    "son_basari": "2026-12-10T14:45",
     "son_hata": ""
    },
    "https://www.amasya.edu.tr/": {
     "ardisik_hata": 0,
-    "son_basari": "2026-12-10T13:45",
+    "son_basari": "2026-12-10T14:45",
     "son_hata": ""
    },
    "https://www.ankara.edu.tr/": {
     "ardisik_hata": 0,
-    "son_basari": "2026-12-10T13:45",
+    "son_basari": "2026-12-10T14:45",
     "son_hata": ""
    },
    "https://www.ardahan.edu.tr/": {
     "ardisik_hata": 0,
-    "son_basari": "2026-12-10T13:45",
+    "son_basari": "2026-12-10T14:45",
     "son_hata": ""
    },
    "https://www.atauni.edu.tr/": {
     "ardisik_hata": 0,
-    "son_basari": "2026-12-10T13:45",
+    "son_basari": "2026-12-10T14:45",
     "son_hata": ""
    },
    "https://www.bakircay.edu.tr/": {
@@ -6134,97 +6138,97 @@
    },
    "https://www.balikesir.edu.tr/": {
     "ardisik_hata": 0,
-    "son_basari": "2026-12-10T13:45",
+    "son_basari": "2026-12-10T14:45",
     "son_hata": ""
    },
    "https://www.bandirma.edu.tr/": {
     "ardisik_hata": 0,
-    "son_basari": "2026-12-10T13:45",
+    "son_basari": "2026-12-10T14:45",
     "son_hata": ""
    },
    "https://www.batman.edu.tr/": {
     "ardisik_hata": 0,
-    "son_basari": "2026-12-10T13:45",
+    "son_basari": "2026-12-10T14:45",
     "son_hata": ""
    },
    "https://www.bayburt.edu.tr/": {
     "ardisik_hata": 0,
-    "son_basari": "2026-12-10T13:45",
+    "son_basari": "2026-12-10T14:45",
     "son_hata": ""
    },
    "https://www.beu.edu.tr/": {
     "ardisik_hata": 0,
-    "son_basari": "2026-12-10T13:45",
+    "son_basari": "2026-12-10T14:45",
     "son_hata": ""
    },
    "https://www.beun.edu.tr/": {
     "ardisik_hata": 0,
-    "son_basari": "2026-12-10T13:45",
+    "son_basari": "2026-12-10T14:45",
     "son_hata": ""
    },
    "https://www.bingol.edu.tr/": {
     "ardisik_hata": 0,
-    "son_basari": "2026-12-10T13:45",
+    "son_basari": "2026-12-10T14:45",
     "son_hata": ""
    },
    "https://www.bozok.edu.tr/": {
     "ardisik_hata": 0,
-    "son_basari": "2026-12-10T13:45",
+    "son_basari": "2026-12-10T14:45",
     "son_hata": ""
    },
    "https://www.comu.edu.tr/": {
     "ardisik_hata": 0,
-    "son_basari": "2026-12-10T13:45",
+    "son_basari": "2026-12-10T14:45",
     "son_hata": ""
    },
    "https://www.cu.edu.tr/": {
     "ardisik_hata": 0,
-    "son_basari": "2026-12-10T13:45",
+    "son_basari": "2026-12-10T14:45",
     "son_hata": ""
    },
    "https://www.cumhuriyet.edu.tr/": {
-    "ardisik_hata": 6,
+    "ardisik_hata": 7,
     "son_basari": "2026-12-10T07:41",
     "son_hata": "zaman aşımı — https://www.cumhuriyet.edu.tr/"
    },
    "https://www.deu.edu.tr/": {
     "ardisik_hata": 0,
-    "son_basari": "2026-12-10T13:45",
+    "son_basari": "2026-12-10T14:45",
     "son_hata": ""
    },
    "https://www.dicle.edu.tr/": {
     "ardisik_hata": 0,
-    "son_basari": "2026-12-10T13:45",
+    "son_basari": "2026-12-10T14:45",
     "son_hata": ""
    },
    "https://www.duzce.edu.tr/": {
     "ardisik_hata": 0,
-    "son_basari": "2026-12-10T13:45",
+    "son_basari": "2026-12-10T14:45",
     "son_hata": ""
    },
    "https://www.ebyu.edu.tr/": {
     "ardisik_hata": 0,
-    "son_basari": "2026-12-10T13:45",
+    "son_basari": "2026-12-10T14:45",
     "son_hata": ""
    },
    "https://www.ege.edu.tr/": {
     "ardisik_hata": 0,
-    "son_basari": "2026-12-10T13:45",
+    "son_basari": "2026-12-10T14:45",
     "son_hata": ""
    },
    "https://www.erbakan.edu.tr/": {
     "ardisik_hata": 0,
-    "son_basari": "2026-12-10T13:45",
+    "son_basari": "2026-12-10T14:45",
     "son_hata": ""
    },
    "https://www.erciyes.edu.tr/": {
     "ardisik_hata": 0,
-    "son_basari": "2026-12-10T13:45",
+    "son_basari": "2026-12-10T14:45",
     "son_hata": ""
    },
    "https://www.firat.edu.tr/": {
     "ardisik_hata": 0,
-    "son_basari": "2026-12-10T13:45",
+    "son_basari": "2026-12-10T14:45",
     "son_hata": ""
    },
    "https://www.gantep.edu.tr/": {
@@ -6234,192 +6238,192 @@
    },
    "https://www.gaziantep.edu.tr/": {
     "ardisik_hata": 0,
-    "son_basari": "2026-12-10T13:45",
+    "son_basari": "2026-12-10T14:45",
     "son_hata": ""
    },
    "https://www.giresun.edu.tr/": {
     "ardisik_hata": 0,
-    "son_basari": "2026-12-10T13:45",
+    "son_basari": "2026-12-10T14:45",
     "son_hata": ""
    },
    "https://www.gop.edu.tr/": {
     "ardisik_hata": 0,
-    "son_basari": "2026-12-10T13:45",
+    "son_basari": "2026-12-10T14:45",
     "son_hata": ""
    },
    "https://www.gumushane.edu.tr/": {
     "ardisik_hata": 0,
-    "son_basari": "2026-12-10T13:45",
+    "son_basari": "2026-12-10T14:45",
     "son_hata": ""
    },
    "https://www.hakkari.edu.tr/": {
     "ardisik_hata": 0,
-    "son_basari": "2026-12-10T13:45",
+    "son_basari": "2026-12-10T14:45",
     "son_hata": ""
    },
    "https://www.harran.edu.tr/": {
     "ardisik_hata": 0,
-    "son_basari": "2026-12-10T13:45",
+    "son_basari": "2026-12-10T14:45",
     "son_hata": ""
    },
    "https://www.hitit.edu.tr/": {
     "ardisik_hata": 0,
-    "son_basari": "2026-12-10T13:45",
+    "son_basari": "2026-12-10T14:45",
     "son_hata": ""
    },
    "https://www.ibu.edu.tr/": {
     "ardisik_hata": 0,
-    "son_basari": "2026-12-10T13:45",
+    "son_basari": "2026-12-10T14:45",
     "son_hata": ""
    },
    "https://www.igdir.edu.tr/": {
     "ardisik_hata": 0,
-    "son_basari": "2026-12-10T13:45",
+    "son_basari": "2026-12-10T14:45",
     "son_hata": ""
    },
    "https://www.isparta.edu.tr/": {
     "ardisik_hata": 0,
-    "son_basari": "2026-12-10T13:45",
+    "son_basari": "2026-12-10T14:45",
     "son_hata": ""
    },
    "https://www.istiklal.edu.tr/": {
     "ardisik_hata": 0,
-    "son_basari": "2026-12-10T13:45",
+    "son_basari": "2026-12-10T14:45",
     "son_hata": ""
    },
    "https://www.iuc.edu.tr/": {
-    "ardisik_hata": 5,
+    "ardisik_hata": 6,
     "son_basari": "2026-12-10T08:43",
     "son_hata": "zaman aşımı — https://www.iuc.edu.tr/"
    },
    "https://www.kafkas.edu.tr/": {
     "ardisik_hata": 0,
-    "son_basari": "2026-12-10T13:45",
+    "son_basari": "2026-12-10T14:45",
     "son_hata": ""
    },
    "https://www.karatekin.edu.tr/": {
     "ardisik_hata": 0,
-    "son_basari": "2026-12-10T13:45",
+    "son_basari": "2026-12-10T14:45",
     "son_hata": ""
    },
    "https://www.kastamonu.edu.tr/": {
     "ardisik_hata": 0,
-    "son_basari": "2026-12-10T13:45",
+    "son_basari": "2026-12-10T14:45",
     "son_hata": ""
    },
    "https://www.kayseri.edu.tr/": {
     "ardisik_hata": 0,
-    "son_basari": "2026-12-10T13:45",
+    "son_basari": "2026-12-10T14:45",
     "son_hata": ""
    },
    "https://www.kku.edu.tr/": {
     "ardisik_hata": 0,
-    "son_basari": "2026-12-10T13:45",
+    "son_basari": "2026-12-10T14:45",
     "son_hata": ""
    },
    "https://www.ktu.edu.tr/": {
     "ardisik_hata": 0,
-    "son_basari": "2026-12-10T13:45",
+    "son_basari": "2026-12-10T14:45",
     "son_hata": ""
    },
    "https://www.mehmetakif.edu.tr/": {
     "ardisik_hata": 0,
-    "son_basari": "2026-12-10T13:45",
+    "son_basari": "2026-12-10T14:45",
     "son_hata": ""
    },
    "https://www.mersin.edu.tr/": {
     "ardisik_hata": 0,
-    "son_basari": "2026-12-10T13:45",
+    "son_basari": "2026-12-10T14:45",
     "son_hata": ""
    },
    "https://www.mku.edu.tr/": {
     "ardisik_hata": 0,
-    "son_basari": "2026-12-10T13:45",
+    "son_basari": "2026-12-10T14:45",
     "son_hata": ""
    },
    "https://www.mu.edu.tr/": {
     "ardisik_hata": 0,
-    "son_basari": "2026-12-10T13:45",
+    "son_basari": "2026-12-10T14:45",
     "son_hata": ""
    },
    "https://www.munzur.edu.tr/": {
     "ardisik_hata": 0,
-    "son_basari": "2026-12-10T13:45",
+    "son_basari": "2026-12-10T14:45",
     "son_hata": ""
    },
    "https://www.nevsehir.edu.tr/": {
     "ardisik_hata": 0,
-    "son_basari": "2026-12-10T13:45",
+    "son_basari": "2026-12-10T14:45",
     "son_hata": ""
    },
    "https://www.nku.edu.tr/": {
     "ardisik_hata": 0,
-    "son_basari": "2026-12-10T13:45",
+    "son_basari": "2026-12-10T14:45",
     "son_hata": ""
    },
    "https://www.odu.edu.tr/": {
-    "ardisik_hata": 66,
+    "ardisik_hata": 67,
     "son_basari": null,
     "son_hata": "HTTPSConnectionPool(host='www.odu.edu.tr', port=443): Read timed out. — https://www.odu.edu.tr/"
    },
    "https://www.ohu.edu.tr/": {
     "ardisik_hata": 0,
-    "son_basari": "2026-12-10T13:45",
+    "son_basari": "2026-12-10T14:45",
     "son_hata": ""
    },
    "https://www.omu.edu.tr/": {
     "ardisik_hata": 0,
-    "son_basari": "2026-12-10T13:45",
+    "son_basari": "2026-12-10T14:45",
     "son_hata": ""
    },
    "https://www.osmaniye.edu.tr/": {
     "ardisik_hata": 0,
-    "son_basari": "2026-12-10T13:45",
+    "son_basari": "2026-12-10T14:45",
     "son_hata": ""
    },
    "https://www.ozal.edu.tr/": {
     "ardisik_hata": 0,
-    "son_basari": "2026-12-10T13:45",
+    "son_basari": "2026-12-10T14:45",
     "son_hata": ""
    },
    "https://www.pau.edu.tr/": {
     "ardisik_hata": 0,
-    "son_basari": "2026-12-10T13:45",
+    "son_basari": "2026-12-10T14:45",
     "son_hata": ""
    },
    "https://www.selcuk.edu.tr/": {
     "ardisik_hata": 0,
-    "son_basari": "2026-12-10T13:45",
+    "son_basari": "2026-12-10T14:45",
     "son_hata": ""
    },
    "https://www.siirt.edu.tr/": {
     "ardisik_hata": 0,
-    "son_basari": "2026-12-10T13:45",
+    "son_basari": "2026-12-10T14:45",
     "son_hata": ""
    },
    "https://www.sirnak.edu.tr/": {
     "ardisik_hata": 0,
-    "son_basari": "2026-12-10T13:45",
+    "son_basari": "2026-12-10T14:45",
     "son_hata": ""
    },
    "https://www.subu.edu.tr/": {
     "ardisik_hata": 0,
-    "son_basari": "2026-12-10T13:45",
+    "son_basari": "2026-12-10T14:45",
     "son_hata": ""
    },
    "https://www.trakya.edu.tr/": {
     "ardisik_hata": 0,
-    "son_basari": "2026-12-10T13:45",
+    "son_basari": "2026-12-10T14:45",
     "son_hata": ""
    },
    "https://www.uludag.edu.tr/": {
     "ardisik_hata": 0,
-    "son_basari": "2026-12-10T13:45",
+    "son_basari": "2026-12-10T14:45",
     "son_hata": ""
    },
    "https://www.usak.edu.tr/": {
     "ardisik_hata": 0,
-    "son_basari": "2026-12-10T13:45",
+    "son_basari": "2026-12-10T14:45",
     "son_hata": ""
    },
    "https://www.yyu.edu.tr/": {
@@ -6485,7 +6489,7 @@
     "sayfalar": [
      "https://personel.alparslan.edu.tr/tr"
     ],
-    "t": "2026-12-07T15:05"
+    "t": "2000-01-01T00:00"
    },
    "https://www.amasya.edu.tr/": {
     "sayfalar": [
@@ -6603,7 +6607,7 @@
      "https://www.erciyes.edu.tr/tr/duyuru-detay/34187/14072026-tarihli-ve-33310-sayili-resmi-gazete-1045-ve-1072-nolu-ilanlar-icin-yayimlanan-29072026-tarihli-ve-33324-sayili-resmi-gazete-iptal-ilani",
      "https://www.erciyes.edu.tr/tr/duyuru-detay/34146/sosyal-bilimleri-enstitusu-2026-2027-guz-yatay-gecis-ilan-metni"
     ],
-    "t": "2026-12-07T15:05"
+    "t": "2000-01-01T00:00"
    },
    "https://www.firat.edu.tr/": {
     "sayfalar": [
@@ -6827,10 +6831,10 @@
   },
   "son_ozet": {
    "erisilen": 68,
-   "izlenen_sayfa": 140,
+   "izlenen_sayfa": 134,
    "toplam": 71
   },
-  "son_tarama": "2026-12-10T13:45",
+  "son_tarama": "2026-12-10T14:45",
   "temel_alinan": [
    "http://pdb.ibu.edu.tr/",
    "http://persdb.isparta.edu.tr/",
