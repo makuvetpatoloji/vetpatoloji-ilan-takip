@@ -5261,7 +5261,7 @@
  },
  "gunluk": {
   "sayac": {
-   "calisma": 9,
+   "calisma": 10,
    "ocr_gorsel": 24,
    "site_belge": 6,
    "site_hata": 17,
@@ -5274,28 +5274,28 @@
   "memurlar-devlet": {
    "ardisik_hata": 0,
    "hata_baslangic": null,
-   "son_basari": "2026-12-10T13:45",
+   "son_basari": "2026-12-10T14:15",
    "son_hata": "",
    "uyari_zamani": null
   },
   "memurlar-vakif": {
    "ardisik_hata": 0,
    "hata_baslangic": null,
-   "son_basari": "2026-12-10T13:45",
+   "son_basari": "2026-12-10T14:15",
    "son_hata": "",
    "uyari_zamani": null
   },
   "resmigazete": {
-   "ardisik_hata": 1,
-   "hata_baslangic": "2026-12-10T13:45",
-   "son_basari": "2026-12-10T13:15",
-   "son_hata": "2026-12-08: zaman aşımı — https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261208-4.htm; 2026-12-09: zaman aşımı — https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261209-4.htm; 2026-12-10: www.resmigazete.gov.tr bu çalıştırmada art arda yanıt vermedi, atlandı — https://www.r",
+   "ardisik_hata": 0,
+   "hata_baslangic": null,
+   "son_basari": "2026-12-10T14:15",
+   "son_hata": "",
    "uyari_zamani": null
   },
   "universiteler": {
    "ardisik_hata": 0,
    "hata_baslangic": null,
-   "son_basari": "2026-12-10T13:45",
+   "son_basari": "2026-12-10T14:15",
    "son_hata": "",
    "uyari_zamani": null
   }
@@ -5884,11 +5884,7 @@
   }
  },
  "rg": {
-  "bekleyen_gunler": [
-   "2026-12-08",
-   "2026-12-09",
-   "2026-12-10"
-  ],
+  "bekleyen_gunler": [],
   "gun_durumu": {
    "2026-11-08": {
     "akademik": 0,
@@ -6043,21 +6039,21 @@
    "2026-12-08": {
     "akademik": 10,
     "ilan": 18,
-    "kontrol": "2026-12-10T13:15"
+    "kontrol": "2026-12-10T14:15"
    },
    "2026-12-09": {
     "akademik": 4,
     "ilan": 12,
-    "kontrol": "2026-12-10T13:15"
+    "kontrol": "2026-12-10T14:15"
    },
    "2026-12-10": {
     "akademik": 10,
     "ilan": 22,
-    "kontrol": "2026-12-10T13:15"
+    "kontrol": "2026-12-10T14:15"
    }
   },
   "son_anomali_uyarisi": null,
-  "son_tam_tarama": "2026-12-10T13:15"
+  "son_tam_tarama": "2026-12-10T14:15"
  },
  "sayfa": {
   "durum": {
