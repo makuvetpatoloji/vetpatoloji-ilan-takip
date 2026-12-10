@@ -329,6 +329,16 @@
    "s": "rg-kapsadi",
    "t": "2026-12-11T00:49"
   },
+  "mem:87210": {
+   "k": "memurlar.net (devlet)",
+   "s": "rg-kapsadi",
+   "t": "2026-12-11T01:19"
+  },
+  "mem:87212": {
+   "k": "memurlar.net (devlet)",
+   "s": "rg-kapsadi",
+   "t": "2026-12-11T01:19"
+  },
   "rg:20261108-4#metin": {
    "k": "Resmî Gazete",
    "s": "yok",
@@ -5406,8 +5416,8 @@
  },
  "gunluk": {
   "sayac": {
-   "calisma": 32,
-   "memurlar": 2,
+   "calisma": 33,
+   "memurlar": 4,
    "ocr_gorsel": 80,
    "rg_akademik": 8,
    "rg_belge": 22,
@@ -5422,28 +5432,28 @@
   "memurlar-devlet": {
    "ardisik_hata": 0,
    "hata_baslangic": null,
-   "son_basari": "2026-12-11T00:49",
+   "son_basari": "2026-12-11T01:19",
    "son_hata": "",
    "uyari_zamani": null
   },
   "memurlar-vakif": {
    "ardisik_hata": 0,
    "hata_baslangic": null,
-   "son_basari": "2026-12-11T00:49",
+   "son_basari": "2026-12-11T01:19",
    "son_hata": "",
    "uyari_zamani": null
   },
   "resmigazete": {
    "ardisik_hata": 0,
    "hata_baslangic": null,
-   "son_basari": "2026-12-11T00:49",
+   "son_basari": "2026-12-11T01:19",
    "son_hata": "",
    "uyari_zamani": null
   },
   "universiteler": {
    "ardisik_hata": 0,
    "hata_baslangic": null,
-   "son_basari": "2026-12-11T00:49",
+   "son_basari": "2026-12-11T01:19",
    "son_hata": "",
    "uyari_zamani": null
   }
@@ -6207,21 +6217,21 @@
    "2026-12-09": {
     "akademik": 4,
     "ilan": 12,
-    "kontrol": "2026-12-11T00:49"
+    "kontrol": "2026-12-11T01:19"
    },
    "2026-12-10": {
     "akademik": 10,
     "ilan": 22,
-    "kontrol": "2026-12-11T00:49"
+    "kontrol": "2026-12-11T01:19"
    },
    "2026-12-11": {
     "akademik": 8,
     "ilan": 22,
-    "kontrol": "2026-12-11T00:49"
+    "kontrol": "2026-12-11T01:19"
    }
   },
   "son_anomali_uyarisi": null,
-  "son_tam_tarama": "2026-12-11T00:49"
+  "son_tam_tarama": "2026-12-11T01:19"
  },
  "sayfa": {
   "durum": {
