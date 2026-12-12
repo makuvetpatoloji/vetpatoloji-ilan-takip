@@ -2928,6 +2928,31 @@
    "s": "kapsam-disi",
    "t": "2026-12-12T00:27"
   },
+  "rg:20261213-4#metin": {
+   "k": "Resmî Gazete",
+   "s": "yok",
+   "t": "2026-12-13T00:05"
+  },
+  "rg:20261213-4-1": {
+   "k": "Resmî Gazete",
+   "s": "kapsam-disi",
+   "t": "2026-12-13T00:05"
+  },
+  "rg:20261213-4-2": {
+   "k": "Resmî Gazete",
+   "s": "kapsam-disi",
+   "t": "2026-12-13T00:05"
+  },
+  "rg:20261213-4-3": {
+   "k": "Resmî Gazete",
+   "s": "kapsam-disi",
+   "t": "2026-12-13T00:05"
+  },
+  "rg:20261213-4-4": {
+   "k": "Resmî Gazete",
+   "s": "kapsam-disi",
+   "t": "2026-12-13T00:05"
+  },
   "web:0141d233393c981c": {
    "k": "Üniversite sitesi",
    "s": "temel",
@@ -5531,7 +5556,9 @@
  },
  "gunluk": {
   "sayac": {
-   "calisma": 29,
+   "calisma": 30,
+   "ocr_gorsel": 22,
+   "rg_belge": 4,
    "site_hata": 178,
    "site_ok": 887
   },
@@ -5542,28 +5569,28 @@
   "memurlar-devlet": {
    "ardisik_hata": 0,
    "hata_baslangic": null,
-   "son_basari": "2026-12-12T23:35",
+   "son_basari": "2026-12-13T00:05",
    "son_hata": "",
    "uyari_zamani": null
   },
   "memurlar-vakif": {
    "ardisik_hata": 0,
    "hata_baslangic": null,
-   "son_basari": "2026-12-12T23:35",
+   "son_basari": "2026-12-13T00:05",
    "son_hata": "",
    "uyari_zamani": null
   },
   "resmigazete": {
    "ardisik_hata": 0,
    "hata_baslangic": null,
-   "son_basari": "2026-12-12T23:35",
+   "son_basari": "2026-12-13T00:05",
    "son_hata": "",
    "uyari_zamani": null
   },
   "universiteler": {
    "ardisik_hata": 0,
    "hata_baslangic": null,
-   "son_basari": "2026-12-12T23:35",
+   "son_basari": "2026-12-13T00:05",
    "son_hata": "",
    "uyari_zamani": null
   }
@@ -6348,16 +6375,21 @@
    "2026-12-11": {
     "akademik": 8,
     "ilan": 22,
-    "kontrol": "2026-12-12T23:35"
+    "kontrol": "2026-12-13T00:05"
    },
    "2026-12-12": {
     "akademik": 3,
     "ilan": 9,
-    "kontrol": "2026-12-12T23:35"
+    "kontrol": "2026-12-13T00:05"
+   },
+   "2026-12-13": {
+    "akademik": 0,
+    "ilan": 4,
+    "kontrol": "2026-12-13T00:05"
    }
   },
   "son_anomali_uyarisi": null,
-  "son_tam_tarama": "2026-12-12T23:35"
+  "son_tam_tarama": "2026-12-13T00:05"
  },
  "sayfa": {
   "durum": {
