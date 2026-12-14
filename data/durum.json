@@ -5681,7 +5681,7 @@
  },
  "gunluk": {
   "sayac": {
-   "calisma": 44,
+   "calisma": 45,
    "memurlar": 6,
    "ocr_gorsel": 12,
    "rg_akademik": 9,
@@ -5697,28 +5697,28 @@
   "memurlar-devlet": {
    "ardisik_hata": 0,
    "hata_baslangic": null,
-   "son_basari": "2026-12-14T06:44",
+   "son_basari": "2026-12-14T07:14",
    "son_hata": "",
    "uyari_zamani": null
   },
   "memurlar-vakif": {
    "ardisik_hata": 0,
    "hata_baslangic": null,
-   "son_basari": "2026-12-14T06:44",
+   "son_basari": "2026-12-14T07:14",
    "son_hata": "",
    "uyari_zamani": null
   },
   "resmigazete": {
-   "ardisik_hata": 0,
-   "hata_baslangic": null,
+   "ardisik_hata": 1,
+   "hata_baslangic": "2026-12-14T07:14",
    "son_basari": "2026-12-14T06:44",
-   "son_hata": "",
+   "son_hata": "2026-12-12: HTTPSConnectionPool(host='www.resmigazete.gov.tr', port=443): Read timed out. (read timeout=40.0) — https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261212-4.htm; 2026-12-13: HTTPSConnectionPool(host='www.resmigazete.gov.tr', port=443): Read timed out. (read timeout=40.0) — h",
    "uyari_zamani": null
   },
   "universiteler": {
    "ardisik_hata": 0,
    "hata_baslangic": null,
-   "son_basari": "2026-12-14T06:44",
+   "son_basari": "2026-12-14T07:14",
    "son_hata": "",
    "uyari_zamani": null
   }
@@ -6348,7 +6348,11 @@
   }
  },
  "rg": {
-  "bekleyen_gunler": [],
+  "bekleyen_gunler": [
+   "2026-12-12",
+   "2026-12-13",
+   "2026-12-14"
+  ],
   "gun_durumu": {
    "2026-11-08": {
     "akademik": 0,
