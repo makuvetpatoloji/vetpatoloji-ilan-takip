@@ -404,6 +404,26 @@
    "s": "rg-kapsadi",
    "t": "2026-12-15T00:51"
   },
+  "mem:87239": {
+   "k": "memurlar.net (devlet)",
+   "s": "yok",
+   "t": "2026-12-15T01:21"
+  },
+  "mem:87240": {
+   "k": "memurlar.net (devlet)",
+   "s": "yok",
+   "t": "2026-12-15T01:21"
+  },
+  "mem:87241": {
+   "k": "memurlar.net (devlet)",
+   "s": "yok",
+   "t": "2026-12-15T01:21"
+  },
+  "mem:87242": {
+   "k": "memurlar.net (devlet)",
+   "s": "yok",
+   "t": "2026-12-15T01:21"
+  },
   "rg:20261108-4#metin": {
    "k": "Resmî Gazete",
    "s": "yok",
@@ -5836,9 +5856,9 @@
  },
  "gunluk": {
   "sayac": {
-   "calisma": 32,
-   "memurlar": 4,
-   "ocr_gorsel": 26,
+   "calisma": 33,
+   "memurlar": 8,
+   "ocr_gorsel": 38,
    "rg_akademik": 9,
    "rg_belge": 18,
    "site_belge": 8,
@@ -5852,28 +5872,28 @@
   "memurlar-devlet": {
    "ardisik_hata": 0,
    "hata_baslangic": null,
-   "son_basari": "2026-12-15T00:51",
+   "son_basari": "2026-12-15T01:21",
    "son_hata": "",
    "uyari_zamani": null
   },
   "memurlar-vakif": {
    "ardisik_hata": 0,
    "hata_baslangic": null,
-   "son_basari": "2026-12-15T00:51",
+   "son_basari": "2026-12-15T01:21",
    "son_hata": "",
    "uyari_zamani": null
   },
   "resmigazete": {
-   "ardisik_hata": 0,
-   "hata_baslangic": null,
+   "ardisik_hata": 1,
+   "hata_baslangic": "2026-12-15T01:21",
    "son_basari": "2026-12-15T00:51",
-   "son_hata": "",
+   "son_hata": "2026-12-13: HTTPSConnectionPool(host='www.resmigazete.gov.tr', port=443): Read timed out. (read timeout=40.0) — https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261213-4.htm; 2026-12-14: HTTPSConnectionPool(host='www.resmigazete.gov.tr', port=443): Read timed out. (read timeout=40.0) — h",
    "uyari_zamani": null
   },
   "universiteler": {
    "ardisik_hata": 0,
    "hata_baslangic": null,
-   "son_basari": "2026-12-15T00:51",
+   "son_basari": "2026-12-15T01:21",
    "son_hata": "",
    "uyari_zamani": null
   }
@@ -5882,9 +5902,13 @@
  "kurum_izi": {
   "mem": {
    "gazi universitesi": "2026-12-14",
+   "ibn haldun universitesi": "2026-12-15",
    "ihsan dogramaci bilkent universitesi": "2026-12-07",
+   "mardin artuklu universitesi": "2026-12-15",
    "munzur universitesi": "2026-12-09",
-   "ogrenim gorulen universitesi": "2026-12-10"
+   "ogrenim gorulen universitesi": "2026-12-10",
+   "orta dogu teknik universitesi": "2026-12-15",
+   "yuksek ihtisas universitesi": "2026-12-15"
   },
   "rg": {
    "abdullah gul universitesi": "2026-12-07",
@@ -6529,7 +6553,11 @@
   }
  },
  "rg": {
-  "bekleyen_gunler": [],
+  "bekleyen_gunler": [
+   "2026-12-13",
+   "2026-12-14",
+   "2026-12-15"
+  ],
   "gun_durumu": {
    "2026-11-08": {
     "akademik": 0,
