@@ -6126,7 +6126,7 @@
  },
  "gunluk": {
   "sayac": {
-   "calisma": 25,
+   "calisma": 26,
    "ocr_gorsel": 9,
    "site_belge": 24,
    "site_hata": 140,
@@ -6139,28 +6139,28 @@
   "memurlar-devlet": {
    "ardisik_hata": 0,
    "hata_baslangic": null,
-   "son_basari": "2026-12-15T21:58",
+   "son_basari": "2026-12-15T22:28",
    "son_hata": "",
    "uyari_zamani": null
   },
   "memurlar-vakif": {
    "ardisik_hata": 0,
    "hata_baslangic": null,
-   "son_basari": "2026-12-15T21:58",
+   "son_basari": "2026-12-15T22:28",
    "son_hata": "",
    "uyari_zamani": null
   },
   "resmigazete": {
    "ardisik_hata": 0,
    "hata_baslangic": null,
-   "son_basari": "2026-12-15T21:58",
+   "son_basari": "2026-12-15T22:28",
    "son_hata": "",
    "uyari_zamani": null
   },
   "universiteler": {
    "ardisik_hata": 0,
    "hata_baslangic": null,
-   "son_basari": "2026-12-15T21:58",
+   "son_basari": "2026-12-15T22:28",
    "son_hata": "",
    "uyari_zamani": null
   }
@@ -7002,21 +7002,21 @@
    "2026-12-13": {
     "akademik": 0,
     "ilan": 4,
-    "kontrol": "2026-12-15T21:58"
+    "kontrol": "2026-12-15T22:28"
    },
    "2026-12-14": {
     "akademik": 9,
     "ilan": 12,
-    "kontrol": "2026-12-15T21:58"
+    "kontrol": "2026-12-15T22:28"
    },
    "2026-12-15": {
     "akademik": 9,
     "ilan": 18,
-    "kontrol": "2026-12-15T21:58"
+    "kontrol": "2026-12-15T22:28"
    }
   },
   "son_anomali_uyarisi": null,
-  "son_tam_tarama": "2026-12-15T21:58"
+  "son_tam_tarama": "2026-12-15T22:28"
  },
  "sayfa": {
   "durum": {
