@@ -3498,6 +3498,76 @@
    "s": "kapsam-disi",
    "t": "2026-12-18T00:17"
   },
+  "rg:20261219-4#metin": {
+   "k": "Resmî Gazete",
+   "s": "yok",
+   "t": "2026-12-19T00:28"
+  },
+  "rg:20261219-4-1": {
+   "k": "Resmî Gazete",
+   "s": "yok",
+   "t": "2026-12-19T00:28"
+  },
+  "rg:20261219-4-10": {
+   "k": "Resmî Gazete",
+   "s": "kapsam-disi",
+   "t": "2026-12-19T00:28"
+  },
+  "rg:20261219-4-11": {
+   "k": "Resmî Gazete",
+   "s": "kapsam-disi",
+   "t": "2026-12-19T00:28"
+  },
+  "rg:20261219-4-12": {
+   "k": "Resmî Gazete",
+   "s": "kapsam-disi",
+   "t": "2026-12-19T00:28"
+  },
+  "rg:20261219-4-13": {
+   "k": "Resmî Gazete",
+   "s": "kapsam-disi",
+   "t": "2026-12-19T00:28"
+  },
+  "rg:20261219-4-2": {
+   "k": "Resmî Gazete",
+   "s": "kapsam-disi",
+   "t": "2026-12-19T00:28"
+  },
+  "rg:20261219-4-3": {
+   "k": "Resmî Gazete",
+   "s": "kapsam-disi",
+   "t": "2026-12-19T00:28"
+  },
+  "rg:20261219-4-4": {
+   "k": "Resmî Gazete",
+   "s": "kapsam-disi",
+   "t": "2026-12-19T00:28"
+  },
+  "rg:20261219-4-5": {
+   "k": "Resmî Gazete",
+   "s": "kapsam-disi",
+   "t": "2026-12-19T00:28"
+  },
+  "rg:20261219-4-6": {
+   "k": "Resmî Gazete",
+   "s": "yok",
+   "t": "2026-12-19T00:28"
+  },
+  "rg:20261219-4-7": {
+   "k": "Resmî Gazete",
+   "s": "kapsam-disi",
+   "t": "2026-12-19T00:28"
+  },
+  "rg:20261219-4-8": {
+   "k": "Resmî Gazete",
+   "s": "kapsam-disi",
+   "t": "2026-12-19T00:28"
+  },
+  "rg:20261219-4-9": {
+   "k": "Resmî Gazete",
+   "s": "yok",
+   "t": "2026-12-19T00:28"
+  },
   "web:0141d233393c981c": {
    "k": "Üniversite sitesi",
    "s": "temel",
@@ -6531,8 +6601,10 @@
  },
  "gunluk": {
   "sayac": {
-   "calisma": 30,
-   "ocr_gorsel": 18,
+   "calisma": 31,
+   "ocr_gorsel": 44,
+   "rg_akademik": 3,
+   "rg_belge": 13,
    "site_belge": 7,
    "site_hata": 156,
    "site_ok": 838
@@ -6544,28 +6616,28 @@
   "memurlar-devlet": {
    "ardisik_hata": 0,
    "hata_baslangic": null,
-   "son_basari": "2026-12-18T23:58",
+   "son_basari": "2026-12-19T00:28",
    "son_hata": "",
    "uyari_zamani": null
   },
   "memurlar-vakif": {
    "ardisik_hata": 0,
    "hata_baslangic": null,
-   "son_basari": "2026-12-18T23:58",
+   "son_basari": "2026-12-19T00:28",
    "son_hata": "",
    "uyari_zamani": null
   },
   "resmigazete": {
    "ardisik_hata": 0,
    "hata_baslangic": null,
-   "son_basari": "2026-12-18T23:58",
+   "son_basari": "2026-12-19T00:28",
    "son_hata": "",
    "uyari_zamani": null
   },
   "universiteler": {
    "ardisik_hata": 0,
    "hata_baslangic": null,
-   "son_basari": "2026-12-18T23:58",
+   "son_basari": "2026-12-19T00:28",
    "son_hata": "",
    "uyari_zamani": null
   }
@@ -6667,6 +6739,7 @@
    "kayseri universitesi": "2026-12-07",
    "kirikkale universitesi": "2026-12-10",
    "kirklareli universitesi": "2026-12-12",
+   "kirsehir ahi evran universitesi": "2026-12-19",
    "kocaeli saglik ve teknoloji universitesi": "2026-12-16",
    "konya teknik universitesi": "2026-12-07",
    "kutahya dumlupinar universitesi": "2026-12-07",
@@ -6682,7 +6755,7 @@
    "mugla sitki kocman universitesi": "2026-12-07",
    "munzur universitesi": "2026-12-09",
    "mus alparslan universitesi": "2026-12-07",
-   "necmettin erbakan universitesi": "2026-12-07",
+   "necmettin erbakan universitesi": "2026-12-19",
    "nevsehir haci bektas veli universitesi": "2026-12-07",
    "nigde omer halisdemir universitesi": "2026-12-16",
    "nuh naci yazgan universitesi": "2026-12-07",
@@ -6704,7 +6777,7 @@
    "sinop universitesi": "2026-12-10",
    "sirnak universitesi": "2026-12-14",
    "sivas bilim ve teknoloji universitesi": "2026-12-08",
-   "sivas cumhuriyet universitesi": "2026-12-16",
+   "sivas cumhuriyet universitesi": "2026-12-19",
    "suleyman demirel universitesi": "2026-12-14",
    "tam tesekkullu devlet veya devlet universitesi": "2026-12-08",
    "tarim ve orman bakanligi turkiye su enstitusu": "2026-12-07",
@@ -7080,6 +7153,9 @@
    "kirklareli universitesi": [
     "2026-12-12"
    ],
+   "kirsehir ahi evran universitesi": [
+    "2026-12-19"
+   ],
    "kocaeli saglik ve teknoloji universitesi": [
     "2026-11-09",
     "2026-12-10",
@@ -7138,7 +7214,8 @@
    ],
    "necmettin erbakan universitesi": [
     "2026-11-20",
-    "2026-12-02"
+    "2026-12-02",
+    "2026-12-19"
    ],
    "nevsehir haci bektas veli universitesi": [
     "2026-12-04"
@@ -7214,7 +7291,8 @@
     "2026-12-08"
    ],
    "sivas cumhuriyet universitesi": [
-    "2026-12-16"
+    "2026-12-16",
+    "2026-12-19"
    ],
    "suleyman demirel universitesi": [
     "2026-11-16",
@@ -7471,16 +7549,21 @@
    "2026-12-17": {
     "akademik": 4,
     "ilan": 12,
-    "kontrol": "2026-12-18T23:58"
+    "kontrol": "2026-12-19T00:28"
    },
    "2026-12-18": {
     "akademik": 6,
     "ilan": 16,
-    "kontrol": "2026-12-18T23:58"
+    "kontrol": "2026-12-19T00:28"
+   },
+   "2026-12-19": {
+    "akademik": 3,
+    "ilan": 13,
+    "kontrol": "2026-12-19T00:28"
    }
   },
   "son_anomali_uyarisi": null,
-  "son_tam_tarama": "2026-12-18T23:58"
+  "son_tam_tarama": "2026-12-19T00:28"
  },
  "sayfa": {
   "durum": {
