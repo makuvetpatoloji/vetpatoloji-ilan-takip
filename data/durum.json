@@ -7319,7 +7319,7 @@
  },
  "gunluk": {
   "sayac": {
-   "calisma": 17,
+   "calisma": 18,
    "ocr_gorsel": 14,
    "site_belge": 2,
    "site_hata": 79,
@@ -7330,21 +7330,21 @@
  "hatali_belge": {},
  "kaynak": {
   "memurlar-devlet": {
-   "ardisik_hata": 266,
+   "ardisik_hata": 267,
    "hata_baslangic": "2026-12-20T00:11",
    "son_basari": "2026-12-19T23:41",
    "son_hata": "HTTP 403 — https://ilan.memurlar.net/kategori/akademik-ilanlar-devlet/1.sayfa",
    "uyari_zamani": "2026-12-25T07:44"
   },
   "memurlar-vakif": {
-   "ardisik_hata": 266,
+   "ardisik_hata": 267,
    "hata_baslangic": "2026-12-20T00:11",
    "son_basari": "2026-12-19T23:41",
    "son_hata": "HTTP 403 — https://ilan.memurlar.net/kategori/akademik-ilanlar-vakif/1.sayfa",
    "uyari_zamani": "2026-12-25T07:44"
   },
   "resmigazete": {
-   "ardisik_hata": 1,
+   "ardisik_hata": 2,
    "hata_baslangic": "2026-12-25T17:49",
    "son_basari": "2026-12-25T17:19",
    "son_hata": "2026-12-23: alan adı çözülemedi — https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261223-4.htm; 2026-12-24: alan adı çözülemedi — https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261224-4.htm; 2026-12-25: www.resmigazete.gov.tr bu çalıştırmada art arda yanıt vermedi, atlandı",
@@ -7353,7 +7353,7 @@
   "universiteler": {
    "ardisik_hata": 0,
    "hata_baslangic": null,
-   "son_basari": "2026-12-25T17:49",
+   "son_basari": "2026-12-25T18:19",
    "son_hata": "",
    "uyari_zamani": null
   }
