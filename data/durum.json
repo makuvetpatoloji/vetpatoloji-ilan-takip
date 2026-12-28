@@ -7544,7 +7544,7 @@
  },
  "gunluk": {
   "sayac": {
-   "calisma": 4,
+   "calisma": 5,
    "ocr_gorsel": 2,
    "site_belge": 3,
    "site_hata": 16,
@@ -7555,14 +7555,14 @@
  "hatali_belge": {},
  "kaynak": {
   "memurlar-devlet": {
-   "ardisik_hata": 398,
+   "ardisik_hata": 399,
    "hata_baslangic": "2026-12-20T00:11",
    "son_basari": "2026-12-19T23:41",
    "son_hata": "HTTP 403 — https://ilan.memurlar.net/kategori/akademik-ilanlar-devlet/1.sayfa",
    "uyari_zamani": "2026-12-28T08:49"
   },
   "memurlar-vakif": {
-   "ardisik_hata": 398,
+   "ardisik_hata": 399,
    "hata_baslangic": "2026-12-20T00:11",
    "son_basari": "2026-12-19T23:41",
    "son_hata": "HTTP 403 — https://ilan.memurlar.net/kategori/akademik-ilanlar-vakif/1.sayfa",
